@@ -12,6 +12,7 @@
 
 <!-- 网盘地址：把下面表格里的「待填」换成 [下载](链接) 提取码 xxxx -->
  百度网盘 | 夸克网盘 |
+|---|---|
 | https://pan.baidu.com/s/1gRqihoI2OY-FO9Y12COtVg?pwd=pn94 | https://pan.quark.cn/s/c2ef59ec6bf9 |
 
 - **美术资源包**：我们重做的场景、人物、战斗画面、配乐。
