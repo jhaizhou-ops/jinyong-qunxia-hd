@@ -27,11 +27,12 @@
 | 设备 | 放哪 |
 |---|---|
 | iPhone、iPad | 「文件」App → 我的 iPhone（iPad）→ 金庸群侠小传 |
+| iPhone、iPad（LiveContainer） | 「文件」App → 我的 iPhone（iPad）→ LiveContainer → Data → Application → 该游戏的数据目录 → `Documents`（直接放这一层，不要再建「金庸群侠小传」子文件夹） |
 | 安卓 | 手机的「下载」文件夹，再按游戏提示允许读取 |
 | Mac | 和 `金庸群侠小传.app` 同一个文件夹；App 要先从「下载」里移出来 |
 | Windows、Linux | 和游戏程序同一个文件夹 |
 
-鸿蒙版一次只能选一个包，拆开的两个没有在鸿蒙上测过。
+用 LiveContainer 运行时，也可在游戏启动页点「打開「檔案」App」直接跳到实际读取的 `Documents` 目录。鸿蒙版一次只能选一个包，拆开的两个没有在鸿蒙上测过。
 
 **3. 打开游戏。** 它会自己认出来，直接进标题。少放一个，会进不去或画面出错，回头检查是不是两个都在。
 
