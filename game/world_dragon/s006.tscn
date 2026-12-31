@@ -1,0 +1,12 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world_dragon/adapt53.gd" id="1"]
+
+[ext_resource type="ArrayMesh" path="res://world_dragon/s006/join_joined.res" id="ad_joined"]
+
+[node name="Dragon006" type="Node"]
+script = ExtResource("1")
+data_dir = "res://world_dragon/s006"
+art_dir = "res://world/s006"
+joined = ExtResource("ad_joined")
+joined_kinds = "table"

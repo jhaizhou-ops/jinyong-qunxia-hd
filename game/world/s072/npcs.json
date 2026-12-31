@@ -1,0 +1,27 @@
+{
+ "placements": [
+  {
+   "key": "072-2",
+   "ev": 2,
+   "name": "謝遜",
+   "model": "c011-blond",
+   "gx": 15,
+   "gz": 39,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.135,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2646
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "c011-blond": "res://world/actors/npc_c011-blond.glb"
+ }
+}

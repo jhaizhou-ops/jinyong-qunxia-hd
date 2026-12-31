@@ -1,0 +1,12 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world_dragon/s046/engrave.gd" id="1"]
+
+[ext_resource type="ArrayMesh" path="res://world_dragon/s046/join_chest.res" id="ad_chest"]
+[ext_resource type="ArrayMesh" path="res://world_dragon/s046/join_lid.res" id="ad_lid"]
+
+[node name="Dragon046" type="Node"]
+script = ExtResource("1")
+data_dir = "res://world_dragon/s046"
+art_dir = "res://world/s046"
+furniture = {"chest":ExtResource("ad_chest"), "lid":ExtResource("ad_lid")}

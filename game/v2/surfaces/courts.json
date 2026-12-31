@@ -1,0 +1,164 @@
+{
+  "meshes": {
+    "res://world/s026/mesh/g1.res": "court_o26_g1",
+    "res://world/s026/mesh_mobile/g1.res": "court_o26_g1_lite",
+    "res://world/s028/mesh/g1.res": "court_o28_g1",
+    "res://world/s028/mesh_mobile/g1.res": "court_o28_g1_lite",
+    "res://world/s053/mesh/g0.res": "court_o53_g0",
+    "res://world/s053/mesh_mobile/g0.res": "court_o53_g0_lite",
+    "res://world/s064/mesh/g0.res": "court_o64_g0",
+    "res://world/s064/mesh_mobile/g0.res": "court_o64_g0_lite"
+  },
+  "textures": {
+    "res://world/s012": {
+      "t6": "embercourt"
+    },
+    "res://world/s019": {
+      "t6": "cedarcourt"
+    },
+    "res://world/s025": {
+      "t12": "temple_025_meadowMap",
+      "t7": "temple_arena"
+    },
+    "res://world/s026": {
+      "t12": "temple_026_meadowMap",
+      "t7": "temple_black"
+    },
+    "res://world/s028": {
+      "t12": "temple_028_meadowMap",
+      "t7": "temple_mist"
+    },
+    "res://world/s033": {
+      "t7": "temple_mist"
+    },
+    "res://world/s038": {
+      "t13": "hermitage_038_atlas0",
+      "t14": "hermitage_038_atlas1",
+      "t17": "hermitage_038_contacts"
+    },
+    "res://world/s047": {
+      "t13": "hermitage_047_atlas0",
+      "t14": "hermitage_047_atlas1"
+    },
+    "res://world/s053": {
+      "t12": "hermitage_053_meadowMap",
+      "t13": "hermitage_053_atlas0",
+      "t14": "hermitage_053_atlas1",
+      "t8": "hermitage_053_bandsPaint"
+    },
+    "res://world/s054": {
+      "t11": "hermitage_054_inlay",
+      "t13": "hermitage_054_atlas0",
+      "t14": "hermitage_054_atlas1",
+      "t17": "hermitage_054_contacts"
+    },
+    "res://world/s064": {
+      "t12": "hermitage_064_meadowMap",
+      "t14": "hermitage_064_atlas1"
+    }
+  },
+  "uniform_vectors": {
+    "res://world/s025": {
+      "fogEdge": [
+        32,
+        30,
+        22,
+        35
+      ],
+      "foothill": [
+        -16,
+        -16,
+        0,
+        0
+      ]
+    },
+    "res://world/s026": {
+      "fogEdge": [
+        32,
+        30,
+        22,
+        35
+      ],
+      "foothill": [
+        -16,
+        -16,
+        0,
+        0
+      ]
+    },
+    "res://world/s028": {
+      "fogEdge": [
+        32,
+        30,
+        22,
+        35
+      ],
+      "foothill": [
+        -16,
+        -16,
+        0,
+        0
+      ]
+    },
+    "res://world/s033": {
+      "fogEdge": [
+        32,
+        30,
+        22,
+        35
+      ],
+      "foothill": [
+        6,
+        4,
+        0.86,
+        0.368
+      ]
+    },
+    "res://world/s053": {
+      "fogEdge": [
+        34,
+        34,
+        19,
+        32
+      ],
+      "foothill": [
+        0,
+        0,
+        0.74,
+        0.24
+      ]
+    }
+  },
+  "uniforms": {
+    "res://world/s012": {
+      "brocadePaint": "t6"
+    },
+    "res://world/s019": {
+      "brocadePaint": "t6"
+    },
+    "res://world/s025": {},
+    "res://world/s026": {},
+    "res://world/s028": {},
+    "res://world/s033": {},
+    "res://world/s038": {
+      "brocadePaint": "t14",
+      "joineryPaint": "t7",
+      "slatePaint": "t14"
+    },
+    "res://world/s047": {
+      "brocadePaint": "t14",
+      "slatePaint": "t14"
+    },
+    "res://world/s053": {
+      "brocadePaint": "t14",
+      "slatePaint": "t7"
+    },
+    "res://world/s054": {
+      "brocadePaint": "t14",
+      "slatePaint": "t14"
+    },
+    "res://world/s064": {
+      "brocadePaint": "t14"
+    }
+  }
+}

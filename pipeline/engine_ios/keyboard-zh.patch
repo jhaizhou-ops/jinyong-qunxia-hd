@@ -1,0 +1,47 @@
+--- a/drivers/apple_embedded/godot_app_delegate.mm	2026-08-16 18:18:38
++++ b/drivers/apple_embedded/godot_app_delegate.mm	2026-12-18 03:57:31
+@@ -492,15 +492,17 @@
+ // MARK: Disallowing Specified App Extension Types
+ 
+ - (BOOL)application:(UIApplication *)application shouldAllowExtensionPointIdentifier:(UIApplicationExtensionPointIdentifier)extensionPointIdentifier {
+-	BOOL result = NO;
++	// 金庸群侠小传：原版在没有任何服务表态时返回 NO，会把第三方键盘（如微信输入法）整个挡掉，地球键也随之消失。
++	// 改为同普通 App：没有服务表态就允许；有服务表态时，任一服务不允许才不允许。
++	BOOL result = YES;
+ 
+ 	for (GDTAppDelegateServiceProtocol *service in services) {
+ 		if (![service respondsToSelector:_cmd]) {
+ 			continue;
+ 		}
+ 
+-		if ([service application:application shouldAllowExtensionPointIdentifier:extensionPointIdentifier]) {
+-			result = YES;
++		if (![service application:application shouldAllowExtensionPointIdentifier:extensionPointIdentifier]) {
++			result = NO;
+ 		}
+ 	}
+ 
+--- a/drivers/apple_embedded/godot_keyboard_input_view.mm	2026-08-16 18:18:38
++++ b/drivers/apple_embedded/godot_keyboard_input_view.mm	2026-12-18 03:29:20
+@@ -84,6 +84,21 @@
+ 	return YES;
+ }
+ 
++// 金庸群侠小传：起名等输入时默认用中文键盘（优先繁体，其次简体，再其次其他中文）。
++// 只在成为第一响应者时决定初始输入法，地球键照常可切到其他键盘；没装中文键盘就退回系统默认。
++- (UITextInputMode *)textInputMode {
++	NSArray<UITextInputMode *> *modes = [UITextInputMode activeInputModes];
++	for (NSString *prefix in @[ @"zh-Hant", @"zh-Hans", @"zh", @"yue" ]) {
++		for (UITextInputMode *mode in modes) {
++			NSString *lang = mode.primaryLanguage;
++			if (lang != nil && [lang hasPrefix:prefix]) {
++				return mode;
++			}
++		}
++	}
++	return [super textInputMode];
++}
++
+ - (BOOL)becomeFirstResponderWithString:(NSString *)existingString cursorStart:(NSInteger)start cursorEnd:(NSInteger)end {
+ 	self.text = existingString;
+ 	self.previousText = existingString;

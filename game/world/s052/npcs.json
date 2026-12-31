@@ -1,0 +1,69 @@
+{
+ "placements": [
+  {
+   "key": "052-1",
+   "ev": 1,
+   "name": "慕容復",
+   "model": "f051-pose",
+   "gx": 18,
+   "gz": 26,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    3150
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "052-2",
+   "ev": 2,
+   "name": "王語嫣",
+   "model": "f109-pose",
+   "gx": 19,
+   "gz": 24,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 5.7596,
+   "lift": null,
+   "hide_pics": [
+    3149
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "052-3",
+   "ev": 3,
+   "name": "段譽",
+   "model": "f053-stand",
+   "gx": 20,
+   "gz": 24,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 0.262,
+   "lift": null,
+   "hide_pics": [
+    3155
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "f051-pose": "res://world/actors/npc_f051-pose.glb",
+  "f109-pose": "res://world/actors/npc_f109-pose.glb",
+  "f053-stand": "res://world/actors/npc_f053-stand.glb"
+ }
+}

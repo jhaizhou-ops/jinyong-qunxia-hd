@@ -1,0 +1,1 @@
+{"models":{"c025-darkgreen":"res://world/actors/npc_c025-darkgreen.glb"},"placements":[{"key":"079-7","scene":"079","scene_name":"山洞","ev":7,"name":"蕭半和","model":"c025-darkgreen","gx":23,"gz":38,"dx":0,"dz":0,"height":2.1,"yaw":4.7124,"yaw_rel":0,"hide_pics":[3039],"remove_props":[],"present_when":"event_pic_in_hide_pics","status":"同图号 3039 借用 082 模型，待人物线核对"}]}

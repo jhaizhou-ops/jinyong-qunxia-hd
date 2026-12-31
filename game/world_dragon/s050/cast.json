@@ -1,0 +1,1 @@
+{"models":{"g-lightblue":"res://world/actors/npc_g-lightblue.glb"},"placements":[{"key":"050-1","ev":1,"name":"閻基","model":"g-lightblue","gx":18,"gz":21,"dx":0,"dz":0,"height":1.89,"yaw":5.7596,"yaw_rel":0,"hide_pics":[2584],"remove_props":[],"present_when":"event_pic_in_hide_pics","follow_xy":true}]}

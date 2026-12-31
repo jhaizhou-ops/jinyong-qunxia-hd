@@ -1,0 +1,67 @@
+{
+ "placements": [
+  {
+   "key": "027-1",
+   "ev": 1,
+   "name": "嵩山弟子",
+   "model": "g-songshan",
+   "gx": 48,
+   "gz": 29,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2601
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "027-2",
+   "ev": 2,
+   "name": "嵩山弟子",
+   "model": "g-songshan",
+   "gx": 46,
+   "gz": 31,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2601
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "027-3",
+   "ev": 3,
+   "name": "嵩山弟子",
+   "model": "g-songshan",
+   "gx": 44,
+   "gz": 24,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2601
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "g-songshan": "res://world/actors/npc_g-songshan.glb"
+ }
+}

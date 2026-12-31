@@ -1,0 +1,48 @@
+{
+ "placements": [
+  {
+   "key": "073-0",
+   "ev": 0,
+   "name": "金花婆婆",
+   "model": "c011-elderstaff",
+   "gx": 14,
+   "gz": 32,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.75,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2644
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "073-1",
+   "ev": 1,
+   "name": "王難姑",
+   "model": "f017-pose",
+   "gx": 16,
+   "gz": 17,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.89,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2645
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "c011-elderstaff": "res://world/actors/npc_c011-elderstaff.glb",
+  "f017-pose": "res://world/actors/npc_f017-pose.glb"
+ }
+}

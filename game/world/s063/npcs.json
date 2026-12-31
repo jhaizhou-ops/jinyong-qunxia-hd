@@ -1,0 +1,332 @@
+{
+ "placements": [
+  {
+   "key": "063-1",
+   "ev": 1,
+   "name": "崆峒弟子",
+   "model": "c063-kongtong",
+   "gx": 19,
+   "gz": 41,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.82,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    3384
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "063-2",
+   "ev": 2,
+   "name": "崆峒弟子",
+   "model": "c063-kongtong",
+   "gx": 17,
+   "gz": 40,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.82,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    3384
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "063-3",
+   "ev": 3,
+   "name": "崑崙弟子",
+   "model": "c063-kunlun",
+   "gx": 22,
+   "gz": 40,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.82,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    3383
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "063-4",
+   "ev": 4,
+   "name": "崑崙弟子",
+   "model": "c063-kunlun",
+   "gx": 22,
+   "gz": 42,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.82,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    3383
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "063-5",
+   "ev": 5,
+   "name": "泰山弟子",
+   "model": "c063-taishan",
+   "gx": 17,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.715,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    3385
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "063-6",
+   "ev": 6,
+   "name": "泰山弟子",
+   "model": "c063-taishan",
+   "gx": 16,
+   "gz": 38,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.715,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    3385
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "063-7",
+   "ev": 7,
+   "name": "青城弟子",
+   "model": "c063-qingcheng",
+   "gx": 19,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.785,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    3386
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "063-8",
+   "ev": 8,
+   "name": "青城弟子",
+   "model": "c063-qingcheng",
+   "gx": 21,
+   "gz": 38,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.785,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    3386
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "063-9",
+   "ev": 9,
+   "name": "鐵掌幫眾",
+   "model": "c063-tiezhang",
+   "gx": 17,
+   "gz": 35,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.1,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    3390
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "063-10",
+   "ev": 10,
+   "name": "鐵掌幫眾",
+   "model": "c063-tiezhang",
+   "gx": 20,
+   "gz": 35,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.1,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    3390
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "063-11",
+   "ev": 11,
+   "name": "鐵掌幫眾",
+   "model": "c063-tiezhang",
+   "gx": 23,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.1,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    3390
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "063-12",
+   "ev": 12,
+   "name": "單鉤客",
+   "model": "c024-hook",
+   "gx": 17,
+   "gz": 43,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.785,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2611
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "063-13",
+   "ev": 13,
+   "name": "單鉤客",
+   "model": "c024-hook",
+   "gx": 20,
+   "gz": 44,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.785,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2611
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "063-14",
+   "ev": 14,
+   "name": "單鉤客",
+   "model": "c024-hook",
+   "gx": 22,
+   "gz": 44,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.785,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2611
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "063-15",
+   "ev": 15,
+   "name": "單鉤客",
+   "model": "c024-hook",
+   "gx": 25,
+   "gz": 42,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.785,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2611
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "063-16",
+   "ev": 16,
+   "name": "鐵掌幫眾",
+   "model": "c063-tiezhang",
+   "gx": 25,
+   "gz": 40,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.135,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    3389
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "c063-kongtong": "res://world/actors/npc_c063-kongtong.glb",
+  "c063-kunlun": "res://world/actors/npc_c063-kunlun.glb",
+  "c063-taishan": "res://world/actors/npc_c063-taishan.glb",
+  "c063-qingcheng": "res://world/actors/npc_c063-qingcheng.glb",
+  "c063-tiezhang": "res://world/actors/npc_c063-tiezhang.glb",
+  "c024-hook": "res://world/actors/npc_c024-hook.glb"
+ }
+}

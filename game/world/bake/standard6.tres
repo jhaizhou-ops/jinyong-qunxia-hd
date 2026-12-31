@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_0teue"]
+
+[resource]
+albedo_texture = SubResource("GradientTexture2D_0teue")
+metallic = 1.0
+metallic_texture = SubResource("GradientTexture2D_0teue")
+metallic_texture_channel = 2
+roughness_texture = SubResource("GradientTexture2D_0teue")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = SubResource("GradientTexture2D_0teue")
+metadata/_gltf_primary_texture_coord = 0

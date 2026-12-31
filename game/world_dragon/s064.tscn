@@ -1,0 +1,12 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world_dragon/adapt53.gd" id="1"]
+
+[ext_resource type="ArrayMesh" path="res://world_dragon/s064/join_case.res" id="ad_case"]
+[ext_resource type="ArrayMesh" path="res://world_dragon/s064/join_slats.res" id="ad_slats"]
+
+[node name="Dragon064" type="Node"]
+script = ExtResource("1")
+data_dir = "res://world_dragon/s064"
+art_dir = "res://world/s059"
+furniture = {"case":ExtResource("ad_case"), "slats":ExtResource("ad_slats")}

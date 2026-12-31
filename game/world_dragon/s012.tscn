@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world_dragon/s012/mist.gd" id="1"]
+
+[node name="Dragon012" type="Node"]
+script = ExtResource("1")
+data_dir = "res://world_dragon/s012"
+art_dir = "res://world_dragon/s070"

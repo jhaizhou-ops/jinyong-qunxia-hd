@@ -1,0 +1,527 @@
+{
+ "placements": [
+  {
+   "key": "010-3",
+   "ev": 3,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 42,
+   "gz": 32,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 0.0002,
+   "lift": null,
+   "hide_pics": [
+    2638
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-4",
+   "ev": 4,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 42,
+   "gz": 34,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 1.5712,
+   "lift": null,
+   "hide_pics": [
+    2640
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-5",
+   "ev": 5,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 39,
+   "gz": 30,
+   "dx": 0.11,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2639
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-6",
+   "ev": 6,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 39,
+   "gz": 32,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 0.0002,
+   "lift": null,
+   "hide_pics": [
+    2638
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-10",
+   "ev": 10,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 26,
+   "gz": 27,
+   "dx": 0.11,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2639
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-11",
+   "ev": 11,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 27,
+   "gz": 26,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2639
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-12",
+   "ev": 12,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 29,
+   "gz": 27,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 3.1412,
+   "lift": null,
+   "hide_pics": [
+    2641
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-13",
+   "ev": 13,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 26,
+   "gz": 29,
+   "dx": 0.055,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 0.0002,
+   "lift": null,
+   "hide_pics": [
+    2638
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-17",
+   "ev": 17,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 14,
+   "gz": 22,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 0.0002,
+   "lift": null,
+   "hide_pics": [
+    2638
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-18",
+   "ev": 18,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 16,
+   "gz": 23,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2639
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-19",
+   "ev": 19,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 15,
+   "gz": 20,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 3.1412,
+   "lift": null,
+   "hide_pics": [
+    2641
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-20",
+   "ev": 20,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 17,
+   "gz": 21,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2639
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-21",
+   "ev": 21,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 17,
+   "gz": 19,
+   "dx": 0,
+   "dz": 0.055,
+   "height": 0.43,
+   "yaw": 0.1747329,
+   "lift": null,
+   "hide_pics": [
+    2638
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-22",
+   "ev": 22,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 18,
+   "gz": 23,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 1.5712,
+   "lift": null,
+   "hide_pics": [
+    2640
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-23",
+   "ev": 23,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 19,
+   "gz": 21,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 0.0002,
+   "lift": null,
+   "hide_pics": [
+    2638
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-24",
+   "ev": 24,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 19,
+   "gz": 19,
+   "dx": 0,
+   "dz": 0.055,
+   "height": 0.43,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2639
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-26",
+   "ev": 26,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 20,
+   "gz": 23,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 3.1412,
+   "lift": null,
+   "hide_pics": [
+    2641
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-32",
+   "ev": 32,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 31,
+   "gz": 16,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 0.0002,
+   "lift": null,
+   "hide_pics": [
+    2638
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-33",
+   "ev": 33,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 31,
+   "gz": 18,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 0.0002,
+   "lift": null,
+   "hide_pics": [
+    2638
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-34",
+   "ev": 34,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 30,
+   "gz": 19,
+   "dx": 0.055,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 1.5712,
+   "lift": null,
+   "hide_pics": [
+    2640
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-35",
+   "ev": 35,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 31,
+   "gz": 20,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 3.1412,
+   "lift": null,
+   "hide_pics": [
+    2641
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-36",
+   "ev": 36,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 13,
+   "gz": 39,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 0.0002,
+   "lift": null,
+   "hide_pics": [
+    2638
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-37",
+   "ev": 37,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 14,
+   "gz": 40,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2639
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-38",
+   "ev": 38,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 16,
+   "gz": 40,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 3.1412,
+   "lift": null,
+   "hide_pics": [
+    2641
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-39",
+   "ev": 39,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 17,
+   "gz": 41,
+   "dx": -0.165,
+   "dz": 0.11,
+   "height": 0.43,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2639
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "010-40",
+   "ev": 40,
+   "name": "大蜘蛛",
+   "model": "a-spider",
+   "gx": 15,
+   "gz": 38,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.43,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2639
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "a-spider": "res://world/actors/npc_a-spider.glb"
+ }
+}

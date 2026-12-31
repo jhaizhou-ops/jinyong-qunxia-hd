@@ -1,0 +1,27 @@
+{
+ "defaultWidth": 60,
+ "base": [
+  33,
+  32
+ ],
+ "followSpan": 37,
+ "eyeLift": 1.396,
+ "sun": {
+  "target": [
+   34,
+   0,
+   32
+  ],
+  "half": 39,
+  "near": 1,
+  "far": 145
+ },
+ "insideNote": "室内抬俯角规则未转（含场景自定义变量），按默认俯角",
+ "camRange": 170.0,
+ "camDist": 82.0,
+ "inside": {
+  "expr": "true",
+  "width": 29,
+  "elev": 0.866
+ }
+}

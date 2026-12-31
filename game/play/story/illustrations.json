@@ -1,0 +1,1327 @@
+{
+ "art": {
+  "s01": {
+   "title": "苗人凤复明，第一缕光落在眼上",
+   "cue": [
+    "ice",
+    0.81,
+    -3
+   ],
+   "duration": 2.52,
+   "theme": "snow",
+   "vertical": false,
+   "blackout": true,
+   "focus": [
+    0.5,
+    0.38
+   ]
+  },
+  "s02": {
+   "title": "闯王宝藏，雪光照进石室",
+   "cue": [
+    "ice",
+    0.81,
+    -3
+   ],
+   "duration": 2.52,
+   "theme": "snow",
+   "vertical": false,
+   "focus": [
+    0.49,
+    0.51
+   ]
+  },
+  "s03": {
+   "title": "明教密道，枯骨与遗书",
+   "cue": [
+    "bell",
+    1.02,
+    -6
+   ],
+   "duration": 2.86,
+   "theme": "oath",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.49,
+    0.485
+   ]
+  },
+  "s04": {
+   "title": "灭绝师太决绝，倚天剑落地",
+   "cue": [
+    "draw",
+    1.04,
+    -4
+   ],
+   "duration": 2.42,
+   "theme": "blade",
+   "vertical": true,
+   "blackout": false,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "wide": true,
+   "alternate": [
+    0.49,
+    0.5
+   ]
+  },
+  "s05": {
+   "title": "武当问道，太极剑收势",
+   "cue": [
+    "draw",
+    1.04,
+    -4
+   ],
+   "duration": 2.42,
+   "theme": "blade",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.49,
+    0.448
+   ]
+  },
+  "s06": {
+   "title": "嵩山群剑，五岳合派前夕",
+   "cue": [
+    "draw",
+    1.04,
+    -4
+   ],
+   "duration": 2.42,
+   "theme": "blade",
+   "vertical": true,
+   "blackout": false
+  },
+  "s07": {
+   "title": "梅庄地牢，黑暗中的笑声",
+   "cue": [
+    "gust",
+    0.73,
+    -2
+   ],
+   "duration": 2.67,
+   "theme": "power",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.51,
+    0.48
+   ]
+  },
+  "s08": {
+   "title": "思过崖，风清扬点破剑理",
+   "cue": [
+    "draw",
+    1.04,
+    -4
+   ],
+   "duration": 2.42,
+   "theme": "blade",
+   "vertical": true,
+   "blackout": false
+  },
+  "s09": {
+   "title": "黑木崖，绣针截剑",
+   "cue": [
+    "draw",
+    1.04,
+    -4
+   ],
+   "duration": 2.42,
+   "theme": "blade",
+   "vertical": true,
+   "blackout": false
+  },
+  "s10": {
+   "title": "赏善罚恶使亮出铜牌",
+   "cue": [
+    "leaf",
+    0.78,
+    -2
+   ],
+   "duration": 2.47,
+   "theme": "wind",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.515,
+    0.465
+   ],
+   "wide": true
+  },
+  "s11": {
+   "title": "侠客岛石壁，太玄经化作行气图",
+   "cue": [
+    "gust",
+    0.73,
+    -2
+   ],
+   "duration": 2.67,
+   "theme": "power",
+   "vertical": true,
+   "blackout": true
+  },
+  "s12": {
+   "title": "神雕守洞，杨过身中情花毒",
+   "cue": [
+    "ice",
+    0.81,
+    -3
+   ],
+   "duration": 2.52,
+   "theme": "snow",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.54,
+    0.44
+   ]
+  },
+  "s13": {
+   "title": "周伯通左右互搏，一方一圆",
+   "cue": [
+    "leaf",
+    0.78,
+    -2
+   ],
+   "duration": 2.47,
+   "theme": "wind",
+   "vertical": false,
+   "blackout": true,
+   "focus": [
+    0.51,
+    0.49
+   ],
+   "wide": true
+  },
+  "s17": {
+   "title": "鸳鸯双刀合璧",
+   "cue": [
+    "draw",
+    1.04,
+    -4
+   ],
+   "duration": 2.42,
+   "theme": "blade",
+   "vertical": false,
+   "focus": [
+    0.515,
+    0.46
+   ]
+  },
+  "s18": {
+   "title": "高昌迷宫深处，沙掩旧城",
+   "cue": [
+    "leaf",
+    0.78,
+    -2
+   ],
+   "duration": 2.47,
+   "theme": "wind",
+   "vertical": false,
+   "focus": [
+    0.49,
+    0.5
+   ]
+  },
+  "s19": {
+   "title": "主舍初醒，现代生活与江湖重叠",
+   "cue": [
+    "robe",
+    0.87,
+    -4
+   ],
+   "duration": 2.8,
+   "theme": "memory",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.515,
+    0.485
+   ],
+   "wide": true
+  },
+  "s20": {
+   "title": "胡斐面对苗人凤，刀停在选择之前",
+   "cue": [
+    "draw",
+    1.04,
+    -4
+   ],
+   "duration": 2.42,
+   "theme": "blade",
+   "vertical": true,
+   "blackout": false
+  },
+  "s22": {
+   "title": "冰火岛谢逊悲喜交集",
+   "cue": [
+    "bell",
+    1.02,
+    -6
+   ],
+   "duration": 2.86,
+   "theme": "oath",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.505,
+    0.422
+   ]
+  },
+  "s23": {
+   "title": "光明圣火阵",
+   "cue": [
+    "gust",
+    0.73,
+    -2
+   ],
+   "duration": 2.67,
+   "theme": "power",
+   "vertical": true,
+   "blackout": false
+  },
+  "s24": {
+   "title": "令狐冲举翡翠杯",
+   "cue": [
+    "cup",
+    1.15,
+    -3
+   ],
+   "duration": 2.18,
+   "theme": "jade",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.47,
+    0.424
+   ]
+  },
+  "s25": {
+   "title": "梅庄地牢，吸星大法与乌黑令牌",
+   "cue": [
+    "page0",
+    0.83,
+    -4
+   ],
+   "duration": 2.35,
+   "theme": "ink",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.53,
+    0.461
+   ]
+  },
+  "s26": {
+   "title": "神雕与巨蛇缠斗",
+   "cue": [
+    "draw",
+    1.04,
+    -4
+   ],
+   "duration": 2.42,
+   "theme": "blade",
+   "vertical": true,
+   "blackout": false
+  },
+  "s27": {
+   "title": "一灯与瑛姑，旧帕引出往事",
+   "cue": [
+    "bell",
+    1.02,
+    -6
+   ],
+   "duration": 2.86,
+   "theme": "oath",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.5,
+    0.434
+   ]
+  },
+  "s28": {
+   "title": "绝情谷底，杨过与小龙女重逢",
+   "cue": [
+    "robe",
+    0.87,
+    -4
+   ],
+   "duration": 2.8,
+   "theme": "memory",
+   "vertical": true,
+   "blackout": false
+  },
+  "s29": {
+   "title": "古墓石刻，重阳遗下九阴心法",
+   "cue": [
+    "page0",
+    0.83,
+    -4
+   ],
+   "duration": 2.35,
+   "theme": "ink",
+   "vertical": false,
+   "focus": [
+    0.5,
+    0.491
+   ]
+  },
+  "s30": {
+   "title": "洪七公传掌，掌风压草",
+   "cue": [
+    "gust",
+    0.73,
+    -2
+   ],
+   "duration": 2.67,
+   "theme": "power",
+   "vertical": true,
+   "blackout": false
+  },
+  "s31": {
+   "title": "桃花岛郭靖论侠",
+   "cue": [
+    "bell",
+    1.02,
+    -6
+   ],
+   "duration": 2.86,
+   "theme": "oath",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.412,
+    0.428
+   ]
+  },
+  "s32": {
+   "title": "段誉叩首，蒲团裂开露出绸包",
+   "cue": [
+    "bell",
+    1.02,
+    -6
+   ],
+   "duration": 2.86,
+   "theme": "oath",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.516,
+    0.5
+   ],
+   "wide": true
+  },
+  "s33": {
+   "title": "密信展开，乔峰面对身世",
+   "cue": [
+    "bell",
+    1.02,
+    -6
+   ],
+   "duration": 2.86,
+   "theme": "oath",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.496,
+    0.405
+   ]
+  },
+  "s34": {
+   "title": "狄云在牢中回首前尘",
+   "cue": [
+    "robe",
+    0.87,
+    -4
+   ],
+   "duration": 2.8,
+   "theme": "memory",
+   "vertical": true,
+   "blackout": false,
+   "focus": [
+    0.51,
+    0.44
+   ]
+  },
+  "s35": {
+   "title": "袁承志最后一问",
+   "cue": [
+    "bell",
+    1.02,
+    -6
+   ],
+   "duration": 2.86,
+   "theme": "oath",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.5,
+    0.428
+   ]
+  },
+  "s36": {
+   "title": "主舍桌上的华山请帖",
+   "cue": [
+    "page0",
+    0.83,
+    -4
+   ],
+   "duration": 2.35,
+   "theme": "ink",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.522,
+    0.472
+   ]
+  },
+  "s37": {
+   "title": "华山群雄赴会",
+   "cue": [
+    "gust",
+    0.73,
+    -2
+   ],
+   "duration": 2.67,
+   "theme": "power",
+   "vertical": true,
+   "blackout": false
+  },
+  "s38": {
+   "title": "归途受阻，门后群侠现身",
+   "cue": [
+    "gust",
+    0.73,
+    -2
+   ],
+   "duration": 2.67,
+   "theme": "power",
+   "vertical": true,
+   "blackout": false,
+   "alternate": [
+    0.48,
+    0.5
+   ]
+  },
+  "s39": {
+   "title": "苍龙初入江湖，南贤指路",
+   "cue": [
+    "robe",
+    0.87,
+    -4
+   ],
+   "duration": 2.8,
+   "theme": "memory",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.35,
+    0.422
+   ]
+  },
+  "s40": {
+   "title": "苗家旧仇的另一条路",
+   "cue": [
+    "leaf",
+    0.78,
+    -2
+   ],
+   "duration": 2.47,
+   "theme": "wind",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.503,
+    0.441
+   ],
+   "source": "s40b"
+  },
+  "s41": {
+   "title": "雪谷围困血刀老祖",
+   "cue": [
+    "draw",
+    1.04,
+    -4
+   ],
+   "duration": 2.42,
+   "theme": "blade",
+   "vertical": true,
+   "blackout": false
+  },
+  "s42": {
+   "title": "沙漠追踪与高昌之谜",
+   "cue": [
+    "robe",
+    0.87,
+    -4
+   ],
+   "duration": 2.8,
+   "theme": "memory",
+   "vertical": true,
+   "blackout": false,
+   "focus": [
+    0.484,
+    0.385
+   ]
+  },
+  "s43": {
+   "title": "韦小宝同行",
+   "cue": [
+    "leaf",
+    0.78,
+    -2
+   ],
+   "duration": 2.47,
+   "theme": "wind",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.43,
+    0.419
+   ]
+  },
+  "s44": {
+   "title": "重剑离地，神雕见证",
+   "cue": [
+    "draw",
+    1.04,
+    -4
+   ],
+   "duration": 2.42,
+   "theme": "blade",
+   "vertical": true,
+   "focus": [
+    0.47,
+    0.43
+   ],
+   "wide": true,
+   "alternate": [
+    0.5,
+    0.407
+   ]
+  },
+  "s45": {
+   "title": "重阳宫两剑相依",
+   "cue": [
+    "draw",
+    1.04,
+    -4
+   ],
+   "duration": 2.42,
+   "theme": "blade",
+   "vertical": true,
+   "blackout": false
+  },
+  "s46": {
+   "title": "红花会群雄聚首",
+   "cue": [
+    "leaf",
+    0.78,
+    -2
+   ],
+   "duration": 2.47,
+   "theme": "wind",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.506,
+    0.469
+   ]
+  },
+  "s47": {
+   "title": "谢逊闻成昆死讯，笑中有憾",
+   "cue": [
+    "bell",
+    1.02,
+    -6
+   ],
+   "duration": 2.86,
+   "theme": "oath",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.47,
+    0.414
+   ]
+  },
+  "s48": {
+   "title": "光明顶残垣，范遥拦住谢逊",
+   "cue": [
+    "gust",
+    0.73,
+    -2
+   ],
+   "duration": 2.67,
+   "theme": "power",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.535,
+    0.42
+   ]
+  },
+  "s49": {
+   "title": "少林群雄对峙",
+   "cue": [
+    "bell",
+    1.02,
+    -6
+   ],
+   "duration": 2.86,
+   "theme": "oath",
+   "vertical": false,
+   "blackout": true,
+   "focus": [
+    0.477,
+    0.466
+   ]
+  },
+  "s50": {
+   "title": "张无忌重见太师父",
+   "cue": [
+    "bell",
+    1.02,
+    -6
+   ],
+   "duration": 2.86,
+   "theme": "oath",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.406,
+    0.412
+   ]
+  },
+  "s51": {
+   "title": "大功坊迷毒散尽，故人只留一封信",
+   "cue": [
+    "page0",
+    0.83,
+    -4
+   ],
+   "duration": 2.35,
+   "theme": "ink",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "s52": {
+   "title": "袁承志与温青青的生死关头",
+   "cue": [
+    "robe",
+    0.87,
+    -4
+   ],
+   "duration": 2.8,
+   "theme": "memory",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.46,
+    0.46
+   ]
+  },
+  "s53": {
+   "title": "侠客岛二岛主，数十年心结得解",
+   "cue": [
+    "bell",
+    1.02,
+    -6
+   ],
+   "duration": 2.86,
+   "theme": "oath",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.51,
+    0.434
+   ]
+  },
+  "s54": {
+   "title": "郭靖南下，江南七怪送行意象",
+   "cue": [
+    "robe",
+    0.87,
+    -4
+   ],
+   "duration": 2.8,
+   "theme": "memory",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.5,
+    0.436
+   ]
+  },
+  "s55": {
+   "title": "郭靖黄蓉同行",
+   "cue": [
+    "robe",
+    0.87,
+    -4
+   ],
+   "duration": 2.8,
+   "theme": "memory",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.47,
+    0.405
+   ]
+  },
+  "s56": {
+   "title": "桃花岛两家提亲",
+   "cue": [
+    "cup",
+    1.15,
+    -3
+   ],
+   "duration": 2.18,
+   "theme": "jade",
+   "vertical": true,
+   "blackout": true
+  },
+  "s57": {
+   "title": "一灯疗伤",
+   "cue": [
+    "bell",
+    1.02,
+    -6
+   ],
+   "duration": 2.86,
+   "theme": "oath",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.496,
+    0.458
+   ]
+  },
+  "s58": {
+   "title": "华山绝顶的胜负",
+   "cue": [
+    "gust",
+    0.73,
+    -2
+   ],
+   "duration": 2.67,
+   "theme": "power",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.51,
+    0.387
+   ]
+  },
+  "s59": {
+   "title": "西毒倒立，天地颠倒",
+   "cue": [
+    "gust",
+    0.73,
+    -2
+   ],
+   "duration": 2.67,
+   "theme": "power",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.49,
+    0.367
+   ]
+  },
+  "s60": {
+   "title": "天龙寺剑谱与鸠摩智",
+   "cue": [
+    "draw",
+    1.04,
+    -4
+   ],
+   "duration": 2.42,
+   "theme": "blade",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.422,
+    0.459
+   ]
+  },
+  "s61": {
+   "title": "杏子林，乔峰卸任",
+   "cue": [
+    "bell",
+    1.02,
+    -6
+   ],
+   "duration": 2.86,
+   "theme": "oath",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "wide": true
+  },
+  "s62": {
+   "title": "聚贤庄，乔峰独对群雄",
+   "cue": [
+    "cup",
+    1.15,
+    -3
+   ],
+   "duration": 2.18,
+   "theme": "jade",
+   "vertical": true,
+   "blackout": false
+  },
+  "s63": {
+   "title": "掌力相送，庄门内外遥隔",
+   "cue": [
+    "robe",
+    0.87,
+    -4
+   ],
+   "duration": 2.8,
+   "theme": "memory",
+   "vertical": false,
+   "blackout": true,
+   "focus": [
+    0.49,
+    0.414
+   ]
+  },
+  "s64": {
+   "title": "灵鹫宫，童姥最后的托付",
+   "cue": [
+    "ice",
+    0.81,
+    -3
+   ],
+   "duration": 2.52,
+   "theme": "snow",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.502,
+    0.427
+   ]
+  },
+  "s65": {
+   "title": "令狐冲醒转，师门生疑",
+   "cue": [
+    "robe",
+    0.87,
+    -4
+   ],
+   "duration": 2.8,
+   "theme": "memory",
+   "vertical": true,
+   "blackout": false,
+   "focus": [
+    0.487,
+    0.412
+   ],
+   "wide": true
+  },
+  "s66": {
+   "title": "任盈盈脱险之后",
+   "cue": [
+    "robe",
+    0.87,
+    -4
+   ],
+   "duration": 2.8,
+   "theme": "memory",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.5,
+    0.445
+   ]
+  },
+  "s67": {
+   "title": "小师妹诀别",
+   "cue": [
+    "robe",
+    0.87,
+    -4
+   ],
+   "duration": 2.8,
+   "theme": "memory",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.51,
+    0.408
+   ]
+  },
+  "s68": {
+   "title": "圣堂来客，光中人影",
+   "cue": [
+    "gust",
+    0.73,
+    -2
+   ],
+   "duration": 2.67,
+   "theme": "power",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.51,
+    0.45
+   ]
+  },
+  "s69": {
+   "title": "群侠论剑开擂",
+   "cue": [
+    "gust",
+    0.73,
+    -2
+   ],
+   "duration": 2.67,
+   "theme": "power",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.492,
+    0.386
+   ]
+  },
+  "s70": {
+   "title": "盟主受贺时传来急报",
+   "cue": [
+    "bell",
+    1.02,
+    -6
+   ],
+   "duration": 2.86,
+   "theme": "oath",
+   "vertical": false,
+   "blackout": false,
+   "focus": [
+    0.495,
+    0.43
+   ]
+  },
+  "s71": {
+   "title": "海上决战，分兵迎敌",
+   "cue": [
+    "gust",
+    0.73,
+    -2
+   ],
+   "duration": 2.67,
+   "theme": "power",
+   "vertical": true,
+   "blackout": false
+  },
+  "s72": {
+   "title": "四门告捷，归途前的镜子",
+   "cue": [
+    "gust",
+    0.73,
+    -2
+   ],
+   "duration": 2.67,
+   "theme": "power",
+   "vertical": true,
+   "blackout": false
+  }
+ },
+ "events": {
+  "original/32": {
+   "37b08c2fd08b1ecba4": "s01"
+  },
+  "dragon/13": {
+   "69b76ea0412ef88aa7": "s01"
+  },
+  "original/54": {
+   "item145": "s02"
+  },
+  "dragon/19": {
+   "item145": "s02"
+  },
+  "original/90": {
+   "842e0a98c48737efe4": "s03"
+  },
+  "dragon/266": {
+   "5bb47b4487a7c3f55a": "s03"
+  },
+  "dragon/291": {
+   "5bb47b4487a7c3f55a": "s03"
+  },
+  "original/148": {
+   "6a34c723e173b5b365": "s04"
+  },
+  "dragon/1062": {
+   "6a34c723e173b5b365": "s04"
+  },
+  "original/157": {
+   "a60277d708afbc455b": "s05"
+  },
+  "dragon/313": {
+   "46c43021bf343177c9": "s05"
+  },
+  "original/206": {
+   "4d48d01c5af0335717": "s06"
+  },
+  "original/214": {
+   "4d48d01c5af0335717": "s06"
+  },
+  "original/219": {
+   "4d48d01c5af0335717": "s06"
+  },
+  "original/220": {
+   "4d48d01c5af0335717": "s06"
+  },
+  "dragon/901": {
+   "3c39eab430bcd84a0a": "s06"
+  },
+  "dragon/915": {
+   "3c39eab430bcd84a0a": "s06"
+  },
+  "original/276": {
+   "9473c645cc85cae29e": "s07"
+  },
+  "dragon/804": {
+   "0df675daa4e8ba970f": "s07"
+  },
+  "original/284": {
+   "954794156484f06a51": "s08"
+  },
+  "dragon/752": {
+   "c04110480c5512ed81": "s08"
+  },
+  "original/320": {
+   "c4308c97f1c0829fd7": "s09"
+  },
+  "dragon/890": {
+   "c4308c97f1c0829fd7": "s09"
+  },
+  "dragon/911": {
+   "c4308c97f1c0829fd7": "s09"
+  },
+  "original/343": {
+   "0452d27e63646e0601": "s10"
+  },
+  "original/344": {
+   "0452d27e63646e0601": "s10"
+  },
+  "dragon/385": {
+   "0452d27e63646e0601": "s10"
+  },
+  "original/363": {
+   "fc60eb5e1ef87dd137": "s11"
+  },
+  "dragon/416": {
+   "cf9960cd73debec886": "s11",
+   "44afb32794941acb51": "s53"
+  },
+  "original/394": {
+   "6413a360e55829fd06": "s12"
+  },
+  "dragon/215": {
+   "99b018eecb17d2d321": "s12"
+  },
+  "original/412": {
+   "0b57c27d459674443d": "s13"
+  },
+  "dragon/1050": {
+   "0b57c27d459674443d": "s13"
+  },
+  "original/651": {
+   "item157": "s17"
+  },
+  "dragon/208": {
+   "item157": "s17"
+  },
+  "original/656": {
+   "item149": "s18"
+  },
+  "dragon/55": {
+   "item149": "s18"
+  },
+  "original/691": {
+   "9a56392b126d5e641a": "s19"
+  },
+  "original/33": {
+   "882a2c4ea8cc824a55": "s20"
+  },
+  "original/65": {
+   "19b50a7e5d15c9d6b0": "s22"
+  },
+  "original/115": {
+   "02372a99f4766d0689": "s23"
+  },
+  "original/242": {
+   "adcf24d937fe7b3673": "s24"
+  },
+  "original/277": {
+   "638928b9cca334fae1": "s25"
+  },
+  "original/390": {
+   "b60c0f2704fd2e113b": "s26"
+  },
+  "original/426": {
+   "80f33856cb0f830a5f": "s27"
+  },
+  "original/436": {
+   "f15fd490ce23fcd2ac": "s28"
+  },
+  "original/442": {
+   "item94": "s29"
+  },
+  "original/462": {
+   "1dc202b6affd6c46c7": "s30"
+  },
+  "original/466": {
+   "baa976c88552b6fbb9": "s31"
+  },
+  "original/469": {
+   "aede45ba125e1b8e92": "s31"
+  },
+  "original/484": {
+   "6c06746e8aa5092300": "s32"
+  },
+  "original/531": {
+   "a33f7b45a9e86d2637": "s33"
+  },
+  "original/599": {
+   "b834ffc4d35ed412ea": "s34"
+  },
+  "original/636": {
+   "1e8937dfe2f46ec36c": "s35"
+  },
+  "original/637": {
+   "11c1603baa4e70bfb9": "s35"
+  },
+  "original/932": {
+   "8fdef55dc2244831d4": "s36"
+  },
+  "original/936": {
+   "40e5b4752c86877df5": "s37"
+  },
+  "original/1015": {
+   "079817b81cb958458f": "s38",
+   "6c117e4d0c9e8ac32e": "s38"
+  },
+  "dragon/691": {
+   "1701ebf80649b4d9e3": "s39"
+  },
+  "dragon/692": {
+   "ea286f8e27ea6d1ee8": "s39"
+  },
+  "dragon/33": {
+   "90fbcaec82aff860d5": "s40"
+  },
+  "dragon/41": {
+   "2b6e3c9fe897683209": "s41"
+  },
+  "dragon/52": {
+   "cb357c84b166ecca17": "s42"
+  },
+  "dragon/62": {
+   "642d5f1b87dfd388d4": "s43"
+  },
+  "dragon/212": {
+   "item36": "s44"
+  },
+  "dragon/227": {
+   "635f8fea06584fd032": "s45"
+  },
+  "dragon/242": {
+   "4a4646cc1d41fc3d43": "s46"
+  },
+  "dragon/285": {
+   "917b54003dd13a07a3": "s47"
+  },
+  "dragon/298": {
+   "186f95b47bd0a427f2": "s48"
+  },
+  "dragon/301": {
+   "9139ae7942c69dd8af": "s49"
+  },
+  "dragon/315": {
+   "362a66f2234c27d5f7": "s50"
+  },
+  "dragon/344": {
+   "a8d142afec5313fe96": "s51"
+  },
+  "dragon/346": {
+   "b8acfe711bae36295a": "s52"
+  },
+  "dragon/456": {
+   "640dd6252857aab614": "s54"
+  },
+  "dragon/458": {
+   "3bd86fe43882b692e2": "s55"
+  },
+  "dragon/466": {
+   "3dcd302d25f3124eb0": "s56"
+  },
+  "dragon/502": {
+   "9b24e36230909a8bb8": "s56"
+  },
+  "dragon/483": {
+   "82565a4533b336ec33": "s57"
+  },
+  "dragon/498": {
+   "58b174703bace26baa": "s58"
+  },
+  "dragon/511": {
+   "d337317f5a3085b9fc": "s58"
+  },
+  "dragon/512": {
+   "afa3b9f795dcb3f1a3": "s59"
+  },
+  "dragon/523": {
+   "e0b4abd00a50e0f83f": "s60"
+  },
+  "dragon/556": {
+   "0e63c5f1cf1b49fbc1": "s61"
+  },
+  "dragon/566": {
+   "006ba9c121228ff976": "s62",
+   "c944f45c5802405462": "s63"
+  },
+  "dragon/634": {
+   "543a32f71ec0356550": "s64"
+  },
+  "dragon/883": {
+   "2f978004bc743b9e37": "s65"
+  },
+  "dragon/887": {
+   "7c1a02872629d944d3": "s66"
+  },
+  "dragon/908": {
+   "c5bf8da8076b09c316": "s67"
+  },
+  "dragon/882": {
+   "5fdd4cc1e61cb611af": "s68",
+   "35d1fac83a76bb35e9": "s68",
+   "7bbd54604e32ee2776": "s68",
+   "bf433ea9635444b037": "s68"
+  },
+  "dragon/928": {
+   "e791ebd5c4741333bc": "s69"
+  },
+  "dragon/944": {
+   "716b67a9c5262f18d7": "s70"
+  },
+  "dragon/996": {
+   "9e5f7f6a1273368663": "s71"
+  },
+  "dragon/1000": {
+   "32db08e71b2eeb1875": "s72"
+  }
+ }
+}

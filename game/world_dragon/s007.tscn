@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world_dragon/adapt53.gd" id="1"]
+
+[ext_resource type="ArrayMesh" path="res://world_dragon/s007/join_joined.res" id="ad_joined"]
+[ext_resource type="ArrayMesh" path="res://world_dragon/s007/join_blade.res" id="ad_blade"]
+[ext_resource type="ArrayMesh" path="res://world_dragon/s007/join_falcon.res" id="ad_falcon"]
+
+[node name="Dragon007" type="Node"]
+script = ExtResource("1")
+data_dir = "res://world_dragon/s007"
+art_dir = "res://world/s007"
+joined = ExtResource("ad_joined")
+joined_kinds = "rune"
+furniture = {"blade":ExtResource("ad_blade"), "falcon":ExtResource("ad_falcon")}

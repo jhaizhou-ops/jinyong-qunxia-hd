@@ -1,0 +1,1 @@
+{"models":{"dr-lilaohan":"res://world_dragon/actors/dr-lilaohan.scn"},"placements":[{"key":"101-1","ev":1,"name":"黎老漢","model":"dr-lilaohan","gx":15,"gz":27,"dx":0,"dz":0,"height":1.96,"yaw":4.7124,"yaw_rel":0,"hide_pics":[3570],"remove_props":[],"present_when":"event_pic_in_hide_pics"}]}

@@ -1,0 +1,28 @@
+--- a/drivers/apple_embedded/os_apple_embedded.mm
++++ b/drivers/apple_embedded/os_apple_embedded.mm
+@@ -803,7 +803,11 @@
+ 
+ 		[GDTAppDelegateService.viewController.godotView startRendering];
+ 
+-		audio_driver.start();
++		// Resume only the backend chosen at initialization. The embedded CoreAudio
++		// member can still hold a unit after an init failure or Dummy fallback.
++		if (AudioDriver::get_singleton() == &audio_driver) {
++			audio_driver.start();
++		}
+ 	}
+ }
+ 
+--- a/drivers/coreaudio/audio_driver_coreaudio.mm
++++ b/drivers/coreaudio/audio_driver_coreaudio.mm
+@@ -194,7 +194,9 @@
+ 		AudioBufferList *ioData) {
+ 	AudioDriverCoreAudio *ad = static_cast<AudioDriverCoreAudio *>(inRefCon);
+ 
+-	if (!ad->active || !ad->try_lock()) {
++	// Never let an unselected CoreAudio unit run the mixer alongside Dummy.
++	// Reuse the existing silence path; do not block the realtime thread.
++	if (AudioDriver::get_singleton() != ad || !ad->active || !ad->try_lock()) {
+ 		for (unsigned int i = 0; i < ioData->mNumberBuffers; i++) {
+ 			AudioBuffer *abuf = &ioData->mBuffers[i];
+ 			memset(abuf->mData, 0, abuf->mDataByteSize);

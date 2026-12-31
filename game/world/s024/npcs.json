@@ -1,0 +1,191 @@
+{
+ "placements": [
+  {
+   "key": "024-1",
+   "ev": 1,
+   "name": "苗人鳳",
+   "model": "c024-miaorenfeng",
+   "gx": 34,
+   "gz": 31,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2606
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "024-2",
+   "ev": 2,
+   "name": "單鉤客",
+   "model": "c024-hook",
+   "gx": 36,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.785,
+   "yaw": 3.6648,
+   "lift": null,
+   "hide_pics": [
+    2612
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "024-3",
+   "ev": 3,
+   "name": "單鉤客",
+   "model": "c024-hook",
+   "gx": 36,
+   "gz": 30,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.785,
+   "yaw": 3.6648,
+   "lift": null,
+   "hide_pics": [
+    2612
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "024-4",
+   "ev": 4,
+   "name": "雙鉤客",
+   "model": "c024-hooks",
+   "gx": 34,
+   "gz": 29,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.75,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2610
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "024-5",
+   "ev": 5,
+   "name": "雙鉤客",
+   "model": "c024-hooks",
+   "gx": 32,
+   "gz": 28,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.75,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2610
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "024-6",
+   "ev": 6,
+   "name": "單鉤客",
+   "model": "c024-hook",
+   "gx": 33,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.785,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2611
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "024-7",
+   "ev": 7,
+   "name": "雙鉤客",
+   "model": "c024-hooks",
+   "gx": 31,
+   "gz": 30,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.75,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2609
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "024-8-c024-miao-blind",
+   "ev": 8,
+   "name": "苗人鳳",
+   "model": "c024-miao-blind",
+   "gx": 17,
+   "gz": 23,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.715,
+   "yaw": 0.0002,
+   "lift": null,
+   "hide_pics": [
+    2607
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "024-8-c024-miao-chair",
+   "ev": 8,
+   "name": "苗人鳳",
+   "model": "c024-miao-chair",
+   "gx": 17,
+   "gz": 23,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.715,
+   "yaw": 0.0002,
+   "lift": null,
+   "hide_pics": [
+    2608
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "c024-miaorenfeng": "res://world/actors/npc_c024-miaorenfeng.glb",
+  "c024-hook": "res://world/actors/npc_c024-hook.glb",
+  "c024-hooks": "res://world/actors/npc_c024-hooks.glb",
+  "c024-miao-blind": "res://world/actors/npc_c024-miao-blind.glb",
+  "c024-miao-chair": "res://world/actors/npc_c024-miao-chair.glb"
+ }
+}

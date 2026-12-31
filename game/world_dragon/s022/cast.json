@@ -1,0 +1,1 @@
+{"models":{"dr-renchuzi":"res://world_dragon/actors/dr-renchuzi.scn"},"placements":[{"key":"022-5","ev":5,"name":"人廚子","model":"dr-renchuzi","gx":24,"gz":16,"dx":0,"dz":0,"height":2.1,"yaw":4.9742,"yaw_rel":0,"hide_pics":[3512],"remove_props":[],"present_when":"event_pic_in_hide_pics","follow_xy":true}]}

@@ -1,0 +1,1 @@
+{"defaultWidth":51,"base":[31,25],"followSpan":28,"eyeLift":1.396,"sun":{"target":[31,0,31],"half":39,"near":1,"far":145},"camRange":170.0,"camDist":82.0,"insideNote":"室内抬俯角规则未转（含场景自定义变量），按默认俯角","inside":{"expr":"true","width":29,"elev":0.866},"motion":[{"mesh":5,"ev":0,"pic":1478,"angle":-1.719}]}

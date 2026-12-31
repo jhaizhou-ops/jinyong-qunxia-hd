@@ -1,0 +1,1 @@
+{"models":{"f029-pose":"res://world/actors/npc_f029-pose.glb"},"placements":[{"key":"064-0","ev":0,"name":"田伯光","model":"f029-pose","gx":17,"gz":15,"dx":0,"dz":0,"height":2.485,"yaw":4.4502,"yaw_rel":-0.524,"hide_pics":[2956,2957,2958,2959,2960,2961,2962],"remove_props":[],"present_when":"event_pic_in_hide_pics","follow_xy":true}]}

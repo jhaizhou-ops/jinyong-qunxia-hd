@@ -1,0 +1,328 @@
+{
+ "placements": [
+  {
+   "key": "071-4",
+   "ev": 4,
+   "name": "洪安通（多格贴图另一格）",
+   "model": null,
+   "gx": null,
+   "gz": null,
+   "dx": null,
+   "dz": null,
+   "height": null,
+   "yaw": null,
+   "lift": null,
+   "hide_pics": [
+    3397
+   ],
+   "hide_only": true,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "071-3",
+   "ev": 3,
+   "name": "洪安通",
+   "model": "f071-throne",
+   "gx": 29,
+   "gz": 11,
+   "dx": 0.0,
+   "dz": -0.035,
+   "height": 1.82,
+   "yaw": 4.7124,
+   "lift": 0.104,
+   "hide_pics": [
+    3396
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": "洪安通坐在 Codex「教主座台」（矮台基约 0.1 格高、带背屏）上，模型只有宝座椅：台基保留不清，模型按台基面高度抬约 0.1 格",
+   "follow_xy": null
+  },
+  {
+   "key": "071-5",
+   "ev": 5,
+   "name": "神龍教徒",
+   "model": "g-shenlong",
+   "gx": 24,
+   "gz": 38,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.7596,
+   "lift": null,
+   "hide_pics": [
+    3391
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "071-6",
+   "ev": 6,
+   "name": "神龍教徒",
+   "model": "g-shenlong",
+   "gx": 21,
+   "gz": 26,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.7596,
+   "lift": null,
+   "hide_pics": [
+    3391
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "071-7",
+   "ev": 7,
+   "name": "神龍教徒",
+   "model": "g-shenlong",
+   "gx": 30,
+   "gz": 22,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.9734,
+   "lift": null,
+   "hide_pics": [
+    3392
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "071-8",
+   "ev": 8,
+   "name": "神龍教徒",
+   "model": "g-shenlong",
+   "gx": 41,
+   "gz": 32,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.1884,
+   "lift": null,
+   "hide_pics": [
+    3394
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "071-9",
+   "ev": 9,
+   "name": "神龍教徒",
+   "model": "g-shenlong",
+   "gx": 37,
+   "gz": 25,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.9734,
+   "lift": null,
+   "hide_pics": [
+    3392
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "071-10",
+   "ev": 10,
+   "name": "神龍教徒",
+   "model": "g-shenlong",
+   "gx": 34,
+   "gz": 43,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.1884,
+   "lift": null,
+   "hide_pics": [
+    3394
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "071-11",
+   "ev": 11,
+   "name": "神龍教徒",
+   "model": "g-shenlong",
+   "gx": 26,
+   "gz": 13,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.7596,
+   "lift": null,
+   "hide_pics": [
+    3391
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "071-12",
+   "ev": 12,
+   "name": "神龍教徒",
+   "model": "g-shenlong",
+   "gx": 26,
+   "gz": 15,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.7596,
+   "lift": null,
+   "hide_pics": [
+    3391
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "071-13",
+   "ev": 13,
+   "name": "神龍教徒",
+   "model": "g-shenlong",
+   "gx": 26,
+   "gz": 17,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.7596,
+   "lift": null,
+   "hide_pics": [
+    3391
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "071-14",
+   "ev": 14,
+   "name": "神龍教徒",
+   "model": "g-shenlong",
+   "gx": 26,
+   "gz": 19,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.7596,
+   "lift": null,
+   "hide_pics": [
+    3391
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "071-15",
+   "ev": 15,
+   "name": "神龍教徒",
+   "model": "g-shenlong",
+   "gx": 32,
+   "gz": 13,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.1884,
+   "lift": null,
+   "hide_pics": [
+    3394
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "071-16",
+   "ev": 16,
+   "name": "神龍教徒",
+   "model": "g-shenlong",
+   "gx": 32,
+   "gz": 15,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.1884,
+   "lift": null,
+   "hide_pics": [
+    3394
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "071-17",
+   "ev": 17,
+   "name": "神龍教徒",
+   "model": "g-shenlong",
+   "gx": 32,
+   "gz": 17,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.1884,
+   "lift": null,
+   "hide_pics": [
+    3394
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "071-18",
+   "ev": 18,
+   "name": "神龍教徒",
+   "model": "g-shenlong",
+   "gx": 32,
+   "gz": 19,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.1884,
+   "lift": null,
+   "hide_pics": [
+    3394
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "f071-throne": "res://world/actors/npc_f071-throne.glb",
+  "g-shenlong": "res://world/actors/npc_g-shenlong.glb"
+ }
+}

@@ -1,0 +1,182 @@
+{
+  "alias_textures": {
+    "res://world_dragon/s007": {
+      "t8": "crypt_floor7"
+    },
+    "res://world_dragon/s010": {
+      "t8": "crypt_floor10"
+    },
+    "res://world_dragon/s013": {
+      "t7": "crypt_floor13"
+    }
+  },
+  "meshes": {
+    "res://world/s042/mesh/g1.res": "crypt_o42_g1",
+    "res://world/s042/mesh_mobile/g1.res": "crypt_o42_g1_lite",
+    "res://world/s083/mesh/g5.res": "crypt_o83_g5",
+    "res://world/s083/mesh_mobile/g5.res": "crypt_o83_g5_lite"
+  },
+  "textures": {
+    "res://world/s005": {
+      "cavernPaint": "quartz"
+    },
+    "res://world/s007": {
+      "cavernPaint": "cinnabar"
+    },
+    "res://world/s010": {
+      "cavernPaint": "icevault"
+    },
+    "res://world/s013": {
+      "cavernPaint": "crypt_cells"
+    },
+    "res://world/s018": {
+      "cavernPaint": "crypt_gold"
+    },
+    "res://world/s041": {
+      "cavernPaint": "grotto"
+    },
+    "res://world/s042": {
+      "t4": "crypt_trim42",
+      "t5": "crypt_jade",
+      "t8": "crypt_statue"
+    },
+    "res://world/s065": {
+      "cavernPaint": "grotto"
+    },
+    "res://world/s066": {
+      "cavernPaint": "quartz"
+    },
+    "res://world/s072": {
+      "cavernPaint": "icevault"
+    },
+    "res://world/s074": {
+      "cavernPaint": "cinnabar"
+    },
+    "res://world/s079": {
+      "cavernPaint": "quartz"
+    },
+    "res://world/s082": {
+      "cavernPaint": "crypt_cells"
+    },
+    "res://world/s083": {
+      "cavernPaint": "crypt_gold"
+    },
+    "res://world_dragon/s005": {
+      "cavernPaint": "quartz"
+    },
+    "res://world_dragon/s018": {
+      "cavernPaint": "crypt_gold"
+    },
+    "res://world_dragon/s065": {
+      "cavernPaint": "grotto"
+    },
+    "res://world_dragon/s074": {
+      "cavernPaint": "cinnabar"
+    },
+    "res://world_dragon/s079": {
+      "cavernPaint": "quartz"
+    },
+    "res://world_dragon/s082": {
+      "cavernPaint": "crypt_cells"
+    },
+    "res://world_dragon/s083": {
+      "cavernPaint": "crypt_cells"
+    },
+    "res://world_dragon/s084": {
+      "cavernPaint": "cinnabar"
+    },
+    "res://world_dragon/s085": {
+      "cavernPaint": "icevault"
+    }
+  },
+  "uniform_vectors": {},
+  "uniforms": {
+    "res://world/s005": {
+      "brocadePaint": "cavernPaint",
+      "meadowMap": "t4"
+    },
+    "res://world/s007": {
+      "brocadePaint": "cavernPaint",
+      "meadowMap": "t4"
+    },
+    "res://world/s010": {
+      "brocadePaint": "cavernPaint",
+      "meadowMap": "t4"
+    },
+    "res://world/s013": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world/s018": {
+      "brocadePaint": "cavernPaint",
+      "meadowMap": "t5",
+      "rugPaint": "t4"
+    },
+    "res://world/s041": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world/s042": {
+      "rugPaint": "t4"
+    },
+    "res://world/s065": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world/s066": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world/s072": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world/s074": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world/s079": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world/s082": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world/s083": {
+      "brocadePaint": "cavernPaint",
+      "meadowMap": "t5",
+      "rugPaint": "t4"
+    },
+    "res://world_dragon/s005": {
+      "brocadePaint": "cavernPaint",
+      "meadowMap": "t4"
+    },
+    "res://world_dragon/s018": {
+      "brocadePaint": "cavernPaint",
+      "meadowMap": "t5",
+      "rugPaint": "t4"
+    },
+    "res://world_dragon/s065": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world_dragon/s074": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world_dragon/s079": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world_dragon/s082": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world_dragon/s083": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world_dragon/s084": {
+      "brocadePaint": "cavernPaint",
+      "meadowMap": "t4"
+    },
+    "res://world_dragon/s085": {
+      "brocadePaint": "cavernPaint",
+      "meadowMap": "t4"
+    }
+  },
+  "unused": {
+    "res://world/s042": [
+      "t6",
+      "t11"
+    ]
+  }
+}

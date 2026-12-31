@@ -1,0 +1,48 @@
+{
+ "placements": [
+  {
+   "key": "075-1",
+   "ev": 1,
+   "name": "郭靖",
+   "model": "f055-pose",
+   "gx": 25,
+   "gz": 12,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.68,
+   "yaw": 4.48,
+   "lift": null,
+   "hide_pics": [
+    3044
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "075-2",
+   "ev": 2,
+   "name": "黃蓉",
+   "model": "f056-pose",
+   "gx": 27,
+   "gz": 12,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.68,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    3045
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "f055-pose": "res://world/actors/npc_f055-pose.glb",
+  "f056-pose": "res://world/actors/npc_f056-pose.glb"
+ }
+}

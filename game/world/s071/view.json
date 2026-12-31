@@ -1,0 +1,25 @@
+{
+ "defaultWidth": 74,
+ "base": [
+  29,
+  25
+ ],
+ "followSpan": 51,
+ "eyeLift": 1.396,
+ "sun": {
+  "target": [
+   29,
+   0,
+   24
+  ],
+  "half": 39,
+  "near": 1,
+  "far": 145
+ },
+ "insideNote": "室内抬俯角规则未转（含场景自定义变量），按默认俯角",
+ "inside": {
+  "expr": "true",
+  "width": 29,
+  "elev": 0.866
+ }
+}

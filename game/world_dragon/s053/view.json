@@ -1,0 +1,1 @@
+{"defaultWidth":68.0,"base":[24.0,32.0],"followSpan":45.0,"eyeLift":1.294,"sun":{"target":[31.0,0.0,31.0],"half":39.0,"near":1.0,"far":145.0},"insideNote":"室内抬俯角规则未转（含场景自定义变量），按默认俯角","motion":[{"mesh":34,"ev":5,"pic":1234,"axis":"y","angle":1.42}],"switches":[{"x":23,"z":24,"mesh":5,"variant":"open_5"}]}

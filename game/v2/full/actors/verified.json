@@ -1,0 +1,751 @@
+{
+	"res://world/actors/npc_c011-blond.glb": [
+		"res://v2/full/actors/npc_c011-blond.scn",
+		"res://.godot/imported/npc_c011-blond.glb-1a597ce69ae3655871010f4c20a78e2d.scn",
+		1797578676,
+		1797497077,
+		1797596996
+	],
+	"res://world/actors/npc_c011-brownfall.glb": [
+		"res://v2/full/actors/npc_c011-brownfall.scn",
+		"res://.godot/imported/npc_c011-brownfall.glb-e11c1f102e6056d3a8e225943e1fc6aa.scn",
+		1797578674,
+		1797497076,
+		1797596996
+	],
+	"res://world/actors/npc_c011-brownkneel.glb": [
+		"res://v2/full/actors/npc_c011-brownkneel.scn",
+		"res://.godot/imported/npc_c011-brownkneel.glb-987ee2ef6a156e62fa0f796ca9a98d0f.scn",
+		1797578672,
+		1797497077,
+		1797596996
+	],
+	"res://world/actors/npc_c011-elderstaff.glb": [
+		"res://v2/full/actors/npc_c011-elderstaff.scn",
+		"res://.godot/imported/npc_c011-elderstaff.glb-1e42b9c84b67d6565d70e39a62ead00e.scn",
+		1797578697,
+		1797497078,
+		1797596996
+	],
+	"res://world/actors/npc_c011-greylie.glb": [
+		"res://v2/full/actors/npc_c011-greylie.scn",
+		"res://.godot/imported/npc_c011-greylie.glb-08715f75079a5d7ddad8e8a12b567ab8.scn",
+		1797578696,
+		1797497077,
+		1797596996
+	],
+	"res://world/actors/npc_c011-greysmall.glb": [
+		"res://v2/full/actors/npc_c011-greysmall.scn",
+		"res://.godot/imported/npc_c011-greysmall.glb-08eb5a1744bcef9acc6bbe37cc5c2f0d.scn",
+		1797578694,
+		1797497076,
+		1797596996
+	],
+	"res://world/actors/npc_c011-oldmonk-sit.glb": [
+		"res://v2/full/actors/npc_c011-oldmonk-sit.scn",
+		"res://.godot/imported/npc_c011-oldmonk-sit.glb-e4e86f4859ef75839a443bcfe143fcae.scn",
+		1797578692,
+		1797558655,
+		1797596996
+	],
+	"res://world/actors/npc_c011-oldmonk.glb": [
+		"res://v2/full/actors/npc_c011-oldmonk.scn",
+		"res://.godot/imported/npc_c011-oldmonk.glb-26411143ebf8fa7cea5da12cf4f7df36.scn",
+		1797578690,
+		1797497075,
+		1797596996
+	],
+	"res://world/actors/npc_c011-redcrouch.glb": [
+		"res://v2/full/actors/npc_c011-redcrouch.scn",
+		"res://.godot/imported/npc_c011-redcrouch.glb-695a92daa1f89871904be42131b51ec0.scn",
+		1797578689,
+		1797497077,
+		1797596996
+	],
+	"res://world/actors/npc_c011-redfall.glb": [
+		"res://v2/full/actors/npc_c011-redfall.scn",
+		"res://.godot/imported/npc_c011-redfall.glb-2d27f8be9e9cef04578ba44c8aa3e6b3.scn",
+		1797578687,
+		1797497077,
+		1797596996
+	],
+	"res://world/actors/npc_c011-redsaber.glb": [
+		"res://v2/full/actors/npc_c011-redsaber.scn",
+		"res://.godot/imported/npc_c011-redsaber.glb-d5fdb1e913981bf6876fb6b38cbf7f10.scn",
+		1797578685,
+		1797497077,
+		1797596996
+	],
+	"res://world/actors/npc_c011-sitcross.glb": [
+		"res://v2/full/actors/npc_c011-sitcross.scn",
+		"res://.godot/imported/npc_c011-sitcross.glb-d0b85b1ace7426db09115504a805bb4b.scn",
+		1797578670,
+		1797497075,
+		1797596996
+	],
+	"res://world/actors/npc_c011-whitegreen-sit.glb": [
+		"res://v2/full/actors/npc_c011-whitegreen-sit.scn",
+		"res://.godot/imported/npc_c011-whitegreen-sit.glb-99c9be29402aa3f264ceb2edfd799f4f.scn",
+		1797578702,
+		1797558656,
+		1797596996
+	],
+	"res://world/actors/npc_c011-whitegreen.glb": [
+		"res://v2/full/actors/npc_c011-whitegreen.scn",
+		"res://.godot/imported/npc_c011-whitegreen.glb-ec0a8a4188482cdb12ccb6f49886884c.scn",
+		1797578704,
+		1797497075,
+		1797596996
+	],
+	"res://world/actors/npc_c011-yellowfall.glb": [
+		"res://v2/full/actors/npc_c011-yellowfall.scn",
+		"res://.godot/imported/npc_c011-yellowfall.glb-828763352b76cc0893ae74152a7f783d.scn",
+		1797578707,
+		1797497076,
+		1797596996
+	],
+	"res://world/actors/npc_c011-yellowlie.glb": [
+		"res://v2/full/actors/npc_c011-yellowlie.scn",
+		"res://.godot/imported/npc_c011-yellowlie.glb-d58e88a2e414b9d69f56366de2997579.scn",
+		1797578709,
+		1797497076,
+		1797596996
+	],
+	"res://world/actors/npc_c011-yellowribbon.glb": [
+		"res://v2/full/actors/npc_c011-yellowribbon.scn",
+		"res://.godot/imported/npc_c011-yellowribbon.glb-33706b21d2ba8801841867b596f5e037.scn",
+		1797578746,
+		1797497076,
+		1797596996
+	],
+	"res://world/actors/npc_c011-yellowsword.glb": [
+		"res://v2/full/actors/npc_c011-yellowsword.scn",
+		"res://.godot/imported/npc_c011-yellowsword.glb-92107bfe531c5e38868171ca5b2d12fe.scn",
+		1797578745,
+		1797497076,
+		1797596996
+	],
+	"res://world/actors/npc_c024-hook.glb": [
+		"res://v2/full/actors/npc_c024-hook.scn",
+		"res://.godot/imported/npc_c024-hook.glb-be36b533702bfb47498c24abfcc41f5a.scn",
+		1797578743,
+		1797503186,
+		1797596996
+	],
+	"res://world/actors/npc_c025-blackcap.glb": [
+		"res://v2/full/actors/npc_c025-blackcap.scn",
+		"res://.godot/imported/npc_c025-blackcap.glb-396f9510cb3c34615676dcd3ceaeca80.scn",
+		1797578737,
+		1797497161,
+		1797596996
+	],
+	"res://world/actors/npc_c025-blacksilver.glb": [
+		"res://v2/full/actors/npc_c025-blacksilver.scn",
+		"res://.godot/imported/npc_c025-blacksilver.glb-77a18e1b481942f87f269797ebdbf7b0.scn",
+		1797578735,
+		1797497163,
+		1797596996
+	],
+	"res://world/actors/npc_c025-brownback.glb": [
+		"res://v2/full/actors/npc_c025-brownback.scn",
+		"res://.godot/imported/npc_c025-brownback.glb-bc5ea3162b15424d4c017c2b7a3e21e3.scn",
+		1797578755,
+		1797497163,
+		1797596996
+	],
+	"res://world/actors/npc_c025-brownstick.glb": [
+		"res://v2/full/actors/npc_c025-brownstick.scn",
+		"res://.godot/imported/npc_c025-brownstick.glb-207ade84df4ac41c8443e86e6058f856.scn",
+		1797578757,
+		1797497164,
+		1797596996
+	],
+	"res://world/actors/npc_c025-brownwhite.glb": [
+		"res://v2/full/actors/npc_c025-brownwhite.scn",
+		"res://.godot/imported/npc_c025-brownwhite.glb-043ddec725eb270c41ab35ab1142534e.scn",
+		1797578758,
+		1797497162,
+		1797596996
+	],
+	"res://world/actors/npc_c025-darkgreen.glb": [
+		"res://v2/full/actors/npc_c025-darkgreen.scn",
+		"res://.godot/imported/npc_c025-darkgreen.glb-fcc24f9d424c4bc39ca27314ae749b03.scn",
+		1797578759,
+		1797497161,
+		1797596996
+	],
+	"res://world/actors/npc_c025-dingchunqiu.glb": [
+		"res://v2/full/actors/npc_c025-dingchunqiu.scn",
+		"res://.godot/imported/npc_c025-dingchunqiu.glb-39d1700628be0be309ec4c34fd757452.scn",
+		1797578760,
+		1797497163,
+		1797596996
+	],
+	"res://world/actors/npc_c025-greysmall.glb": [
+		"res://v2/full/actors/npc_c025-greysmall.scn",
+		"res://.godot/imported/npc_c025-greysmall.glb-105f55bd2a5c9953544dfb8e1a439e3c.scn",
+		1797578753,
+		1797497164,
+		1797596996
+	],
+	"res://world/actors/npc_c025-guojing.glb": [
+		"res://v2/full/actors/npc_c025-guojing.scn",
+		"res://.godot/imported/npc_c025-guojing.glb-5ac7b7a3550084a263208a0af07bfe4c.scn",
+		1797578751,
+		1797497162,
+		1797596996
+	],
+	"res://world/actors/npc_c025-hongantong.glb": [
+		"res://v2/full/actors/npc_c025-hongantong.scn",
+		"res://.godot/imported/npc_c025-hongantong.glb-c3abb14ecf427f62506ad55e136d9250.scn",
+		1797578750,
+		1797497162,
+		1797596996
+	],
+	"res://world/actors/npc_c025-huangrong.glb": [
+		"res://v2/full/actors/npc_c025-huangrong.scn",
+		"res://.godot/imported/npc_c025-huangrong.glb-500ef105382deed3bc8689ec25aff62b.scn",
+		1797578749,
+		1797497163,
+		1797596996
+	],
+	"res://world/actors/npc_c025-huangyaoshi.glb": [
+		"res://v2/full/actors/npc_c025-huangyaoshi.scn",
+		"res://.godot/imported/npc_c025-huangyaoshi.glb-13d988fcda7b06ee22b6f3fda183d731.scn",
+		1797578718,
+		1797497162,
+		1797596996
+	],
+	"res://world/actors/npc_c025-jinlun.glb": [
+		"res://v2/full/actors/npc_c025-jinlun.scn",
+		"res://.godot/imported/npc_c025-jinlun.glb-8050ead6feaff0b0e104cf06a5bf1282.scn",
+		1797578714,
+		1797497164,
+		1797596996
+	],
+	"res://world/actors/npc_c025-moda.glb": [
+		"res://v2/full/actors/npc_c025-moda.scn",
+		"res://.godot/imported/npc_c025-moda.glb-4b5507978a27c58663989943a58394fe.scn",
+		1797578709,
+		1797497163,
+		1797596996
+	],
+	"res://world/actors/npc_c025-ouyangke-fan.glb": [
+		"res://v2/full/actors/npc_c025-ouyangke-fan.scn",
+		"res://.godot/imported/npc_c025-ouyangke-fan.glb-78f72d80fe3e65133a73062e97c94b96.scn",
+		1797578707,
+		1797497162,
+		1797596996
+	],
+	"res://world/actors/npc_c025-qiuchuji.glb": [
+		"res://v2/full/actors/npc_c025-qiuchuji.scn",
+		"res://.godot/imported/npc_c025-qiuchuji.glb-8056c91ea3d1dbec8b0fbe933e4b495c.scn",
+		1797578704,
+		1797497163,
+		1797596996
+	],
+	"res://world/actors/npc_c025-shield.glb": [
+		"res://v2/full/actors/npc_c025-shield.scn",
+		"res://.godot/imported/npc_c025-shield.glb-6651b1f18956a6574fae290b0b69f2f8.scn",
+		1797578703,
+		1797497162,
+		1797596996
+	],
+	"res://world/actors/npc_c025-whitesmall.glb": [
+		"res://v2/full/actors/npc_c025-whitesmall.scn",
+		"res://.godot/imported/npc_c025-whitesmall.glb-8dff07038087da969ef6c245a81f79e0.scn",
+		1797578701,
+		1797497164,
+		1797596996
+	],
+	"res://world/actors/npc_c025-yellowgreen.glb": [
+		"res://v2/full/actors/npc_c025-yellowgreen.scn",
+		"res://.godot/imported/npc_c025-yellowgreen.glb-82c252b7dc35d610f9bed571081e057b.scn",
+		1797578699,
+		1797497163,
+		1797596996
+	],
+	"res://world/actors/npc_d-gaibang.glb": [
+		"res://v2/full/actors/npc_d-gaibang.scn",
+		"res://.godot/imported/npc_d-gaibang.glb-ea8969e4c6fa94b08aeb4a028f621504.scn",
+		1797578722,
+		1797497335,
+		1797596996
+	],
+	"res://world/actors/npc_d-qingcheng.glb": [
+		"res://v2/full/actors/npc_d-qingcheng.scn",
+		"res://.godot/imported/npc_d-qingcheng.glb-2e455271a37c4cb72f98973055767a00.scn",
+		1797578720,
+		1797497335,
+		1797596996
+	],
+	"res://world/actors/npc_d-xueshan.glb": [
+		"res://v2/full/actors/npc_d-xueshan.scn",
+		"res://.godot/imported/npc_d-xueshan.glb-751402f2dcb0d94152000f10c4641f83.scn",
+		1797578727,
+		1797504080,
+		1797596996
+	],
+	"res://world/actors/npc_e083-4103.glb": [
+		"res://v2/full/actors/npc_e083-4103.scn",
+		"res://.godot/imported/npc_e083-4103.glb-d59a44fa171a27cc06e553763bee49a7.scn",
+		1797578716,
+		1797514919,
+		1797596996
+	],
+	"res://world/actors/npc_e083-4105.glb": [
+		"res://v2/full/actors/npc_e083-4105.scn",
+		"res://.godot/imported/npc_e083-4105.glb-98e405040640fbb70b6e080ab81886c9.scn",
+		1797578749,
+		1797514920,
+		1797596996
+	],
+	"res://world/actors/npc_e083-4107.glb": [
+		"res://v2/full/actors/npc_e083-4107.scn",
+		"res://.godot/imported/npc_e083-4107.glb-8d129b6e5e99aa2bbbcffcd2a874d86a.scn",
+		1797578753,
+		1797514921,
+		1797596996
+	],
+	"res://world/actors/npc_e083-4110.glb": [
+		"res://v2/full/actors/npc_e083-4110.scn",
+		"res://.godot/imported/npc_e083-4110.glb-3a507c703c3897a7dadfafb10ebe9a60.scn",
+		1797578758,
+		1797514921,
+		1797596996
+	],
+	"res://world/actors/npc_e083-4111.glb": [
+		"res://v2/full/actors/npc_e083-4111.scn",
+		"res://.godot/imported/npc_e083-4111.glb-3f9958d2c904322219021a78af1083f4.scn",
+		1797578756,
+		1797514922,
+		1797596996
+	],
+	"res://world/actors/npc_e083-4113.glb": [
+		"res://v2/full/actors/npc_e083-4113.scn",
+		"res://.godot/imported/npc_e083-4113.glb-63942314917060cbd257c7b0d2dc7af6.scn",
+		1797578736,
+		1797514920,
+		1797596996
+	],
+	"res://world/actors/npc_e083-4122.glb": [
+		"res://v2/full/actors/npc_e083-4122.scn",
+		"res://.godot/imported/npc_e083-4122.glb-20c5266e910287839c519d92f198366a.scn",
+		1797578739,
+		1797514923,
+		1797596996
+	],
+	"res://world/actors/npc_e083-4123.glb": [
+		"res://v2/full/actors/npc_e083-4123.scn",
+		"res://.godot/imported/npc_e083-4123.glb-178e9955e836f14617afa37be7839579.scn",
+		1797578742,
+		1797514923,
+		1797596996
+	],
+	"res://world/actors/npc_e083-4124.glb": [
+		"res://v2/full/actors/npc_e083-4124.scn",
+		"res://.godot/imported/npc_e083-4124.glb-29da8c0f65a4279ccef7c4d9d6a5fa80.scn",
+		1797578744,
+		1797514924,
+		1797596996
+	],
+	"res://world/actors/npc_e083-4126.glb": [
+		"res://v2/full/actors/npc_e083-4126.scn",
+		"res://.godot/imported/npc_e083-4126.glb-6768842489676fbfa7dc450d65822b62.scn",
+		1797578728,
+		1797514924,
+		1797596996
+	],
+	"res://world/actors/npc_f001-pose.glb": [
+		"res://v2/full/actors/npc_f001-pose.scn",
+		"res://.godot/imported/npc_f001-pose.glb-b4d22e445e5aed2cb0cabe33221ca180.scn",
+		1797578726,
+		1797513944,
+		1797596996
+	],
+	"res://world/actors/npc_f005-pose.glb": [
+		"res://v2/full/actors/npc_f005-pose.scn",
+		"res://.godot/imported/npc_f005-pose.glb-733c6f5c1fdadbed7b419aca4dce0b32.scn",
+		1797578699,
+		1797491221,
+		1797596996
+	],
+	"res://world/actors/npc_f006-pose.glb": [
+		"res://v2/full/actors/npc_f006-pose.scn",
+		"res://.godot/imported/npc_f006-pose.glb-0852766cb87ae5bca70faefc74d04e41.scn",
+		1797578714,
+		1797491063,
+		1797596996
+	],
+	"res://world/actors/npc_f007-pose.glb": [
+		"res://v2/full/actors/npc_f007-pose.scn",
+		"res://.godot/imported/npc_f007-pose.glb-1bf420ef41b96e15509c58138982591b.scn",
+		1797578708,
+		1797514922,
+		1797596996
+	],
+	"res://world/actors/npc_f008-pose.glb": [
+		"res://v2/full/actors/npc_f008-pose.scn",
+		"res://.godot/imported/npc_f008-pose.glb-58b01d2e642600b2f715d636539d07ba.scn",
+		1797578706,
+		1797491088,
+		1797596996
+	],
+	"res://world/actors/npc_f009-pose.glb": [
+		"res://v2/full/actors/npc_f009-pose.scn",
+		"res://.godot/imported/npc_f009-pose.glb-19d9ec13ed491c9fc1dfd63366e90801.scn",
+		1797578703,
+		1797519431,
+		1797596996
+	],
+	"res://world/actors/npc_f011-stand.glb": [
+		"res://v2/full/actors/npc_f011-stand.scn",
+		"res://.godot/imported/npc_f011-stand.glb-e40e61263964c8e26452a9090f461618.scn",
+		1797578677,
+		1797523277,
+		1797596996
+	],
+	"res://world/actors/npc_f018-chengkun.glb": [
+		"res://v2/full/actors/npc_f018-chengkun.scn",
+		"res://.godot/imported/npc_f018-chengkun.glb-3c408bb3d04d155d3bcdd19bb27a1fb2.scn",
+		1797578684,
+		1797523212,
+		1797596996
+	],
+	"res://world/actors/npc_f021-stand.glb": [
+		"res://v2/full/actors/npc_f021-stand.scn",
+		"res://.godot/imported/npc_f021-stand.glb-0707472b11025e101acae6813a0cf1ad.scn",
+		1797578675,
+		1797515087,
+		1797596996
+	],
+	"res://world/actors/npc_f024-pose.glb": [
+		"res://v2/full/actors/npc_f024-pose.scn",
+		"res://.godot/imported/npc_f024-pose.glb-91d1ebc5c1298058d0902a99850f9061.scn",
+		1797578697,
+		1797491005,
+		1797596996
+	],
+	"res://world/actors/npc_f031-pose.glb": [
+		"res://v2/full/actors/npc_f031-pose.scn",
+		"res://.godot/imported/npc_f031-pose.glb-077188ddd1c1a925a170e5da34182046.scn",
+		1797578686,
+		1797491549,
+		1797596996
+	],
+	"res://world/actors/npc_f032-pose.glb": [
+		"res://v2/full/actors/npc_f032-pose.scn",
+		"res://.godot/imported/npc_f032-pose.glb-87451e50b8a62143d57d0fee58c8a28c.scn",
+		1797578665,
+		1797491549,
+		1797596996
+	],
+	"res://world/actors/npc_f033-pose.glb": [
+		"res://v2/full/actors/npc_f033-pose.scn",
+		"res://.godot/imported/npc_f033-pose.glb-7b3e7db3d493f24b359d8e155a4c1997.scn",
+		1797578667,
+		1797491549,
+		1797596996
+	],
+	"res://world/actors/npc_f034-stand.glb": [
+		"res://v2/full/actors/npc_f034-stand.scn",
+		"res://.godot/imported/npc_f034-stand.glb-fce148bb3c40ad80560dd41b74234492.scn",
+		1797578668,
+		1797492483,
+		1797596996
+	],
+	"res://world/actors/npc_f043-pose.glb": [
+		"res://v2/full/actors/npc_f043-pose.scn",
+		"res://.godot/imported/npc_f043-pose.glb-eba84f494c4f574a66885816b67f0357.scn",
+		1797578757,
+		1797491191,
+		1797596996
+	],
+	"res://world/actors/npc_f049-pose.glb": [
+		"res://v2/full/actors/npc_f049-pose.scn",
+		"res://.godot/imported/npc_f049-pose.glb-67db0cce10d6bac4a303e7ed50bfcfe1.scn",
+		1797578729,
+		1797492264,
+		1797596996
+	],
+	"res://world/actors/npc_f051-pose.glb": [
+		"res://v2/full/actors/npc_f051-pose.scn",
+		"res://.godot/imported/npc_f051-pose.glb-1d3de42c38e6cf29ff7a0cd0299c72d8.scn",
+		1797578718,
+		1797492223,
+		1797596996
+	],
+	"res://world/actors/npc_f053-stand.glb": [
+		"res://v2/full/actors/npc_f053-stand.scn",
+		"res://.godot/imported/npc_f053-stand.glb-44144a3444d1ba1771e7469032d8c79e.scn",
+		1797578726,
+		1797503691,
+		1797596996
+	],
+	"res://world/actors/npc_f054-pose.glb": [
+		"res://v2/full/actors/npc_f054-pose.scn",
+		"res://.godot/imported/npc_f054-pose.glb-25e64b7c119b91398955be7f6acbef06.scn",
+		1797578725,
+		1797514799,
+		1797596996
+	],
+	"res://world/actors/npc_f058-stand.glb": [
+		"res://v2/full/actors/npc_f058-stand.scn",
+		"res://.godot/imported/npc_f058-stand.glb-4d012eaa6c71740d4e20b45ffb0effed.scn",
+		1797578720,
+		1797514518,
+		1797596996
+	],
+	"res://world/actors/npc_f063-pose.glb": [
+		"res://v2/full/actors/npc_f063-pose.scn",
+		"res://.godot/imported/npc_f063-pose.glb-f0b50e6b2eb2cb93ee07ead0e59df211.scn",
+		1797578725,
+		1797491268,
+		1797596996
+	],
+	"res://world/actors/npc_f064-pose.glb": [
+		"res://v2/full/actors/npc_f064-pose.scn",
+		"res://.godot/imported/npc_f064-pose.glb-5c05e6a0b87de5042ad91a9a2bd9554a.scn",
+		1797578727,
+		1797492114,
+		1797596996
+	],
+	"res://world/actors/npc_f065-pose.glb": [
+		"res://v2/full/actors/npc_f065-pose.scn",
+		"res://.godot/imported/npc_f065-pose.glb-fb155d9a0972b93ea0ca8ea407712d84.scn",
+		1797578728,
+		1797491288,
+		1797596996
+	],
+	"res://world/actors/npc_f069-pose.glb": [
+		"res://v2/full/actors/npc_f069-pose.scn",
+		"res://.godot/imported/npc_f069-pose.glb-754b11fa90f90f745b7314baec561369.scn",
+		1797578733,
+		1797491894,
+		1797596996
+	],
+	"res://world/actors/npc_f070-pose.glb": [
+		"res://v2/full/actors/npc_f070-pose.scn",
+		"res://.godot/imported/npc_f070-pose.glb-f12e32ed1e2d7614866ac32ef4aafa88.scn",
+		1797578699,
+		1797491962,
+		1797596997
+	],
+	"res://world/actors/npc_f095-quanzhen.glb": [
+		"res://v2/full/actors/npc_f095-quanzhen.scn",
+		"res://.godot/imported/npc_f095-quanzhen.glb-329234c9130b7bcdd56c610f9686ee1f.scn",
+		1797578702,
+		1797523445,
+		1797596997
+	],
+	"res://world/actors/npc_f109-pose.glb": [
+		"res://v2/full/actors/npc_f109-pose.scn",
+		"res://.godot/imported/npc_f109-pose.glb-1b9348dc03446ac31faeee311892ad93.scn",
+		1797578703,
+		1797492223,
+		1797596997
+	],
+	"res://world/actors/npc_g-baituo-girl.glb": [
+		"res://v2/full/actors/npc_g-baituo-girl.scn",
+		"res://.godot/imported/npc_g-baituo-girl.glb-186abc00179e4a36bf7de58e43f71807.scn",
+		1797578708,
+		1797504256,
+		1797596997
+	],
+	"res://world/actors/npc_g-emei.glb": [
+		"res://v2/full/actors/npc_g-emei.scn",
+		"res://.godot/imported/npc_g-emei.glb-1657985202afe274f1b7e76def21288a.scn",
+		1797578748,
+		1797491063,
+		1797596997
+	],
+	"res://world/actors/npc_g-hengshan-nun.glb": [
+		"res://v2/full/actors/npc_g-hengshan-nun.scn",
+		"res://.godot/imported/npc_g-hengshan-nun.glb-0aa41cf7db1e8fe1a420e4cdbf020765.scn",
+		1797578752,
+		1797491587,
+		1797596997
+	],
+	"res://world/actors/npc_g-hengshan.glb": [
+		"res://v2/full/actors/npc_g-hengshan.scn",
+		"res://.godot/imported/npc_g-hengshan.glb-9304874549d2cfa30c7e8e86dc235de7.scn",
+		1797578753,
+		1797491587,
+		1797596997
+	],
+	"res://world/actors/npc_g-hm-recline.glb": [
+		"res://v2/full/actors/npc_g-hm-recline.scn",
+		"res://.godot/imported/npc_g-hm-recline.glb-4325b87952b259342dc119f35198eb34.scn",
+		1797578761,
+		1797497302,
+		1797596997
+	],
+	"res://world/actors/npc_g-hm-seat.glb": [
+		"res://v2/full/actors/npc_g-hm-seat.scn",
+		"res://.godot/imported/npc_g-hm-seat.glb-41a7fe9bf172f23d9de66b980cc705f3.scn",
+		1797578760,
+		1797497303,
+		1797596997
+	],
+	"res://world/actors/npc_g-huashan.glb": [
+		"res://v2/full/actors/npc_g-huashan.scn",
+		"res://.godot/imported/npc_g-huashan.glb-126174c15c8a7c2db0f49400d8843ee3.scn",
+		1797578758,
+		1797491353,
+		1797596997
+	],
+	"res://world/actors/npc_g-kongtong.glb": [
+		"res://v2/full/actors/npc_g-kongtong.scn",
+		"res://.godot/imported/npc_g-kongtong.glb-6e210262886b5d0c86f4e6a618d87fa6.scn",
+		1797578757,
+		1797491088,
+		1797596997
+	],
+	"res://world/actors/npc_g-nanxian.glb": [
+		"res://v2/full/actors/npc_g-nanxian.scn",
+		"res://.godot/imported/npc_g-nanxian.glb-a84268da168158f2bd5e5b3824e53256.scn",
+		1797578736,
+		1797504185,
+		1797596997
+	],
+	"res://world/actors/npc_g-peddler.glb": [
+		"res://v2/full/actors/npc_g-peddler.scn",
+		"res://.godot/imported/npc_g-peddler.glb-0ca785667a2c383da02c42dfd158d834.scn",
+		1797578737,
+		1797514062,
+		1797596997
+	],
+	"res://world/actors/npc_g-qingcheng.glb": [
+		"res://v2/full/actors/npc_g-qingcheng.scn",
+		"res://.godot/imported/npc_g-qingcheng.glb-7cdaff485e2aacbf119009ebfbe5c7c3.scn",
+		1797578738,
+		1797491005,
+		1797596997
+	],
+	"res://world/actors/npc_g-red-fall.glb": [
+		"res://v2/full/actors/npc_g-red-fall.scn",
+		"res://.godot/imported/npc_g-red-fall.glb-07d48900fd6413df0dd01e701811843e.scn",
+		1797578739,
+		1797497303,
+		1797596997
+	],
+	"res://world/actors/npc_g-riyue.glb": [
+		"res://v2/full/actors/npc_g-riyue.scn",
+		"res://.godot/imported/npc_g-riyue.glb-9b2c0f6610e8cdb50b846ae62671f9d3.scn",
+		1797578740,
+		1797491983,
+		1797596997
+	],
+	"res://world/actors/npc_g-shaolin.glb": [
+		"res://v2/full/actors/npc_g-shaolin.scn",
+		"res://.godot/imported/npc_g-shaolin.glb-74978ab68118fbea2c8211b860bd3a3f.scn",
+		1797578744,
+		1797492030,
+		1797596997
+	],
+	"res://world/actors/npc_g-shenlong.glb": [
+		"res://v2/full/actors/npc_g-shenlong.scn",
+		"res://.godot/imported/npc_g-shenlong.glb-8587e00334802dd806a9460469ee40f1.scn",
+		1797578745,
+		1797497274,
+		1797596997
+	],
+	"res://world/actors/npc_g-taishan.glb": [
+		"res://v2/full/actors/npc_g-taishan.scn",
+		"res://.godot/imported/npc_g-taishan.glb-a4f2176161249b1505ae4c75c582b489.scn",
+		1797578747,
+		1797491587,
+		1797596997
+	],
+	"res://world/actors/npc_g-tiezhang.glb": [
+		"res://v2/full/actors/npc_g-tiezhang.scn",
+		"res://.godot/imported/npc_g-tiezhang.glb-c1beb8d649b20cf644a469bd78f98bb0.scn",
+		1797578712,
+		1797491398,
+		1797596997
+	],
+	"res://world/actors/npc_g-whitestaff.glb": [
+		"res://v2/full/actors/npc_g-whitestaff.scn",
+		"res://.godot/imported/npc_g-whitestaff.glb-1027c92a59189b35baab2a8effa70b4c.scn",
+		1797578710,
+		1797497162,
+		1797596997
+	],
+	"res://world/actors/npc_g-wudang.glb": [
+		"res://v2/full/actors/npc_g-wudang.scn",
+		"res://.godot/imported/npc_g-wudang.glb-93c8b6d8306eff00a6a327d05f8700fc.scn",
+		1797578707,
+		1797491220,
+		1797596997
+	],
+	"res://world/actors/npc_g-wudu.glb": [
+		"res://v2/full/actors/npc_g-wudu.scn",
+		"res://.godot/imported/npc_g-wudu.glb-718aa5e85edf21ee39800eb4c80904d7.scn",
+		1797578705,
+		1797491143,
+		1797596997
+	],
+	"res://world/actors/npc_g-xiaoer.glb": [
+		"res://v2/full/actors/npc_g-xiaoer.scn",
+		"res://.godot/imported/npc_g-xiaoer.glb-f13281f4d98446233a60eafedb4395db.scn",
+		1797578667,
+		1797491633,
+		1797596997
+	],
+	"res://world/actors/npc_g-xingxiu.glb": [
+		"res://v2/full/actors/npc_g-xingxiu.scn",
+		"res://.godot/imported/npc_g-xingxiu.glb-2ea69219b3cb1dc76a1ba653c03a38e2.scn",
+		1797578686,
+		1797491117,
+		1797596997
+	],
+	"res://world/actors/npc_g-yellowstaff.glb": [
+		"res://v2/full/actors/npc_g-yellowstaff.scn",
+		"res://.godot/imported/npc_g-yellowstaff.glb-380fc301cf3a533352e679944420b951.scn",
+		1797578691,
+		1797497046,
+		1797596997
+	],
+	"res://world/actors/npc_g-zhanggui.glb": [
+		"res://v2/full/actors/npc_g-zhanggui.scn",
+		"res://.godot/imported/npc_g-zhanggui.glb-9e52d8db2732f4f0095a7024d92ac204.scn",
+		1797578692,
+		1797491633,
+		1797596997
+	],
+	"res://world/actors/npc_h039-pose.glb": [
+		"res://v2/full/actors/npc_h039-pose.scn",
+		"res://.godot/imported/npc_h039-pose.glb-835730ae06eb9c59e6656fd81fddca4a.scn",
+		1797578695,
+		1797515085,
+		1797596997
+	],
+	"res://world/actors/npc_h040-pose.glb": [
+		"res://v2/full/actors/npc_h040-pose.scn",
+		"res://.godot/imported/npc_h040-pose.glb-502d28f4ead9ea3c3d880e761c7cd0c0.scn",
+		1797578696,
+		1797515086,
+		1797596997
+	],
+	"res://world/actors/npc_h041-zhangsan.glb": [
+		"res://v2/full/actors/npc_h041-zhangsan.scn",
+		"res://.godot/imported/npc_h041-zhangsan.glb-8b84d9a92e3472053a43fb547b68e081.scn",
+		1797578698,
+		1797515083,
+		1797596997
+	],
+	"res://world/actors/npc_h042-lisi.glb": [
+		"res://v2/full/actors/npc_h042-lisi.scn",
+		"res://.godot/imported/npc_h042-lisi.glb-6e54b55d0a5c9a5992cbaaea451e164b.scn",
+		1797578673,
+		1797515084,
+		1797596997
+	],
+	"res://world/actors/npc_h074-beichou.glb": [
+		"res://v2/full/actors/npc_h074-beichou.scn",
+		"res://.godot/imported/npc_h074-beichou.glb-001c434a9bf7665892af06d7861b8b14.scn",
+		1797578676,
+		1797514433,
+		1797596997
+	]
+}

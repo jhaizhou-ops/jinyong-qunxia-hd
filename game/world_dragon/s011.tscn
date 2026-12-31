@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world_dragon/adapt53.gd" id="1"]
+
+[ext_resource type="ArrayMesh" path="res://world_dragon/s011/join_joined.res" id="ad_joined"]
+[ext_resource type="ArrayMesh" path="res://world_dragon/s011/join_gate.res" id="ad_gate"]
+[ext_resource type="ArrayMesh" path="res://world_dragon/s011/join_mat.res" id="ad_mat"]
+[ext_resource type="ArrayMesh" path="res://world_dragon/s011/join_sack.res" id="ad_sack"]
+
+[node name="Dragon011" type="Node"]
+script = ExtResource("1")
+data_dir = "res://world_dragon/s011"
+art_dir = "res://world/s011"
+joined = ExtResource("ad_joined")
+joined_kinds = "altar"
+furniture = {"gate":ExtResource("ad_gate"), "mat":ExtResource("ad_mat"), "sack":ExtResource("ad_sack")}

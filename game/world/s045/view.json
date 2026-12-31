@@ -1,0 +1,27 @@
+{
+ "defaultWidth": 50.0,
+ "base": [
+  26.0,
+  29.0
+ ],
+ "followSpan": 27.0,
+ "eyeLift": 1.396,
+ "sun": {
+  "target": [
+   31.0,
+   0.0,
+   31.0
+  ],
+  "half": 39.0,
+  "near": 1.0,
+  "far": 145.0,
+  "dist": 72.0
+ },
+ "inside": {
+  "expr": "hx>=15.5 and hx<37.5 and hz>17.5 and hz<26.5",
+  "width": 30.0,
+  "elev": 0.849
+ },
+ "camRange": 170.0,
+ "camDist": 82.0
+}

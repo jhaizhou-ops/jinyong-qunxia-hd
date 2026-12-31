@@ -1,0 +1,53 @@
+{
+  "meshes": {
+    "res://world/s011/mesh/g3.res": "court_o11_g3",
+    "res://world/s011/mesh_mobile/g3.res": "court_o11_g3_lite"
+  },
+  "textures": {
+    "res://world/s011": {
+      "t13": "summit"
+    },
+    "res://world/s060": {
+      "t10": "outpost",
+      "t11": "caravan_board"
+    },
+    "res://world_dragon/s017": {
+      "t4": "caravan"
+    },
+    "res://world_dragon/s060": {
+      "t9": "outpost"
+    }
+  },
+  "uniform_vectors": {},
+  "uniforms": {
+    "res://world/s011": {
+      "brocadePaint": "t13",
+      "inlay": "t7"
+    },
+    "res://world/s060": {
+      "brocadePaint": "t10",
+      "inlay": "t13"
+    },
+    "res://world_dragon/s017": {
+      "brocadePaint": "t4"
+    },
+    "res://world_dragon/s060": {
+      "brocadePaint": "t9",
+      "rugPaint": "innPaint",
+      "slatePaint": "t9"
+    }
+  },
+  "unused": {
+    "res://world_dragon/s017": [
+      "t5",
+      "t6",
+      "t7",
+      "t8",
+      "t9",
+      "t10",
+      "t11",
+      "t20",
+      "t21"
+    ]
+  }
+}

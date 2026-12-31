@@ -1,0 +1,69 @@
+{
+ "placements": [
+  {
+   "key": "020-4",
+   "ev": 4,
+   "name": "周伯通",
+   "model": "f064-pose",
+   "gx": 27,
+   "gz": 29,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    3077
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "020-13",
+   "ev": 13,
+   "name": "瑛姑",
+   "model": "g-baihua",
+   "gx": 25,
+   "gz": 31,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 5.7596,
+   "lift": null,
+   "hide_pics": [
+    3079
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "020-14",
+   "ev": 14,
+   "name": "一燈",
+   "model": "f065-pose",
+   "gx": 31,
+   "gz": 18,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    3076
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "f064-pose": "res://world/actors/npc_f064-pose.glb",
+  "g-baihua": "res://world/actors/npc_g-baihua.glb",
+  "f065-pose": "res://world/actors/npc_f065-pose.glb"
+ }
+}

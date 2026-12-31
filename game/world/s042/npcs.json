@@ -1,0 +1,111 @@
+{
+ "placements": [
+  {
+   "key": "042-0",
+   "ev": 0,
+   "name": "段譽",
+   "model": "f053-kneel",
+   "gx": 18,
+   "gz": 21,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.295,
+   "yaw": 2.6182,
+   "lift": 0.153,
+   "hide_pics": [
+    3158,
+    3167
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "042-2",
+   "ev": 2,
+   "name": "莽牯朱蛤",
+   "model": "a-zhuha",
+   "gx": 46,
+   "gz": 29,
+   "dx": 0,
+   "dz": 0.46,
+   "height": 0.98,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    3376
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "042-6",
+   "ev": 6,
+   "name": "王語嫣",
+   "model": "f109-pose",
+   "gx": 18,
+   "gz": 23,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 5.7596,
+   "lift": null,
+   "hide_pics": [
+    3148
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "042-7",
+   "ev": 7,
+   "name": "段譽",
+   "model": "f053-stand",
+   "gx": 18,
+   "gz": 25,
+   "dx": 0.16,
+   "dz": 0.11,
+   "height": 2.03,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    3154
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "042-11",
+   "ev": 11,
+   "name": "段譽",
+   "model": "f053-stand",
+   "gx": 18,
+   "gz": 22,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 2.618,
+   "lift": null,
+   "hide_pics": [
+    3156
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "f053-kneel": "res://world/actors/npc_f053-kneel.glb",
+  "a-zhuha": "res://world/actors/npc_a-zhuha.glb",
+  "f109-pose": "res://world/actors/npc_f109-pose.glb",
+  "f053-stand": "res://world/actors/npc_f053-stand.glb"
+ }
+}

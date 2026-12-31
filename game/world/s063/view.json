@@ -1,0 +1,27 @@
+{
+ "defaultWidth": 79.0,
+ "base": [
+  28.0,
+  28.0
+ ],
+ "followSpan": 56.0,
+ "eyeLift": 1.396,
+ "sun": {
+  "target": [
+   31.0,
+   0.0,
+   31.0
+  ],
+  "half": 39.0,
+  "near": 1.0,
+  "far": 145.0
+ },
+ "inside": {
+  "expr": "hx>12 and hx<25 and hz>10 and hz<23",
+  "width": 30.0,
+  "elev": 0.867
+ },
+ "water": {
+  "line": -0.27544368465060576
+ }
+}

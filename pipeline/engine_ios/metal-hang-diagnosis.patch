@@ -1,0 +1,166 @@
+--- a/servers/rendering/renderer_viewport.cpp
++++ b/servers/rendering/renderer_viewport.cpp
+@@ -926,7 +926,15 @@
+ 			RSG::scene->set_debug_draw_mode(vp->debug_draw);
+ 
+ 			// render standard mono camera
++			// KYS GPU hang diagnosis: tag every viewport's commands so a Metal hang report names the viewport (id matches Viewport.get_viewport_rid().get_id()).
++			RenderingDevice *kys_rd = RenderingDevice::get_singleton();
++			if (kys_rd) {
++				kys_rd->draw_command_begin_label(vformat("VP %d %dx%d", (int64_t)vp->self.get_id(), vp->size.x, vp->size.y).utf8().span());
++			}
+ 			_draw_viewport(vp);
++			if (kys_rd) {
++				kys_rd->draw_command_end_label();
++			}
+ 
+ 			if (vp->viewport_to_screen != DisplayServerEnums::INVALID_WINDOW_ID && (!vp->viewport_render_direct_to_screen || !RSG::rasterizer->is_low_end())) {
+ 				//copy to screen if set as such
+--- a/drivers/metal/rendering_context_driver_metal.h
++++ b/drivers/metal/rendering_context_driver_metal.h
+@@ -74,7 +74,8 @@
+ 	void surface_set_needs_resize(SurfaceID p_surface, bool p_needs_resize) final override;
+ 	bool surface_get_needs_resize(SurfaceID p_surface) const final override;
+ 	void surface_destroy(SurfaceID p_surface) final override;
+-	bool is_debug_utils_enabled() const final override { return capture_available; }
++	// KYS GPU hang diagnosis: keep command labels in release builds; they become Metal debug groups reported with a hang.
++	bool is_debug_utils_enabled() const final override { return true; }
+ 
+ #pragma mark - Metal-specific methods
+ 
+--- a/drivers/metal/metal3_objects.h
++++ b/drivers/metal/metal3_objects.h
+@@ -572,6 +572,9 @@
+ 
+ 	void begin_label(const char *p_label_name, const Color &p_color) override;
+ 	void end_label() override;
++	// KYS GPU hang diagnosis: open command labels, copied onto each encoder so a failed command buffer names it.
++	Vector<String> kys_labels;
++	void kys_label_encoder(MTL::CommandEncoder *p_enc);
+ 
+ 	MDCommandBuffer(MTL::CommandQueue *p_queue, ::RenderingDeviceDriverMetal *p_device_driver);
+ 	MDCommandBuffer() = default;
+--- a/drivers/metal/metal3_objects.cpp
++++ b/drivers/metal/metal3_objects.cpp
+@@ -79,18 +79,31 @@
+ void MDCommandBuffer::begin_label(const char *p_label_name, const Color &p_color) {
+ 	NS::SharedPtr<NS::String> s = NS::TransferPtr(NS::String::alloc()->init(p_label_name, NS::UTF8StringEncoding));
+ 	command_buffer()->pushDebugGroup(s.get());
++	kys_labels.push_back(String::utf8(p_label_name));
+ }
+ 
+ void MDCommandBuffer::end_label() {
+ 	command_buffer()->popDebugGroup();
++	if (!kys_labels.is_empty()) {
++		kys_labels.remove_at(kys_labels.size() - 1);
++	}
+ }
+ 
++void MDCommandBuffer::kys_label_encoder(MTL::CommandEncoder *p_enc) {
++	if (p_enc == nullptr || kys_labels.is_empty()) {
++		return;
++	}
++	CharString s = String(" / ").join(kys_labels).utf8();
++	p_enc->setLabel(NS::String::string(s.get_data(), NS::UTF8StringEncoding));
++}
++
+ void MDCommandBuffer::begin() {
+ 	DEV_ASSERT(commandBuffer.get() == nullptr && !state_begin);
+ 	state_begin = true;
+ 	bzero(pending_after_stages, sizeof(pending_after_stages));
+ 	bzero(pending_before_queue_stages, sizeof(pending_before_queue_stages));
+ 	binding_cache.clear();
++	kys_labels.clear();
+ 	_scratch.reset();
+ 	release_resources();
+ }
+@@ -130,7 +143,10 @@
+ MTL::CommandBuffer *MDCommandBuffer::command_buffer() {
+ 	DEV_ASSERT(state_begin);
+ 	if (commandBuffer.get() == nullptr) {
+-		commandBuffer = NS::RetainPtr(queue->commandBuffer());
++		// KYS GPU hang diagnosis: ask Metal to report per-encoder status when a command buffer fails.
++		NS::SharedPtr<MTL::CommandBufferDescriptor> cb_desc = NS::TransferPtr(MTL::CommandBufferDescriptor::alloc()->init());
++		cb_desc->setErrorOptions(MTL::CommandBufferErrorOptionEncoderExecutionStatus);
++		commandBuffer = NS::RetainPtr(queue->commandBuffer(cb_desc.get()));
+ 		if (use_barriers) {
+ 			commandBuffer->useResidencySet(_frame_state.rs.get());
+ 		}
+@@ -237,6 +253,7 @@
+ 			render.desc->setDefaultRasterSampleCount(static_cast<NS::UInteger>(rp->sample_count));
+ 
+ 			render.encoder = NS::RetainPtr(command_buffer()->renderCommandEncoder(render.desc.get()));
++			kys_label_encoder(render.encoder.get());
+ 			_encode_barrier(render.encoder.get());
+ 		}
+ 
+@@ -301,6 +318,7 @@
+ 
+ 	type = MDCommandBufferStateType::Blit;
+ 	blit.encoder = NS::RetainPtr(command_buffer()->blitCommandEncoder());
++	kys_label_encoder(blit.encoder.get());
+ 	_encode_barrier(blit.encoder.get());
+ 
+ 	return blit.encoder.get();
+@@ -711,6 +729,7 @@
+ 	}
+ 
+ 	MTL::RenderCommandEncoder *enc = command_buffer()->renderCommandEncoder(p_desc);
++	kys_label_encoder(enc);
+ 	_encode_barrier(enc);
+ 	return enc;
+ }
+@@ -1167,6 +1186,7 @@
+ 		render.desc = desc;
+ 	} else {
+ 		render.encoder = NS::RetainPtr(command_buffer()->renderCommandEncoder(desc.get()));
++		kys_label_encoder(render.encoder.get());
+ 		_encode_barrier(render.encoder.get());
+ 
+ 		if (!render.is_rendering_entire_area) {
+@@ -1378,6 +1398,7 @@
+ void MDCommandBuffer::_compute_set_dirty_state() {
+ 	if (compute.dirty.has_flag(ComputeState::DIRTY_PIPELINE)) {
+ 		compute.encoder = NS::RetainPtr(command_buffer()->computeCommandEncoder(MTL::DispatchTypeConcurrent));
++		kys_label_encoder(compute.encoder.get());
+ 		_encode_barrier(compute.encoder.get());
+ 		compute.encoder->setComputePipelineState(compute.pipeline->state.get());
+ 	}
+--- a/drivers/metal/rendering_device_driver_metal3.cpp
++++ b/drivers/metal/rendering_device_driver_metal3.cpp
+@@ -37,6 +37,7 @@
+ #include "drivers/metal/rendering_context_driver_metal.h"
+ 
+ #include <Block.h>
++#include <atomic>
+ 
+ namespace MTL3 {
+ 
+@@ -83,6 +84,27 @@
+ 	error_handler = Block_copy(^(MTL::CommandBuffer *p_cb) {
+ 		if (NS::Error *error = p_cb->error()) {
+ 			ERR_PRINT(vformat("Metal command buffer failed (code %d): %s", (int64_t)error->code(), error->localizedDescription()->utf8String()));
++			// KYS GPU hang diagnosis: name the encoders that faulted or never finished, with their debug groups (viewport id and pass).
++			static std::atomic<int> kys_reports{ 0 };
++			NS::Dictionary *info = error->userInfo();
++			NS::Array *encoders = info ? info->object<NS::Array>(MTL::CommandBufferEncoderInfoErrorKey) : nullptr;
++			if (encoders && error->code() != MTL::CommandBufferErrorAccessRevoked && kys_reports.fetch_add(1) < 12) {
++				static const char *states[] = { "unknown", "completed", "affected", "pending", "faulted" };
++				for (NS::UInteger i = 0; i < encoders->count(); i++) {
++					MTL::CommandBufferEncoderInfo *enc = encoders->object<MTL::CommandBufferEncoderInfo>(i);
++					MTL::CommandEncoderErrorState st = enc->errorState();
++					if (st == MTL::CommandEncoderErrorStateCompleted) {
++						continue;
++					}
++					String groups;
++					NS::Array *posts = enc->debugSignposts();
++					for (NS::UInteger j = 0; posts && j < posts->count(); j++) {
++						groups += String(" / ") + String::utf8(posts->object<NS::String>(j)->utf8String());
++					}
++					NS::String *label = enc->label();
++					print_line(vformat("GPU encoder %d %s: %s%s", (int64_t)i, states[CLAMP((int)st, 0, 4)], label ? String::utf8(label->utf8String()) : String("-"), groups));
++				}
++			}
+ 		}
+ 	});
+ }

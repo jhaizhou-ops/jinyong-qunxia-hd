@@ -1,0 +1,27 @@
+{
+ "placements": [
+  {
+   "key": "050-1",
+   "ev": 1,
+   "name": "淺藍袍人",
+   "model": "g-lightblue",
+   "gx": 18,
+   "gz": 21,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.89,
+   "yaw": 5.7596,
+   "lift": null,
+   "hide_pics": [
+    2584
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "g-lightblue": "res://world/actors/npc_g-lightblue.glb"
+ }
+}

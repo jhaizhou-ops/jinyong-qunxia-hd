@@ -1,0 +1,40 @@
+江湖环境与拟音 · 第二版
+
+剧情音效含配套 A 库的六段声音，经降噪、变调、叠录及空间处理。第 36 号为新作。
+补充素材来自项目本地 Sonniss 录音库与 VSCO Community Edition。音效资源仅包含混合成品。
+
+Freesound · CC0 录音。取样后按动作截取、分层和混音。
+xkeril — Footsteps stone + sneaker
+https://freesound.org/people/xkeril/sounds/677069/
+xkeril — Footstep gravel sneakers
+https://freesound.org/people/xkeril/sounds/639085/
+xkeril — Footsteps on slush
+https://freesound.org/people/xkeril/sounds/611278/
+xkeril — Footsteps on snow (clean)
+https://freesound.org/people/xkeril/sounds/611277/
+FOSSarts — male footsteps on wood floor 2
+https://freesound.org/people/FOSSarts/sounds/740290/
+craigsmith — G54-27-Oars Rowing.wav
+https://freesound.org/people/craigsmith/sounds/438846/
+qubodup — Dry Grass Steps
+https://freesound.org/people/qubodup/sounds/442826/
+kyles — door wood old or cabinet cupboard open close creak catch quick roomy rattle.flac
+https://freesound.org/people/kyles/sounds/455755/
+kyles — door wood old open close creak rattle lock click.flac
+https://freesound.org/people/kyles/sounds/455753/
+doctorphil — Footsteps on a wooden floor.wav
+https://freesound.org/people/doctorphil/sounds/536770/
+brunoboselli — Paddles rowing on a calm water stream
+https://freesound.org/people/brunoboselli/sounds/249707/
+conleec — FOLEY_Footsteps_Grass_001.wav
+https://freesound.org/people/conleec/sounds/149233/
+TheHiraHira — Tea cup set down 2.mp3
+https://freesound.org/people/TheHiraHira/sounds/460241/
+DSPena — Pouring water 1
+https://freesound.org/people/DSPena/sounds/168868/
+Lunardrive — Drip.wav
+https://freesound.org/people/Lunardrive/sounds/22438/
+TheHiraHira — Tea pot set down.mp3
+https://freesound.org/people/TheHiraHira/sounds/460243/
+qubodup — Water Pouring
+https://freesound.org/people/qubodup/sounds/210429/

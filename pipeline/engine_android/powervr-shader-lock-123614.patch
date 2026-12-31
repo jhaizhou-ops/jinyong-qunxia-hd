@@ -1,0 +1,98 @@
+--- a/drivers/vulkan/rendering_device_driver_vulkan.cpp
++++ b/drivers/vulkan/rendering_device_driver_vulkan.cpp
+@@ -77,6 +77,16 @@
+ #include "core/io/file_access.h"
+ #define RECORD_PIPELINE_STATISTICS_PATH "./pipelines.csv"
+ #endif
++
++#define POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_LOCK \
++	if (powervr_rogue_shader_crash_workaround_mutex) { \
++		powervr_rogue_shader_crash_workaround_mutex->lock(); \
++	}
++
++#define POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_UNLOCK \
++	if (powervr_rogue_shader_crash_workaround_mutex) { \
++		powervr_rogue_shader_crash_workaround_mutex->unlock(); \
++	}
+ 
+ /*****************/
+ /**** GENERIC ****/
+@@ -743,6 +753,11 @@
+ 				p_device_properties.vendorID == RenderingContextDriver::Vendor::VENDOR_QUALCOMM &&
+ 				strstr(p_driver_properties->driverInfo, "Compiler Version: EV031.32.02.") != nullptr;
+ 	}
++
++	// Workaround for shader compilers ("libufwriter.so") in PowerVR Rogue GPUs (and some B-Series BXM-8-256) where creating shader modules or pipelines concurrently causes a crash.
++	if (p_device_properties.vendorID == RenderingContextDriver::Vendor::VENDOR_IMGTEC && (strstr(p_device_properties.deviceName, "Rogue") != nullptr || strstr(p_device_properties.deviceName, "BXM-8-256") != nullptr)) {
++		powervr_rogue_shader_crash_workaround_mutex = memnew(BinaryMutex); // Non-null mutex pointer enables the workaround.
++	}
+ }
+ 
+ void RenderingDeviceDriverVulkan::_get_device_properties() {
+@@ -4415,7 +4430,10 @@
+ 		shader_module_create_info.codeSize = decoded_spirv.size();
+ 		shader_module_create_info.pCode = (const uint32_t *)(decoded_spirv.ptr());
+ 
++		POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_LOCK
+ 		res = vkCreateShaderModule(vk_device, &shader_module_create_info, VKC::get_allocation_callbacks(VK_OBJECT_TYPE_SHADER_MODULE), &vk_module);
++		POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_UNLOCK
++
+ 		if (res != VK_SUCCESS) {
+ 			error_text = vformat("Error (%d) creating module for shader stage %s.", res, String(SHADER_STAGE_NAMES[shader_refl.stages_vector[i]]));
+ 			break;
+@@ -6164,7 +6182,11 @@
+ 					shader_module_create_info.sType = VK_STRUCTURE_TYPE_SHADER_MODULE_CREATE_INFO;
+ 					shader_module_create_info.pCode = (const uint32_t *)(respv_optimized_data.data());
+ 					shader_module_create_info.codeSize = respv_optimized_data.size();
++
++					POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_LOCK
+ 					VkResult err = vkCreateShaderModule(vk_device, &shader_module_create_info, VKC::get_allocation_callbacks(VK_OBJECT_TYPE_SHADER_MODULE), &shader_module);
++					POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_UNLOCK
++
+ 					if (err == VK_SUCCESS) {
+ 						// Replace the module used in the creation info.
+ 						vk_pipeline_stages[i].module = shader_module;
+@@ -6227,7 +6249,10 @@
+ #endif
+ 
+ 	VkPipeline vk_pipeline = VK_NULL_HANDLE;
++
++	POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_LOCK
+ 	VkResult err = vkCreateGraphicsPipelines(vk_device, pipelines_cache.vk_cache, 1, &pipeline_create_info, VKC::get_allocation_callbacks(VK_OBJECT_TYPE_PIPELINE), &vk_pipeline);
++	POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_UNLOCK
+ 
+ 	// Don't print error for VK_ERROR_UNKNOWN on Adreno 660.
+ 	if (unlikely(err == VK_ERROR_UNKNOWN && driver_workarounds.dont_print_on_render_pipeline_creation_failure)) {
+@@ -6738,7 +6763,11 @@
+ 	}
+ 
+ 	VkPipeline vk_pipeline = VK_NULL_HANDLE;
++
++	POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_LOCK
+ 	VkResult err = vkCreateComputePipelines(vk_device, pipelines_cache.vk_cache, 1, &pipeline_create_info, VKC::get_allocation_callbacks(VK_OBJECT_TYPE_PIPELINE), &vk_pipeline);
++	POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_UNLOCK
++
+ 	ERR_FAIL_COND_V_MSG(err, PipelineID(), vformat("Couldn't create Vulkan compute pipelines (VkResult error %d).", err));
+ 
+ 	return PipelineID(vk_pipeline);
+@@ -7486,6 +7515,10 @@
+ 	}
+ #endif
+ 
++	if (powervr_rogue_shader_crash_workaround_mutex) { // 4.7: memdelete does not accept nullptr.
++		memdelete(powervr_rogue_shader_crash_workaround_mutex);
++	}
++
+ 	while (small_allocs_pools.size()) {
+ 		HashMap<uint32_t, VmaPool>::Iterator E = small_allocs_pools.begin();
+ 		vmaDestroyPool(allocator, E->value);
+--- a/drivers/vulkan/rendering_device_driver_vulkan.h
++++ b/drivers/vulkan/rendering_device_driver_vulkan.h
+@@ -193,6 +193,7 @@
+ 
+ 	PipelineStatistics pipeline_statistics;
+ 	DriverWorkarounds driver_workarounds;
++	BinaryMutex *powervr_rogue_shader_crash_workaround_mutex = nullptr;
+ 
+ 	void _register_requested_device_extension(const CharString &p_extension_name, bool p_required);
+ 	Error _initialize_device_extensions();

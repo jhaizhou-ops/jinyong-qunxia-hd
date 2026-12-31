@@ -1,0 +1,27 @@
+{
+ "placements": [
+  {
+   "key": "064-0",
+   "ev": 0,
+   "name": "南賢",
+   "model": "g-nanxian",
+   "gx": 19,
+   "gz": 22,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 5.7596,
+   "lift": null,
+   "hide_pics": [
+    2549
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "g-nanxian": "res://world/actors/npc_g-nanxian.glb"
+ }
+}

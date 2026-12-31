@@ -1,0 +1,125 @@
+--- a/drivers/vulkan/rendering_device_driver_vulkan.cpp
++++ b/drivers/vulkan/rendering_device_driver_vulkan.cpp
+@@ -38,6 +38,10 @@
+ 
+ #include <thirdparty/misc/smolv.h>
+ 
++#ifdef ANDROID_ENABLED
++#include <sys/system_properties.h>
++#endif
++
+ #if defined(SWAPPY_FRAME_PACING_ENABLED)
+ #include "platform/android/java_godot_wrapper.h"
+ #include "platform/android/os_android.h"
+@@ -98,6 +102,28 @@
+ 
+ static const uint32_t MAX_DYNAMIC_BUFFERS = 8u; // Minimum guaranteed by Vulkan.
+ 
++// kys: on Huawei Maleoon every pipeline is announced before it is handed to the driver, while the lock is held.
++// If the driver never returns, the last "begin" line without an "end" names the shader.
++static uint32_t kys_pipeline_index = 0;
++
++static uint64_t _kys_pipeline_begin(bool p_enabled, const char *p_kind, const String &p_name, uint32_t p_hash, VectorView<RDD::PipelineSpecializationConstant> p_constants) {
++	if (!p_enabled) {
++		return 0;
++	}
++	String constants;
++	for (uint32_t i = 0; i < p_constants.size(); i++) {
++		constants += vformat(" %d=%d", p_constants[i].constant_id, p_constants[i].int_value);
++	}
++	print_line(vformat("kys_pipeline %d begin %s %s %s%s", ++kys_pipeline_index, p_kind, p_name, String::num_uint64(p_hash, 16), constants));
++	return OS::get_singleton()->get_ticks_usec();
++}
++
++static void _kys_pipeline_end(bool p_enabled, uint64_t p_begin, VkResult p_err) {
++	if (p_enabled) {
++		print_line(vformat("kys_pipeline %d end %d ms, result %d", kys_pipeline_index, (OS::get_singleton()->get_ticks_usec() - p_begin) / 1000, int(p_err)));
++	}
++}
++
+ static const VkFormat RD_TO_VK_FORMAT[RDD::DATA_FORMAT_MAX] = {
+ 	VK_FORMAT_R4G4_UNORM_PACK8,
+ 	VK_FORMAT_R4G4B4A4_UNORM_PACK16,
+@@ -757,6 +783,16 @@
+ 	// Workaround for shader compilers ("libufwriter.so") in PowerVR Rogue GPUs (and some B-Series BXM-8-256) where creating shader modules or pipelines concurrently causes a crash.
+ 	if (p_device_properties.vendorID == RenderingContextDriver::Vendor::VENDOR_IMGTEC && (strstr(p_device_properties.deviceName, "Rogue") != nullptr || strstr(p_device_properties.deviceName, "BXM-8-256") != nullptr)) {
+ 		powervr_rogue_shader_crash_workaround_mutex = memnew(BinaryMutex); // Non-null mutex pointer enables the workaround.
++	}
++
++	// kys: Huawei Maleoon 920 (Kirin 9020, HarmonyOS 4.3, Vulkan 1.3.275) hangs inside the driver while the first pipelines are compiled in parallel.
++	kys_maleoon = p_device_properties.vendorID == 0x19E5 && strstr(p_device_properties.deviceName, "Maleoon") != nullptr;
++#ifdef ANDROID_ENABLED
++	char forced[PROP_VALUE_MAX] = {}; // Lets an emulator take the same path: adb shell setprop debug.kys.maleoon 1
++	kys_maleoon = kys_maleoon || (__system_property_get("debug.kys.maleoon", forced) > 0 && forced[0] == '1');
++#endif
++	if (kys_maleoon && powervr_rogue_shader_crash_workaround_mutex == nullptr) {
++		powervr_rogue_shader_crash_workaround_mutex = memnew(BinaryMutex);
+ 	}
+ }
+ 
+@@ -4392,6 +4428,7 @@
+ 		}
+ 
+ 		shader_info.original_stage_size.push_back(decoded_spirv.size());
++		shader_info.kys_spirv_hash = hash_murmur3_buffer(decoded_spirv.ptr(), decoded_spirv.size(), shader_info.kys_spirv_hash);
+ 
+ 		if (use_respv) {
+ 			const bool inline_data = store_respv || (RESPV_ONLY_INLINE_SHADERS_WITH_SPEC_CONSTANTS == 0);
+@@ -5357,7 +5394,9 @@
+ 	// FIXME:
+ 	// We're letting the cache grow unboundedly. We may want to set at limit and see if implementations use LRU or the like.
+ 	// If we do, we won't be able to assume any longer that the cache is dirty if, and only if, it has grown.
++	POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_LOCK
+ 	VkResult err = vkGetPipelineCacheData(vk_device, pipelines_cache.vk_cache, &pipelines_cache.current_size, nullptr);
++	POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_UNLOCK
+ 	ERR_FAIL_COND_V_MSG(err, 0, vformat("Couldn't get Vulkan pipeline cache data (VkResult error %d).", err));
+ 
+ 	return pipelines_cache.current_size;
+@@ -5368,7 +5407,9 @@
+ 
+ 	pipelines_cache.buffer.resize(pipelines_cache.current_size + sizeof(PipelineCacheHeader));
+ 
++	POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_LOCK
+ 	VkResult err = vkGetPipelineCacheData(vk_device, pipelines_cache.vk_cache, &pipelines_cache.current_size, pipelines_cache.buffer.ptrw() + sizeof(PipelineCacheHeader));
++	POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_UNLOCK
+ 	// Incomplete is OK because the cache may have grown since the size was queried (unless when exiting).
+ 	ERR_FAIL_COND_V_MSG(err != VK_SUCCESS && err != VK_INCOMPLETE, Vector<uint8_t>(), vformat("Couldn't get Vulkan pipeline cache data (VkResult error %d).", err));
+ 
+@@ -6251,7 +6292,9 @@
+ 	VkPipeline vk_pipeline = VK_NULL_HANDLE;
+ 
+ 	POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_LOCK
++	uint64_t kys_begin = _kys_pipeline_begin(kys_maleoon, "draw", shader_info->name, shader_info->kys_spirv_hash, p_specialization_constants);
+ 	VkResult err = vkCreateGraphicsPipelines(vk_device, pipelines_cache.vk_cache, 1, &pipeline_create_info, VKC::get_allocation_callbacks(VK_OBJECT_TYPE_PIPELINE), &vk_pipeline);
++	_kys_pipeline_end(kys_maleoon, kys_begin, err);
+ 	POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_UNLOCK
+ 
+ 	// Don't print error for VK_ERROR_UNKNOWN on Adreno 660.
+@@ -6765,7 +6808,9 @@
+ 	VkPipeline vk_pipeline = VK_NULL_HANDLE;
+ 
+ 	POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_LOCK
++	uint64_t kys_begin = _kys_pipeline_begin(kys_maleoon, "compute", shader_info->name, shader_info->kys_spirv_hash, p_specialization_constants);
+ 	VkResult err = vkCreateComputePipelines(vk_device, pipelines_cache.vk_cache, 1, &pipeline_create_info, VKC::get_allocation_callbacks(VK_OBJECT_TYPE_PIPELINE), &vk_pipeline);
++	_kys_pipeline_end(kys_maleoon, kys_begin, err);
+ 	POWERVR_ROGUE_SHADER_CRASH_WORKAROUND_MUTEX_UNLOCK
+ 
+ 	ERR_FAIL_COND_V_MSG(err, PipelineID(), vformat("Couldn't create Vulkan compute pipelines (VkResult error %d).", err));
+--- a/drivers/vulkan/rendering_device_driver_vulkan.h
++++ b/drivers/vulkan/rendering_device_driver_vulkan.h
+@@ -194,6 +194,7 @@
+ 	PipelineStatistics pipeline_statistics;
+ 	DriverWorkarounds driver_workarounds;
+ 	BinaryMutex *powervr_rogue_shader_crash_workaround_mutex = nullptr;
++	bool kys_maleoon = false;
+ 
+ 	void _register_requested_device_extension(const CharString &p_extension_name, bool p_required);
+ 	Error _initialize_device_extensions();
+@@ -485,6 +486,7 @@
+ private:
+ 	struct ShaderInfo {
+ 		String name;
++		uint32_t kys_spirv_hash = HASH_MURMUR3_SEED; // Over the SPIR-V of all stages, identifies the material shader in the kys_pipeline log.
+ 		VkShaderStageFlags vk_push_constant_stages = 0;
+ 		TightLocalVector<VkPipelineShaderStageCreateInfo> vk_stages_create_info;
+ 		TightLocalVector<VkDescriptorSetLayout> vk_descriptor_set_layouts;

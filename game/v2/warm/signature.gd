@@ -1,0 +1,2 @@
+extends RefCounted
+const KEY := "5ff880616ede750c4636e7c76d414cdf066f392e0981f224ffa263a550ace138"

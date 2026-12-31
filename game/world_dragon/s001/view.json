@@ -1,0 +1,1 @@
+{"defaultWidth":66,"base":[27,31],"followSpan":43,"eyeLift":1.396,"sun":{"target":[31.5,0,31.5],"half":44,"near":1,"far":145},"camRange":170.0,"camDist":82.0,"water":{"line":-0.27544368465060576},"inside":{"expr":"(hx>16 and hx<45 and hz>14 and hz<27) or (hx>2 and hx<14 and hz>14 and hz<28)","width":29,"elev":0.809},"objects":[],"motion":[],"local_geometry":true}

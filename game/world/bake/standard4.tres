@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_0teue"]
+
+[resource]
+albedo_texture = SubResource("GradientTexture2D_0teue")
+normal_enabled = true
+normal_texture = SubResource("GradientTexture2D_0teue")

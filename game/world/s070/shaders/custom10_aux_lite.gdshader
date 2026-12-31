@@ -1,0 +1,20 @@
+shader_type spatial;
+render_mode unshaded, cull_disabled, shadows_disabled, ambient_light_disabled, fog_disabled, blend_add, depth_draw_never;
+// 自动生成：custom10（aux），源自场景线 three.js 着色器，勿手改
+uniform mat4 viewMatrixU;
+uniform vec3 cameraPosition;
+uniform float camNear;
+uniform float camFar;
+uniform float scale;
+
+vec2 _fy(vec2 uv){return vec2(uv.x,1.-uv.y);}
+vec4 _unpack(vec4 t){return vec4(t.r+t.g*(1./256.));}
+
+varying float _pz;
+
+
+varying vec3 a;
+void vertex(){bool _cull=false;a=CUSTOM0.xyz;POSITION=PROJECTION_MATRIX*(VIEW_MATRIX*MODEL_MATRIX)*vec4(VERTEX,1.);POINT_SIZE=max(1.,CUSTOM1.x*scale); vec4 _vv=INV_PROJECTION_MATRIX*POSITION;_pz=-_vv.z/_vv.w; if(_cull)POSITION=vec4(2.,2.,2.,1.);
+}
+vec4 _frag(bool _ff,vec4 _fc,vec2 _pc){vec2 p=_pc-.5;float r=dot(p,p);float m=exp(-r*25.)*.62+exp(-r*206.)*.98;return vec4(a*m,1.);}
+void fragment(){discard;vec4 _o=_frag(FRONT_FACING,vec4(FRAGCOORD.x,VIEWPORT_SIZE.y-FRAGCOORD.y,FRAGCOORD.zw),POINT_COORD);{float _d=clamp((_pz-camNear)/(camFar-camNear),0.,1.);ALBEDO=vec3(floor(_d*256.)/256.,fract(_d*256.),_o.a);}}

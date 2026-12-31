@@ -1,0 +1,1 @@
+{"defaultWidth":68.0,"base":[30.0,29.0],"followSpan":45.0,"eyeLift":1.396,"sun":{"target":[31.0,0.0,31.0],"half":39.0,"near":1.0,"far":145.0},"insideNote":"室内抬俯角规则未转（含场景自定义变量），按默认俯角","motion":[{"mesh":7,"ev":11,"pic":1304,"axis":"x","angle":-1.52},{"mesh":9,"ev":12,"pic":1246,"axis":"y","angle":1.42},{"mesh":11,"ev":14,"pic":1246,"axis":"y","angle":1.42}],"patches":["g0"]}

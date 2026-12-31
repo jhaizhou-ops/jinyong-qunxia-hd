@@ -1,0 +1,1 @@
+{"defaultWidth":68.0,"base":[30.0,29.0],"followSpan":45.0,"eyeLift":1.396,"sun":{"target":[31.0,0.0,31.0],"half":39.0,"near":1.0,"far":145.0},"inside":{"expr":"hz<24.8 or hz<29.67 and (hx<23 or hx>35)","width":30.0,"elev":0.869},"motion":[{"mesh":9,"ev":15,"pic":1304,"axis":"x","angle":-1.52}]}

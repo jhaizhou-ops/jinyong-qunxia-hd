@@ -1,0 +1,148 @@
+{
+ "placements": [
+  {
+   "key": "069-1",
+   "ev": 1,
+   "name": "歐陽克（多格贴图另一格）",
+   "model": null,
+   "gx": null,
+   "gz": null,
+   "dx": null,
+   "dz": null,
+   "height": null,
+   "yaw": null,
+   "lift": null,
+   "hide_pics": [
+    3041
+   ],
+   "hide_only": true,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "069-0",
+   "ev": 0,
+   "name": "歐陽克",
+   "model": "f061-couch",
+   "gx": 31,
+   "gz": 23,
+   "dx": 0,
+   "dz": 0.55,
+   "height": 1.71,
+   "yaw": 4.84,
+   "lift": 0,
+   "hide_pics": [
+    3040
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "069-2",
+   "ev": 2,
+   "name": "白駝山姬妾",
+   "model": "g-baituo-girl",
+   "gx": 33,
+   "gz": 23,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.89,
+   "yaw": 3.1412,
+   "lift": null,
+   "hide_pics": [
+    3043
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "069-3",
+   "ev": 3,
+   "name": "白駝山姬妾",
+   "model": "g-baituo-girl",
+   "gx": 29,
+   "gz": 23,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.89,
+   "yaw": 3.1412,
+   "lift": null,
+   "hide_pics": [
+    3043
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "069-4",
+   "ev": 4,
+   "name": "白駝山姬妾",
+   "model": "g-baituo-girl",
+   "gx": 28,
+   "gz": 24,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.89,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    3042
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "069-5",
+   "ev": 5,
+   "name": "白駝山姬妾",
+   "model": "g-baituo-girl",
+   "gx": 29,
+   "gz": 26,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.89,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    3042
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "069-6",
+   "ev": 6,
+   "name": "白駝山姬妾",
+   "model": "g-baituo-girl",
+   "gx": 33,
+   "gz": 25,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.89,
+   "yaw": 3.1412,
+   "lift": null,
+   "hide_pics": [
+    3043
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "f061-couch": "res://world/actors/npc_f061-couch.glb",
+  "g-baituo-girl": "res://world/actors/npc_g-baituo-girl.glb"
+ }
+}

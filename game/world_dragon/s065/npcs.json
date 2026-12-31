@@ -1,0 +1,1 @@
+{"models":{"f037-sit":"res://world/actors/npc_f037-sit.glb"},"placements":[{"key":"065-1","scene":"065","scene_name":"山洞","ev":1,"name":"狄雲","model":"f037-sit","gx":16,"gz":22,"dx":0,"dz":0,"height":1.295,"yaw":5.4978,"yaw_rel":0,"hide_pics":[3382],"remove_props":[],"present_when":"event_pic_in_hide_pics","status":"苍龙场景未画，待接入","follow_xy":true}]}

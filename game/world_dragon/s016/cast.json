@@ -1,0 +1,1 @@
+{"models":{"f053-stand":"res://world/actors/npc_f053-stand.glb"},"placements":[{"key":"016-24","ev":24,"name":"段譽","model":"f053-stand","gx":29,"gz":30,"dx":0,"dz":0,"height":2.03,"yaw":2.618,"yaw_rel":3.927,"hide_pics":[3156],"remove_props":[],"present_when":"event_pic_in_hide_pics","follow_xy":true}]}

@@ -1,0 +1,1 @@
+{"defaultWidth":62,"base":[33,31],"followSpan":39,"eyeLift":1.396,"sun":{"target":[31.5,0,31.5],"half":44,"near":1,"far":145},"camRange":170.0,"camDist":82.0,"objects":[],"motion":[],"local_geometry":true,"inside":{"expr":"hx>21 and hx<40 and hz>19 and hz<33","width":30,"elev":0.792}}

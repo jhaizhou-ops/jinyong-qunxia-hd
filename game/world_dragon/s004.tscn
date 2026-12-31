@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world_dragon/s004/state.gd" id="1"]
+
+[ext_resource type="ArrayMesh" path="res://world_dragon/s004/join_stone.res" id="ad_stone"]
+
+[node name="Dragon004" type="Node"]
+script = ExtResource("1")
+data_dir = "res://world_dragon/s004"
+art_dir = "res://world/s004"
+furniture = {"stone":ExtResource("ad_stone")}

@@ -1,0 +1,144 @@
+{
+  "alias_textures": {},
+  "meshes": {
+    "res://world/dragon_mobile/s002/mesh/spring.res": "lodge_spring_lite",
+    "res://world/dragon_mobile/s003/mesh/land.res": "lodge_sign_lite",
+    "res://world/s051/mesh/g0.res": "enclave_o51_g0",
+    "res://world/s051/mesh/g2.res": "enclave_o51_g2",
+    "res://world/s051/mesh_mobile/g0.res": "enclave_o51_g0_lite",
+    "res://world/s051/mesh_mobile/g2.res": "enclave_o51_g2_lite",
+    "res://world/s069/mesh/g3.res": "enclave_o69_g3",
+    "res://world/s069/mesh_mobile/g3.res": "enclave_o69_g3_lite",
+    "res://world/s071/mesh/g3.res": "enclave_o71_g3",
+    "res://world/s071/mesh_mobile/g3.res": "enclave_o71_g3_lite",
+    "res://world/s073/mesh/g3.res": "enclave_o73_g3",
+    "res://world/s073/mesh_mobile/g3.res": "enclave_o73_g3_lite",
+    "res://world/s076/mesh/g3.res": "enclave_o76_g3",
+    "res://world/s076/mesh_mobile/g3.res": "enclave_o76_g3_lite",
+    "res://world/s078/mesh/g3.res": "enclave_o78_g3",
+    "res://world/s078/mesh_mobile/g3.res": "enclave_o78_g3_lite",
+    "res://world_dragon/s002/mesh/spring.res": "lodge_spring",
+    "res://world_dragon/s003/mesh/land.res": "lodge_sign",
+    "res://world_dragon/s051/g2.res": "enclave_d51_g2"
+  },
+  "textures": {
+    "res://world/s000": {
+      "t10": "slope_path_0",
+      "t4": "slope_d0_atlas0",
+      "t5": "slope_d0_atlas1"
+    },
+    "res://world/s002": {
+      "t10": "lodge_2_ground",
+      "t4": "lodge_2_atlas0",
+      "t5": "lodge_2_atlas1"
+    },
+    "res://world/s003": {
+      "t10": "lodge_3_ground",
+      "t4": "lodge_3_atlas0",
+      "t5": "lodge_3_atlas1"
+    },
+    "res://world/s006": {
+      "t10": "lodge_6_ground",
+      "t4": "lodge_6_atlas0",
+      "t5": "lodge_6_atlas1"
+    },
+    "res://world/s009": {
+      "t5": "slope_d9_atlas1"
+    },
+    "res://world/s016": {
+      "t5": "slope_d16_atlas1"
+    },
+    "res://world/s017": {
+      "t4": "caravan"
+    },
+    "res://world/s051": {
+      "t4": "enclave_grove",
+      "t5": "enclave_tree"
+    },
+    "res://world/s069": {
+      "t11": "enclave_o69_inlay",
+      "t7": "enclave_hall"
+    },
+    "res://world/s071": {
+      "t11": "slope_d71_inlay",
+      "t7": "southern_hall"
+    },
+    "res://world/s073": {
+      "t11": "slope_d73_inlay",
+      "t7": "southern_isle"
+    },
+    "res://world/s076": {
+      "t11": "enclave_o76_inlay",
+      "t7": "enclave_hall"
+    },
+    "res://world/s078": {
+      "t11": "slope_d78_inlay",
+      "t7": "southern_isle"
+    },
+    "res://world_dragon/s002": {
+      "heritage_t10": "lodge_1002_ground",
+      "heritage_t4": "lodge_2_atlas0",
+      "heritage_t5": "lodge_2_atlas1"
+    },
+    "res://world_dragon/s003": {
+      "heritage_t10": "lodge_3_ground",
+      "heritage_t4": "lodge_3_atlas0",
+      "heritage_t5": "lodge_3_atlas1"
+    }
+  },
+  "uniform_vectors": {},
+  "uniforms": {
+    "res://world/s000": {
+      "brocadePaint": "t5"
+    },
+    "res://world/s002": {
+      "brocadePaint": "t5"
+    },
+    "res://world/s003": {
+      "brocadePaint": "t5"
+    },
+    "res://world/s006": {
+      "brocadePaint": "t5"
+    },
+    "res://world/s009": {
+      "brocadePaint": "t5"
+    },
+    "res://world/s016": {
+      "brocadePaint": "t5"
+    },
+    "res://world/s017": {
+      "brocadePaint": "t4"
+    },
+    "res://world/s051": {
+      "brocadePaint": "t4",
+      "inlay": "t5",
+      "slatePaint": "t4"
+    },
+    "res://world/s069": {
+      "brocadePaint": "t7"
+    },
+    "res://world/s071": {
+      "brocadePaint": "t7"
+    },
+    "res://world/s073": {
+      "brocadePaint": "t7"
+    },
+    "res://world/s076": {
+      "brocadePaint": "t7"
+    },
+    "res://world/s078": {
+      "brocadePaint": "t7"
+    },
+    "res://world_dragon/s002": {
+      "brocadePaint": "heritage_t5"
+    },
+    "res://world_dragon/s003": {
+      "brocadePaint": "heritage_t5"
+    }
+  },
+  "unused": {
+    "res://world_dragon/s002": [
+      "heritage_t12"
+    ]
+  }
+}

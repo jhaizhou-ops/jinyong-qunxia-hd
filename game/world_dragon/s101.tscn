@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world_dragon/adapt53.gd" id="1"]
+
+[ext_resource type="ArrayMesh" path="res://world_dragon/s101/join_joined.res" id="ad_joined"]
+[ext_resource type="ArrayMesh" path="res://world_dragon/s101/join_chest.res" id="ad_chest"]
+[ext_resource type="ArrayMesh" path="res://world_dragon/s101/join_lid.res" id="ad_lid"]
+
+[node name="Dragon101" type="Node"]
+script = ExtResource("1")
+data_dir = "res://world_dragon/s101"
+art_dir = "res://world/s065"
+joined = ExtResource("ad_joined")
+joined_kinds = "rocks,stonepile,jar,wine,sticks"
+furniture = {"chest":ExtResource("ad_chest"), "lid":ExtResource("ad_lid")}

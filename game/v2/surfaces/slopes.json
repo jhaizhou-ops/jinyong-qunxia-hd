@@ -1,0 +1,119 @@
+{
+  "meshes": {
+    "res://world/dragon_mobile/s068/mesh/g3.res": "slope_d68_g3_lite",
+    "res://world/dragon_mobile/s071/mesh/g3.res": "slope_d71_g3_lite",
+    "res://world/dragon_mobile/s073/mesh/g3.res": "slope_d73_g3_lite",
+    "res://world/dragon_mobile/s077/mesh/g4.res": "slope_d77_g4_lite",
+    "res://world/dragon_mobile/s078/mesh/g3.res": "slope_d78_g3_lite",
+    "res://world/s068/mesh/g3.res": "slope_o68_g3",
+    "res://world/s068/mesh_mobile/g3.res": "slope_o68_g3_lite",
+    "res://world_dragon/s068/mesh/g3.res": "slope_d68_g3",
+    "res://world_dragon/s071/mesh/g3.res": "slope_d71_g3",
+    "res://world_dragon/s073/mesh/g3.res": "slope_d73_g3",
+    "res://world_dragon/s077/mesh/g4.res": "slope_d77_g4",
+    "res://world_dragon/s078/mesh/g3.res": "slope_d78_g3"
+  },
+  "textures": {
+    "res://world/s068": {
+      "t11": "slope_o68_inlay",
+      "t7": "southern_hall"
+    },
+    "res://world/s081": {
+      "t4": "highland_cliff",
+      "t6": "highland_cliff_meadowMap"
+    },
+    "res://world_dragon/s000": {
+      "t10": "slope_path_0",
+      "t4": "slope_d0_atlas0",
+      "t5": "slope_d0_atlas1"
+    },
+    "res://world_dragon/s009": {
+      "t5": "slope_d9_atlas1"
+    },
+    "res://world_dragon/s016": {
+      "t5": "slope_d16_atlas1"
+    },
+    "res://world_dragon/s038": {
+      "heritage_t13": "highland_foot_atlas0",
+      "heritage_t14": "highland_foot"
+    },
+    "res://world_dragon/s068": {
+      "t11": "slope_d68_inlay",
+      "t7": "southern_hall"
+    },
+    "res://world_dragon/s071": {
+      "t11": "slope_d71_inlay",
+      "t7": "southern_hall"
+    },
+    "res://world_dragon/s073": {
+      "t11": "slope_d73_inlay",
+      "t7": "southern_isle"
+    },
+    "res://world_dragon/s077": {
+      "t11": "slope_d77_inlay",
+      "t7": "southern_isle"
+    },
+    "res://world_dragon/s078": {
+      "t11": "slope_d78_inlay",
+      "t7": "southern_isle"
+    },
+    "res://world_dragon/s080": {
+      "t4": "highland_cliff"
+    },
+    "res://world_dragon/s081": {
+      "t4": "highland_cliff"
+    },
+    "res://world_dragon/s093": {
+      "heritage_t13": "highland_foot_atlas0",
+      "heritage_t14": "highland_foot",
+      "heritage_t15": "slope_path_93"
+    },
+    "res://world_dragon/s099": {
+      "heritage_t13": "highland_foot_atlas0",
+      "heritage_t14": "highland_foot"
+    },
+    "res://world_dragon/s100": {
+      "heritage_t13": "highland_foot_atlas0",
+      "heritage_t14": "highland_foot"
+    }
+  },
+  "uniforms": {
+    "res://world/s068": {},
+    "res://world/s081": {
+      "brocadePaint": "t4"
+    },
+    "res://world_dragon/s000": {
+      "brocadePaint": "t5"
+    },
+    "res://world_dragon/s009": {
+      "brocadePaint": "t5"
+    },
+    "res://world_dragon/s016": {
+      "brocadePaint": "t5"
+    },
+    "res://world_dragon/s038": {
+      "brocadePaint": "heritage_t14"
+    },
+    "res://world_dragon/s068": {},
+    "res://world_dragon/s071": {},
+    "res://world_dragon/s073": {},
+    "res://world_dragon/s077": {},
+    "res://world_dragon/s078": {},
+    "res://world_dragon/s080": {
+      "brocadePaint": "t4"
+    },
+    "res://world_dragon/s081": {
+      "brocadePaint": "t4"
+    },
+    "res://world_dragon/s093": {
+      "brocadePaint": "heritage_t14"
+    },
+    "res://world_dragon/s099": {
+      "brocadePaint": "heritage_t14"
+    },
+    "res://world_dragon/s100": {
+      "bandsPaint": "tiantaiFine",
+      "brocadePaint": "heritage_t14"
+    }
+  }
+}

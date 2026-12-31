@@ -1,0 +1,320 @@
+{
+ "placements": [
+  {
+   "key": "028-3-g-shaolin",
+   "ev": 3,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 52,
+   "gz": 30,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2710
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "028-3-f070-pose",
+   "ev": 3,
+   "name": "玄慈",
+   "model": "f070-pose",
+   "gx": 52,
+   "gz": 30,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2686
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "028-4",
+   "ev": 4,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 51,
+   "gz": 31,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2710
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "028-5",
+   "ev": 5,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 52,
+   "gz": 32,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2710
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "028-6",
+   "ev": 6,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 53,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 3.403,
+   "lift": null,
+   "hide_pics": [
+    2712
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "028-6-p2710",
+   "ev": 6,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 53,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2710
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "028-7",
+   "ev": 7,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 39,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2710
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "028-8",
+   "ev": 8,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 39,
+   "gz": 40,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2710
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "028-9",
+   "ev": 9,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 39,
+   "gz": 43,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2710
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "028-10",
+   "ev": 10,
+   "name": "少林弟子",
+   "model": "g-shaolin-fight",
+   "gx": 26,
+   "gz": 32,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.785,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    3263,
+    3264,
+    3265,
+    3266,
+    3267,
+    3268,
+    3269,
+    3270,
+    3271,
+    3272,
+    3273
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "028-11",
+   "ev": 11,
+   "name": "少林弟子",
+   "model": "g-shaolin-fight",
+   "gx": 27,
+   "gz": 43,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.785,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    3263,
+    3264,
+    3265,
+    3266,
+    3267,
+    3268,
+    3269,
+    3270,
+    3271,
+    3272,
+    3273
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "028-12",
+   "ev": 12,
+   "name": "玄慈",
+   "model": "f070-pose",
+   "gx": 14,
+   "gz": 28,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2686
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "028-13",
+   "ev": 13,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 26,
+   "gz": 48,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 3.403,
+   "lift": null,
+   "hide_pics": [
+    2712
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "028-14",
+   "ev": 14,
+   "name": "掃地僧",
+   "model": "g-saodi",
+   "gx": 14,
+   "gz": 39,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.065,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    3194,
+    3195,
+    3196,
+    3197,
+    3198,
+    3199,
+    3200,
+    3201,
+    3202,
+    3203,
+    3204
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "g-shaolin": "res://world/actors/npc_g-shaolin.glb",
+  "f070-pose": "res://world/actors/npc_f070-pose.glb",
+  "g-shaolin-fight": "res://world/actors/npc_g-shaolin-fight.glb",
+  "g-saodi": "res://world/actors/npc_g-saodi.glb"
+ }
+}

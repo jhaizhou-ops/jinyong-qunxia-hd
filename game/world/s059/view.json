@@ -1,0 +1,43 @@
+{
+ "base": [
+  23.0,
+  29.0
+ ],
+ "defaultWidth": 47.0,
+ "homeAngle": 0.7853981633974483,
+ "insideElev": 0.837,
+ "inside": {
+  "expr": "hx>12.5 and (hx<31.5 and hz>13.5 and hz<22.5 or hx<19.5 and hz>30.5 and hz<41.5)",
+  "width": 30.0,
+  "elev": 0.837
+ },
+ "npcs": {
+  "田伯光": {
+   "replacement": "g12",
+   "portraits": [
+    "g5",
+    "g6",
+    "g7",
+    "g8",
+    "g9",
+    "g10",
+    "g11"
+   ]
+  }
+ },
+ "sun": {
+  "target": [
+   24.0,
+   0.0,
+   29.0
+  ],
+  "half": 39.0,
+  "near": 1.0,
+  "far": 145.0,
+  "dist": 72.0
+ },
+ "followSpan": 24.0,
+ "eyeLift": 1.396,
+ "camRange": 170.0,
+ "camDist": 82.0
+}

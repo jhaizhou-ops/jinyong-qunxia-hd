@@ -1,0 +1,168 @@
+{
+ "placements": [
+  {
+   "key": "031-1",
+   "ev": 1,
+   "name": "定閒（多格贴图另一格）",
+   "model": null,
+   "gx": null,
+   "gz": null,
+   "dx": null,
+   "dz": null,
+   "height": null,
+   "yaw": null,
+   "lift": null,
+   "hide_pics": [
+    2858
+   ],
+   "hide_only": true,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "031-0",
+   "ev": 0,
+   "name": "定閒",
+   "model": "f021-pose",
+   "gx": 30,
+   "gz": 16,
+   "dx": 0.5,
+   "dz": 0.78,
+   "height": 1.709,
+   "yaw": 6.196,
+   "lift": null,
+   "hide_pics": [
+    2857
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "031-2",
+   "ev": 2,
+   "name": "恆山弟子",
+   "model": "g-hengshan-nun",
+   "gx": 27,
+   "gz": 18,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.855,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2597
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "031-3",
+   "ev": 3,
+   "name": "恆山弟子",
+   "model": "g-hengshan-nun",
+   "gx": 32,
+   "gz": 20,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.855,
+   "yaw": 1.833,
+   "lift": null,
+   "hide_pics": [
+    2600
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "031-4",
+   "ev": 4,
+   "name": "恆山弟子",
+   "model": "g-hengshan-nun",
+   "gx": 29,
+   "gz": 43,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.855,
+   "yaw": 0.262,
+   "lift": null,
+   "hide_pics": [
+    2598
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "031-5",
+   "ev": 5,
+   "name": "恆山弟子",
+   "model": "g-hengshan-nun",
+   "gx": 30,
+   "gz": 43,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.855,
+   "yaw": 0.262,
+   "lift": null,
+   "hide_pics": [
+    2598
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "031-6",
+   "ev": 6,
+   "name": "恆山弟子",
+   "model": "g-hengshan-nun",
+   "gx": 40,
+   "gz": 32,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.855,
+   "yaw": 0.262,
+   "lift": null,
+   "hide_pics": [
+    2598
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "031-7",
+   "ev": 7,
+   "name": "恆山弟子",
+   "model": "g-hengshan-nun",
+   "gx": 17,
+   "gz": 34,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.855,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2597
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "f021-pose": "res://world/actors/npc_f021-pose.glb",
+  "g-hengshan-nun": "res://world/actors/npc_g-hengshan-nun.glb"
+ }
+}

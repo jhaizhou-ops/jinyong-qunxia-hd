@@ -1,0 +1,1 @@
+{"models":{"f028-pose":"res://world/actors/npc_f028-pose.glb"},"placements":[{"key":"030-0","ev":0,"name":"平一指","model":"f028-pose","gx":25,"gz":18,"dx":-0.1,"dz":0.11,"height":1.68,"yaw":4.8402,"yaw_rel":-0.524,"hide_pics":[2952],"remove_props":[],"present_when":"event_pic_in_hide_pics","follow_xy":true}]}

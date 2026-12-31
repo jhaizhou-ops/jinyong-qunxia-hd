@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world_dragon/adapt53.gd" id="1"]
+
+[ext_resource type="ArrayMesh" path="res://world_dragon/s072/join_joined.res" id="ad_joined"]
+[ext_resource type="ArrayMesh" path="res://world_dragon/s072/join_redfrog.res" id="ad_redfrog"]
+
+[node name="Dragon072" type="Node"]
+script = ExtResource("1")
+data_dir = "res://world_dragon/s072"
+art_dir = "res://world/s072"
+joined = ExtResource("ad_joined")
+joined_kinds = "runner"
+furniture = {"redfrog":ExtResource("ad_redfrog")}

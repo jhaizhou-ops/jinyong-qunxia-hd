@@ -1,0 +1,114 @@
+--- a/drivers/metal/metal3_objects.cpp
++++ b/drivers/metal/metal3_objects.cpp
+@@ -1672,6 +1672,9 @@
+ 
+ 		switch (uniform.type) {
+ 			case RDD::UNIFORM_TYPE_SAMPLER: {
++				if (indexes.sampler == UINT32_MAX) {
++					break; // KYS sampler slots: not read by this shader.
++				}
+ 				size_t count = uniform.ids.size();
+ 				MTL::SamplerState **objects = ALLOCA_ARRAY(MTL::SamplerState *, count);
+ 				for (size_t j = 0; j < count; j += 1) {
+@@ -1690,7 +1693,9 @@
+ 				}
+ 				NS::Range sampler_range = { indexes.sampler, count };
+ 				NS::Range texture_range = { indexes.texture, count };
+-				p_enc.set(samplers, sampler_range);
++				if (indexes.sampler != UINT32_MAX) { // KYS sampler slots
++					p_enc.set(samplers, sampler_range);
++				}
+ 				p_enc.set(textures, texture_range);
+ 			} break;
+ 			case RDD::UNIFORM_TYPE_TEXTURE: {
+--- a/drivers/metal/rendering_device_driver_metal.cpp
++++ b/drivers/metal/rendering_device_driver_metal.cpp
+@@ -1094,6 +1094,11 @@
+ 			RDD::ShaderID(),
+ 			"Shader was compiled with argument buffers enabled, but this device does not support them");
+ 
++	// KYS sampler slots: caches saved before the fix may hold source that never compiles. Rebuild them.
++	if (!mtl_reflection_data.uses_argument_buffers() && !mtl_reflection_data.compact_sampler_slots()) {
++		return RDD::ShaderID();
++	}
++
+ 	ERR_FAIL_COND_V_MSG(device_properties->features.msl_max_version < mtl_reflection_data.msl_version,
+ 			RDD::ShaderID(),
+ 			"Shader was compiled for a newer version of Metal");
+--- a/drivers/metal/rendering_shader_container_metal.cpp
++++ b/drivers/metal/rendering_shader_container_metal.cpp
+@@ -409,6 +409,30 @@
+ 	if (msl_version >= MSL_VERSION_32) {
+ 		// All 3.2+ versions support device coherence, so we can disable texture fences.
+ 		msl_options.readwrite_texture_fences = false;
++	}
++
++	// KYS sampler slots: GPUs outside the Metal3 family (A13 and older) bind by slot, and a stage has only 16 sampler slots.
++	// The mobile scene shader declares 18, so the last two (anisotropic + repeat) could never compile.
++	// SPIRV-Cross drops the samplers a stage does not read, so only give slots to those that are read.
++	HashSet<uint64_t> read_samplers;
++	if (!msl_options.argument_buffers) {
++		mtl_reflection_data.flags |= HeaderData::COMPACT_SAMPLER_SLOTS;
++		for (const ReflectShaderStage &v : p_spirv) {
++			Span<uint32_t> spirv = v.spirv();
++			try {
++				Parser parser(spirv.ptr(), spirv.size());
++				parser.parse();
++				Compiler compiler(std::move(parser.get_parsed_ir()));
++				ShaderResources read = compiler.get_shader_resources(compiler.get_active_interface_variables());
++				for (const SmallVector<Resource> *list : { &read.separate_samplers, &read.sampled_images }) {
++					for (const Resource &res : *list) {
++						read_samplers.insert((uint64_t(compiler.get_decoration(res.id, spv::DecorationDescriptorSet)) << 32) | compiler.get_decoration(res.id, spv::DecorationBinding));
++					}
++				}
++			} catch (CompilerError &e) {
++				ERR_FAIL_V_MSG(false, "Failed to parse IR at stage " + String(RDC::SHADER_STAGE_NAMES[v.shader_stage]) + ": " + e.what());
++			}
++		}
+ 	}
+ 
+ 	CompilerGLSL::Options options{};
+@@ -522,7 +546,9 @@
+ 				switch (type) {
+ 					case RDC::UNIFORM_TYPE_SAMPLER: {
+ 						found->data_type = MTL::DataTypeSampler;
+-						found->get_indexes(UniformData::IndexType::SLOT).sampler = next_index(Sampler, binding_stride);
++						if (msl_options.argument_buffers || read_samplers.has((uint64_t(idx_dset) << 32) | uniform.binding)) {
++							found->get_indexes(UniformData::IndexType::SLOT).sampler = next_index(Sampler, binding_stride);
++						}
+ 						found->get_indexes(UniformData::IndexType::ARG).sampler = next_arg_index(binding_stride);
+ 
+ 						rb.basetype = SPIRType::BaseType::Sampler;
+@@ -532,7 +558,9 @@
+ 					case RDC::UNIFORM_TYPE_SAMPLER_WITH_TEXTURE_BUFFER: {
+ 						found->data_type = MTL::DataTypeTexture;
+ 						found->get_indexes(UniformData::IndexType::SLOT).texture = next_index(Texture, binding_stride);
+-						found->get_indexes(UniformData::IndexType::SLOT).sampler = next_index(Sampler, binding_stride);
++						if (msl_options.argument_buffers || read_samplers.has((uint64_t(idx_dset) << 32) | uniform.binding)) {
++							found->get_indexes(UniformData::IndexType::SLOT).sampler = next_index(Sampler, binding_stride);
++						}
+ 						found->get_indexes(UniformData::IndexType::ARG).texture = next_arg_index(binding_stride);
+ 						found->get_indexes(UniformData::IndexType::ARG).sampler = next_arg_index(binding_stride);
+ 						rb.basetype = SPIRType::BaseType::SampledImage;
+--- a/drivers/metal/rendering_shader_container_metal.h
++++ b/drivers/metal/rendering_shader_container_metal.h
+@@ -51,6 +51,7 @@
+ 			NEEDS_VIEW_MASK_BUFFER = 1 << 0,
+ 			USES_ARGUMENT_BUFFERS = 1 << 1,
+ 			NEEDS_DEBUG_LOGGING = 1 << 2,
++			COMPACT_SAMPLER_SLOTS = 1 << 3, // KYS sampler slots
+ 
+ 			/// A special value indicating that the shader failed to compile, so the compiled library data is invalid and should be ignored.
+ 			INVALID_SHADER = 0xFFFFFFFF,
+@@ -111,6 +112,11 @@
+ 			}
+ 		}
+ 
++		/// KYS sampler slots: with slot binding, only samplers the shader reads own a slot.
++		bool compact_sampler_slots() const {
++			return flags & COMPACT_SAMPLER_SLOTS;
++		}
++
+ 		bool is_invalid() const {
+ 			return flags == INVALID_SHADER;
+ 		}

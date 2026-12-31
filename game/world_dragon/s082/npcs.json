@@ -1,0 +1,1 @@
+{"models":{"c025-darkgreen":"res://world/actors/npc_c025-darkgreen.glb"},"placements":[{"key":"082-1","scene":"082","scene_name":"梅莊地牢","ev":1,"name":"任我行","model":"c025-darkgreen","gx":21,"gz":19,"dx":0,"dz":0,"height":2.1,"yaw":4.7124,"yaw_rel":0,"hide_pics":[3039],"remove_props":[],"present_when":"event_pic_in_hide_pics","status":"苍龙场景未画，待接入","follow_xy":true}]}

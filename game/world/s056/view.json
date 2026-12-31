@@ -1,0 +1,30 @@
+{
+ "defaultWidth": 59.0,
+ "base": [
+  28.0,
+  28.0
+ ],
+ "followSpan": 36.0,
+ "eyeLift": 1.396,
+ "sun": {
+  "target": [
+   31.0,
+   0.0,
+   31.0
+  ],
+  "half": 39.0,
+  "near": 1.0,
+  "far": 145.0,
+  "dist": 72.0
+ },
+ "inside": {
+  "expr": "hx>=10.5 and hx<34.5 and hz>10.5 and hz<46.5 and (hz<=17.5 or hx<=18.5 or hz>=38.5)",
+  "width": 30.0,
+  "elev": 0.853
+ },
+ "water": {
+  "line": -0.27544368465060576
+ },
+ "camRange": 170.0,
+ "camDist": 82.0
+}

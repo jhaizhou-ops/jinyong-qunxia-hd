@@ -1,0 +1,1 @@
+{"models":{"f054-pose":"res://world/actors/npc_f054-pose.glb"},"placements":[{"key":"078-0","ev":0,"name":"袁承志","model":"f054-pose","gx":21,"gz":27,"dx":0,"dz":0,"height":2.03,"yaw":4.7124,"yaw_rel":0,"hide_pics":[3409],"remove_props":[],"present_when":"event_pic_in_hide_pics","follow_xy":true}]}

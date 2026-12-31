@@ -1,0 +1,1 @@
+{"models":{"f001-pose":"res://world/actors/npc_f001-pose.glb"},"placements":[{"key":"000-4","scene":"000","scene_name":"胡斐居","ev":4,"name":"胡斐","model":"f001-pose","gx":24,"gz":19,"dx":0,"dz":0,"height":1.96,"yaw":5.7596,"yaw_rel":0,"hide_pics":[2583],"remove_props":[],"present_when":"event_pic_in_hide_pics","status":"苍龙场景未画，待接入"}]}

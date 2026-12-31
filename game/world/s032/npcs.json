@@ -1,0 +1,111 @@
+{
+ "placements": [
+  {
+   "key": "032-1",
+   "ev": 1,
+   "name": "林師父",
+   "model": "g-linchef-table",
+   "gx": 32,
+   "gz": 25,
+   "dx": -0.06,
+   "dz": -0.08,
+   "height": 2.22,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    3746,
+    3747,
+    3748,
+    3749,
+    3750,
+    3751,
+    3752,
+    3753,
+    3754,
+    3755,
+    3756,
+    3757,
+    3758,
+    3759,
+    3760,
+    3761,
+    3762,
+    3763,
+    3764,
+    3765,
+    3766,
+    3767
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "032-3",
+   "ev": 3,
+   "name": "林師父（多格贴图另一格）",
+   "model": null,
+   "gx": null,
+   "gz": null,
+   "dx": null,
+   "dz": null,
+   "height": null,
+   "yaw": null,
+   "lift": null,
+   "hide_pics": [
+    3790
+   ],
+   "hide_only": true,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "032-2",
+   "ev": 2,
+   "name": "林師父",
+   "model": "g-linchef-stir",
+   "gx": 30,
+   "gz": 21,
+   "dx": 0.5,
+   "dz": 0.9,
+   "height": 1.75,
+   "yaw": 1.5712,
+   "lift": null,
+   "hide_pics": [
+    3768,
+    3789
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "032-5",
+   "ev": 5,
+   "name": "林師父",
+   "model": "g-linchef-stand",
+   "gx": 30,
+   "gz": 22,
+   "dx": -0.18,
+   "dz": 0.28,
+   "height": 2.03,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2550
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "g-linchef-table": "res://world/actors/npc_g-linchef-table.glb",
+  "g-linchef-stir": "res://world/actors/npc_g-linchef-stir.glb",
+  "g-linchef-stand": "res://world/actors/npc_g-linchef-stand.glb"
+ }
+}

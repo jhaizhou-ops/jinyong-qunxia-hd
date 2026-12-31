@@ -1,0 +1,60 @@
+shader_type canvas_item;
+render_mode blend_disabled;
+// 自动生成：air，源自场景线 three.js 后处理，勿手改
+uniform float _vh;
+uniform sampler2D depthMap : filter_nearest, repeat_disable;
+uniform sampler2D grain : filter_linear_mipmap, repeat_enable;
+uniform float tick;
+uniform mat4 invPV;
+uniform mat4 shadowMatrix;
+uniform sampler2D sunMap : filter_nearest, repeat_disable;
+uniform vec3 lightDir;
+uniform float shadowRes;
+
+vec2 _fy(vec2 uv){return vec2(uv.x,1.-uv.y);}
+vec4 _unpack(vec4 t){return vec4(t.r+t.g*(1./256.));}
+
+
+
+float sampleVisibility(vec3 p,float bias){
+ vec3 s=(shadowMatrix*vec4(p,1.)).xyz*.5+.5;
+ if(max(abs(s.x-.5),abs(s.y-.5))>.497)return 1.;
+ return step(s.z-bias,_unpack(texture(sunMap,_fy(s.xy))).r);
+}
+float pcf(vec3 p,vec3 n){
+ vec3 s=(shadowMatrix*vec4(p+n*.018,1.)).xyz*.5+.5;
+ if(max(abs(s.x-.5),abs(s.y-.5))>.497)return 1.;
+ float z=s.z-.00036-(1.-abs(dot(lightDir,n)))*.00036;
+ vec2 dx=vec2(1./shadowRes,0.);
+ vec2 q=vec2(.59)/shadowRes;
+ return .25*(step(z,_unpack(texture(sunMap,_fy(s.xy+q))).r)+step(z,_unpack(texture(sunMap,_fy(s.xy-q))).r)+step(z,_unpack(texture(sunMap,_fy(s.xy+vec2(-q.x,q.y)))).r)+step(z,_unpack(texture(sunMap,_fy(s.xy+vec2(q.x,-q.y)))).r));
+}
+
+vec4 _main(vec2 v,vec4 _fc){
+ float depth=_unpack(texture(depthMap,_fy(v))).r;
+ vec4 back=invPV*vec4(v*2.-1.,depth*2.-1.,1.);
+ vec3 point=back.xyz/back.w;
+ vec3 eye=normalize((invPV*vec4(0.,0.,-1.,0.)).xyz);
+ float seed=fract(52.982*fract(dot(floor(_fc.xy),vec2(.06711,.00583))));
+ float scatter=0.,gold=0.;
+ const int count=6;
+ // Start at the visible surface. Integrate lit air in world units
+ // so that a right-drag rotation preserves the valley's geography.
+ float len=clamp((5.4-point.y)/max(.27,eye.y),6.4,31.);
+ float stepLength=len/float(count);
+ float clearing=1.-smoothstep(9.,24.,distance(point.xz,vec2(24.,30.)));
+ float grainfield=texture(grain,point.xz*.0119+vec2(.00084,-.00053)*tick).r;
+ for(int i=0;i<count;i++){
+   vec3 q=point+eye*(float(i)+.19+.62*seed)*stepLength;
+   float lit=sampleVisibility(q,.00036);
+   float reach=1.-smoothstep(6.,10.,length(q-point));
+   scatter+=lit*exp(-.52*max(0.,q.y))*reach;
+   // A thin band of warmed air beneath the tree crowns. The same
+   // sun depth as the moving shadows breaks it at the leaves.
+   float local=smoothstep(.15,1.52,q.y)*(1.-smoothstep(2.62,4.86,q.y));
+   gold+=reach*lit*local*clearing*(.58+.58*grainfield);
+ }
+ return vec4(scatter/float(count),gold/float(count),0.,1.);
+}
+
+void fragment(){COLOR=_main(vec2(SCREEN_UV.x,1.-SCREEN_UV.y),vec4(FRAGCOORD.x,_vh-FRAGCOORD.y,FRAGCOORD.zw));}

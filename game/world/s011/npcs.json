@@ -1,0 +1,2113 @@
+{
+ "placements": [
+  {
+   "key": "011-1",
+   "ev": 1,
+   "name": "殷天正",
+   "model": "c011-oldmonk",
+   "gx": 28,
+   "gz": 50,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.7596,
+   "lift": null,
+   "hide_pics": [
+    2658
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-2",
+   "ev": 2,
+   "name": "韋一笑",
+   "model": "c011-whitegreen",
+   "gx": 30,
+   "gz": 50,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 5.7596,
+   "lift": null,
+   "hide_pics": [
+    2665
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-3",
+   "ev": 3,
+   "name": "楊逍",
+   "model": "c011-sitcross",
+   "gx": 27,
+   "gz": 31,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.505,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2726
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-4",
+   "ev": 4,
+   "name": "殷天正",
+   "model": "c011-oldmonk-sit",
+   "gx": 31,
+   "gz": 31,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.47,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2727
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-5",
+   "ev": 5,
+   "name": "韋一笑",
+   "model": "c011-whitegreen-sit",
+   "gx": 33,
+   "gz": 31,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.54,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2728
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-6",
+   "ev": 6,
+   "name": "范遙",
+   "model": "c011-greysmall",
+   "gx": 29,
+   "gz": 32,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.065,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2667
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-7",
+   "ev": 7,
+   "name": "何太沖",
+   "model": "c011-yellowribbon",
+   "gx": 27,
+   "gz": 34,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2674
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-8",
+   "ev": 8,
+   "name": "唐文亮",
+   "model": "f008-pose",
+   "gx": 27,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 5.7596,
+   "lift": null,
+   "hide_pics": [
+    2682
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-9",
+   "ev": 9,
+   "name": "玄慈",
+   "model": "f070-pose",
+   "gx": 31,
+   "gz": 34,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 0.7856,
+   "lift": null,
+   "hide_pics": [
+    2689
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-10",
+   "ev": 10,
+   "name": "滅絕",
+   "model": "f006-pose",
+   "gx": 31,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.82,
+   "yaw": 1.5712,
+   "lift": null,
+   "hide_pics": [
+    2681
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-11",
+   "ev": 11,
+   "name": "崑崙弟子",
+   "model": "c011-yellowsword",
+   "gx": 26,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2706
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-12",
+   "ev": 12,
+   "name": "崑崙弟子",
+   "model": "c011-yellowsword",
+   "gx": 26,
+   "gz": 34,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2706
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-13",
+   "ev": 13,
+   "name": "崑崙弟子",
+   "model": "c011-yellowsword",
+   "gx": 26,
+   "gz": 35,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2706
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-14",
+   "ev": 14,
+   "name": "崑崙弟子",
+   "model": "c011-yellowsword",
+   "gx": 25,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2706
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-15",
+   "ev": 15,
+   "name": "崑崙弟子",
+   "model": "c011-yellowsword",
+   "gx": 25,
+   "gz": 34,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2706
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-16-c011-yellowsword",
+   "ev": 16,
+   "name": "崑崙弟子",
+   "model": "c011-yellowsword",
+   "gx": 25,
+   "gz": 35,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2706
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-16-c011-yellowfall",
+   "ev": 16,
+   "name": "崑崙弟子",
+   "model": "c011-yellowfall",
+   "gx": 25,
+   "gz": 35,
+   "dx": 0.05,
+   "dz": -0.06,
+   "height": 0.595,
+   "yaw": 0.06,
+   "lift": null,
+   "hide_pics": [
+    2717
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-17-c011-yellowsword",
+   "ev": 17,
+   "name": "崑崙弟子",
+   "model": "c011-yellowsword",
+   "gx": 24,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2706
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-17-c011-yellowfall",
+   "ev": 17,
+   "name": "崑崙弟子",
+   "model": "c011-yellowfall",
+   "gx": 24,
+   "gz": 33,
+   "dx": -0.27,
+   "dz": -0.04,
+   "height": 0.595,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2716
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-18-c011-yellowsword",
+   "ev": 18,
+   "name": "崑崙弟子",
+   "model": "c011-yellowsword",
+   "gx": 24,
+   "gz": 35,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2706
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-18-c011-yellowfall",
+   "ev": 18,
+   "name": "崑崙弟子",
+   "model": "c011-yellowfall",
+   "gx": 24,
+   "gz": 35,
+   "dx": -0.17,
+   "dz": 0.02,
+   "height": 0.595,
+   "yaw": 0.06,
+   "lift": null,
+   "hide_pics": [
+    2717
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-19",
+   "ev": 19,
+   "name": "崑崙弟子",
+   "model": "c011-yellowfall",
+   "gx": 22,
+   "gz": 33,
+   "dx": 0.27,
+   "dz": 0,
+   "height": 0.595,
+   "yaw": 0.06,
+   "lift": null,
+   "hide_pics": [
+    2717
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-20-g-kongtong",
+   "ev": 20,
+   "name": "崆峒弟子",
+   "model": "g-kongtong",
+   "gx": 26,
+   "gz": 36,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2702
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-20-c011-brownfall",
+   "ev": 20,
+   "name": "崆峒弟子",
+   "model": "c011-brownfall",
+   "gx": 26,
+   "gz": 36,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.945,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2714
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-21",
+   "ev": 21,
+   "name": "崆峒弟子",
+   "model": "g-kongtong",
+   "gx": 26,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2702
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-22",
+   "ev": 22,
+   "name": "崆峒弟子",
+   "model": "g-kongtong",
+   "gx": 26,
+   "gz": 38,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2702
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-23",
+   "ev": 23,
+   "name": "崆峒弟子",
+   "model": "g-kongtong",
+   "gx": 25,
+   "gz": 36,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2702
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-24-g-kongtong",
+   "ev": 24,
+   "name": "崆峒弟子",
+   "model": "g-kongtong",
+   "gx": 25,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2702
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-24-c011-brownfall",
+   "ev": 24,
+   "name": "崆峒弟子",
+   "model": "c011-brownfall",
+   "gx": 25,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.945,
+   "yaw": 3.1,
+   "lift": null,
+   "hide_pics": [
+    2714
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-25",
+   "ev": 25,
+   "name": "崆峒弟子",
+   "model": "g-kongtong",
+   "gx": 25,
+   "gz": 38,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2702
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-26-g-kongtong",
+   "ev": 26,
+   "name": "崆峒弟子",
+   "model": "g-kongtong",
+   "gx": 24,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2702
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-26-c011-brownfall",
+   "ev": 26,
+   "name": "崆峒弟子",
+   "model": "c011-brownfall",
+   "gx": 24,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.945,
+   "yaw": 3.1412,
+   "lift": null,
+   "hide_pics": [
+    2715
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-27",
+   "ev": 27,
+   "name": "崆峒弟子",
+   "model": "g-kongtong",
+   "gx": 24,
+   "gz": 38,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2702
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-28",
+   "ev": 28,
+   "name": "崆峒弟子",
+   "model": "c011-brownfall",
+   "gx": 22,
+   "gz": 36,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.945,
+   "yaw": 4.7124,
+   "lift": null,
+   "hide_pics": [
+    2714
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-29",
+   "ev": 29,
+   "name": "華山弟子",
+   "model": "g-huashan",
+   "gx": 27,
+   "gz": 39,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 3.6648,
+   "lift": null,
+   "hide_pics": [
+    2591
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-30",
+   "ev": 30,
+   "name": "華山弟子",
+   "model": "g-huashan",
+   "gx": 27,
+   "gz": 40,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 3.6648,
+   "lift": null,
+   "hide_pics": [
+    2591
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-31",
+   "ev": 31,
+   "name": "華山弟子",
+   "model": "g-huashan",
+   "gx": 27,
+   "gz": 41,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 3.6648,
+   "lift": null,
+   "hide_pics": [
+    2591
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-32",
+   "ev": 32,
+   "name": "華山弟子",
+   "model": "g-huashan",
+   "gx": 26,
+   "gz": 39,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 3.6648,
+   "lift": null,
+   "hide_pics": [
+    2591
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-33",
+   "ev": 33,
+   "name": "華山弟子",
+   "model": "g-huashan",
+   "gx": 26,
+   "gz": 41,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 3.6648,
+   "lift": null,
+   "hide_pics": [
+    2591
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-34",
+   "ev": 34,
+   "name": "華山弟子",
+   "model": "g-huashan",
+   "gx": 26,
+   "gz": 42,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 3.6648,
+   "lift": null,
+   "hide_pics": [
+    2591
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-35",
+   "ev": 35,
+   "name": "華山弟子",
+   "model": "g-huashan",
+   "gx": 25,
+   "gz": 40,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 3.6648,
+   "lift": null,
+   "hide_pics": [
+    2591
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-36",
+   "ev": 36,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 32,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 1.833,
+   "lift": null,
+   "hide_pics": [
+    2713
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-37",
+   "ev": 37,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 32,
+   "gz": 34,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 1.833,
+   "lift": null,
+   "hide_pics": [
+    2713
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-38",
+   "ev": 38,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 32,
+   "gz": 35,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 1.833,
+   "lift": null,
+   "hide_pics": [
+    2713
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-39",
+   "ev": 39,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 33,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 1.833,
+   "lift": null,
+   "hide_pics": [
+    2713
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-40",
+   "ev": 40,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 33,
+   "gz": 34,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 1.833,
+   "lift": null,
+   "hide_pics": [
+    2713
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-41-g-shaolin",
+   "ev": 41,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 33,
+   "gz": 35,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 1.833,
+   "lift": null,
+   "hide_pics": [
+    2713
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-41-c011-yellowlie",
+   "ev": 41,
+   "name": "少林弟子",
+   "model": "c011-yellowlie",
+   "gx": 33,
+   "gz": 35,
+   "dx": 0,
+   "dz": 0.37,
+   "height": 0.56,
+   "yaw": 6.05,
+   "lift": null,
+   "hide_pics": [
+    2722
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-42",
+   "ev": 42,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 34,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 1.833,
+   "lift": null,
+   "hide_pics": [
+    2713
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-43",
+   "ev": 43,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 34,
+   "gz": 34,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 1.833,
+   "lift": null,
+   "hide_pics": [
+    2713
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-44-g-shaolin",
+   "ev": 44,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 34,
+   "gz": 35,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 1.833,
+   "lift": null,
+   "hide_pics": [
+    2713
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-44-c011-yellowlie",
+   "ev": 44,
+   "name": "少林弟子",
+   "model": "c011-yellowlie",
+   "gx": 34,
+   "gz": 35,
+   "dx": 0,
+   "dz": 0.37,
+   "height": 0.56,
+   "yaw": 6.05,
+   "lift": null,
+   "hide_pics": [
+    2722
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-45",
+   "ev": 45,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 35,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 1.833,
+   "lift": null,
+   "hide_pics": [
+    2713
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-46",
+   "ev": 46,
+   "name": "少林弟子",
+   "model": "g-shaolin",
+   "gx": 35,
+   "gz": 34,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.96,
+   "yaw": 1.833,
+   "lift": null,
+   "hide_pics": [
+    2713
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-47",
+   "ev": 47,
+   "name": "少林弟子",
+   "model": "c011-yellowlie",
+   "gx": 35,
+   "gz": 35,
+   "dx": 0,
+   "dz": 0.37,
+   "height": 0.56,
+   "yaw": 6.05,
+   "lift": null,
+   "hide_pics": [
+    2722
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-48",
+   "ev": 48,
+   "name": "峨嵋弟子",
+   "model": "g-emei",
+   "gx": 32,
+   "gz": 36,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.925,
+   "yaw": 2.0948,
+   "lift": null,
+   "hide_pics": [
+    2701
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-49",
+   "ev": 49,
+   "name": "峨嵋弟子",
+   "model": "g-emei",
+   "gx": 32,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.925,
+   "yaw": 2.0948,
+   "lift": null,
+   "hide_pics": [
+    2701
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-50",
+   "ev": 50,
+   "name": "峨嵋弟子",
+   "model": "g-emei",
+   "gx": 32,
+   "gz": 38,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.925,
+   "yaw": 2.0948,
+   "lift": null,
+   "hide_pics": [
+    2701
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-51",
+   "ev": 51,
+   "name": "峨嵋弟子",
+   "model": "g-emei",
+   "gx": 33,
+   "gz": 36,
+   "dx": -0.32,
+   "dz": 0.47,
+   "height": 1.925,
+   "yaw": 2.0948,
+   "lift": null,
+   "hide_pics": [
+    2701
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-52-g-emei",
+   "ev": 52,
+   "name": "峨嵋弟子",
+   "model": "g-emei",
+   "gx": 33,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.925,
+   "yaw": 2.0948,
+   "lift": null,
+   "hide_pics": [
+    2701
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-52-c011-brownkneel",
+   "ev": 52,
+   "name": "崆峒弟子",
+   "model": "c011-brownkneel",
+   "gx": 33,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.085,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2718
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-53",
+   "ev": 53,
+   "name": "峨嵋弟子",
+   "model": "g-emei",
+   "gx": 33,
+   "gz": 38,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.925,
+   "yaw": 2.0948,
+   "lift": null,
+   "hide_pics": [
+    2701
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-54",
+   "ev": 54,
+   "name": "峨嵋弟子",
+   "model": "g-emei",
+   "gx": 33,
+   "gz": 39,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.925,
+   "yaw": 2.0948,
+   "lift": null,
+   "hide_pics": [
+    2701
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-55-g-emei",
+   "ev": 55,
+   "name": "峨嵋弟子",
+   "model": "g-emei",
+   "gx": 34,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.925,
+   "yaw": 2.0948,
+   "lift": null,
+   "hide_pics": [
+    2701
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-55-c011-brownkneel",
+   "ev": 55,
+   "name": "崆峒弟子",
+   "model": "c011-brownkneel",
+   "gx": 34,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.085,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2718
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-56",
+   "ev": 56,
+   "name": "峨嵋弟子",
+   "model": "g-emei",
+   "gx": 34,
+   "gz": 38,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.925,
+   "yaw": 2.0948,
+   "lift": null,
+   "hide_pics": [
+    2701
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-57",
+   "ev": 57,
+   "name": "崆峒弟子",
+   "model": "c011-brownkneel",
+   "gx": 34,
+   "gz": 39,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.085,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2718
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-58",
+   "ev": 58,
+   "name": "武當弟子",
+   "model": "g-wudang",
+   "gx": 31,
+   "gz": 39,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 1.3092,
+   "lift": null,
+   "hide_pics": [
+    2696
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-59",
+   "ev": 59,
+   "name": "武當弟子",
+   "model": "g-wudang",
+   "gx": 31,
+   "gz": 40,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 1.3092,
+   "lift": null,
+   "hide_pics": [
+    2696
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-60-g-wudang",
+   "ev": 60,
+   "name": "武當弟子",
+   "model": "g-wudang",
+   "gx": 32,
+   "gz": 40,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 1.3092,
+   "lift": null,
+   "hide_pics": [
+    2696
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-60-c011-greylie",
+   "ev": 60,
+   "name": "武當弟子",
+   "model": "c011-greylie",
+   "gx": 32,
+   "gz": 40,
+   "dx": 0,
+   "dz": -0.06,
+   "height": 0.91,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2720
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-61",
+   "ev": 61,
+   "name": "武當弟子",
+   "model": "g-wudang",
+   "gx": 32,
+   "gz": 41,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 1.3092,
+   "lift": null,
+   "hide_pics": [
+    2696
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-62",
+   "ev": 62,
+   "name": "武當弟子",
+   "model": "g-wudang",
+   "gx": 32,
+   "gz": 42,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 1.3092,
+   "lift": null,
+   "hide_pics": [
+    2696
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-63",
+   "ev": 63,
+   "name": "武當弟子",
+   "model": "g-wudang",
+   "gx": 33,
+   "gz": 40,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 1.3092,
+   "lift": null,
+   "hide_pics": [
+    2696
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-64",
+   "ev": 64,
+   "name": "武當弟子",
+   "model": "g-wudang",
+   "gx": 33,
+   "gz": 41,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 1.3092,
+   "lift": null,
+   "hide_pics": [
+    2696
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-65",
+   "ev": 65,
+   "name": "崆峒弟子",
+   "model": "c011-brownfall",
+   "gx": 26,
+   "gz": 43,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.945,
+   "yaw": 3.1412,
+   "lift": null,
+   "hide_pics": [
+    2715
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-66",
+   "ev": 66,
+   "name": "崆峒弟子",
+   "model": "c011-brownkneel",
+   "gx": 25,
+   "gz": 44,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.085,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2718
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-67",
+   "ev": 67,
+   "name": "崑崙弟子",
+   "model": "c011-yellowfall",
+   "gx": 26,
+   "gz": 45,
+   "dx": 0.21,
+   "dz": -0.37,
+   "height": 0.595,
+   "yaw": 4.71,
+   "lift": null,
+   "hide_pics": [
+    2716
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-68",
+   "ev": 68,
+   "name": "武當弟子",
+   "model": "c011-greylie",
+   "gx": 31,
+   "gz": 43,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.91,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2720
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-69",
+   "ev": 69,
+   "name": "少林弟子",
+   "model": "c011-yellowlie",
+   "gx": 32,
+   "gz": 44,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.56,
+   "yaw": 6.05,
+   "lift": null,
+   "hide_pics": [
+    2722
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-70",
+   "ev": 70,
+   "name": "崑崙弟子",
+   "model": "c011-yellowfall",
+   "gx": 31,
+   "gz": 45,
+   "dx": -0.32,
+   "dz": -0.18,
+   "height": 0.595,
+   "yaw": 4.71,
+   "lift": null,
+   "hide_pics": [
+    2716
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-77",
+   "ev": 77,
+   "name": "明教烈火旗",
+   "model": "c011-redsaber",
+   "gx": 27,
+   "gz": 30,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2651
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-78",
+   "ev": 78,
+   "name": "明教烈火旗",
+   "model": "c011-redsaber",
+   "gx": 32,
+   "gz": 30,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2651
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-79",
+   "ev": 79,
+   "name": "明教烈火旗",
+   "model": "c011-redcrouch",
+   "gx": 23,
+   "gz": 30,
+   "dx": 0.06,
+   "dz": 0,
+   "height": 1.365,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2654
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-80",
+   "ev": 80,
+   "name": "明教烈火旗",
+   "model": "c011-redcrouch",
+   "gx": 25,
+   "gz": 30,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.365,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2655
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-81",
+   "ev": 81,
+   "name": "明教烈火旗",
+   "model": "c011-redfall",
+   "gx": 34,
+   "gz": 30,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.73,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2656
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-82",
+   "ev": 82,
+   "name": "明教烈火旗",
+   "model": "c011-redfall",
+   "gx": 25,
+   "gz": 28,
+   "dx": 0,
+   "dz": 0.15,
+   "height": 0.73,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2656
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-83",
+   "ev": 83,
+   "name": "明教烈火旗",
+   "model": "c011-redcrouch",
+   "gx": 32,
+   "gz": 28,
+   "dx": 0.06,
+   "dz": 0,
+   "height": 1.365,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2655
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-84",
+   "ev": 84,
+   "name": "明教烈火旗",
+   "model": "c011-redfall",
+   "gx": 34,
+   "gz": 28,
+   "dx": 0,
+   "dz": 0.15,
+   "height": 0.73,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2657
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-85",
+   "ev": 85,
+   "name": "明教烈火旗",
+   "model": "c011-redsaber",
+   "gx": 28,
+   "gz": 28,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2651
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-86",
+   "ev": 86,
+   "name": "明教烈火旗",
+   "model": "c011-redsaber",
+   "gx": 22,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2650
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-87",
+   "ev": 87,
+   "name": "明教烈火旗",
+   "model": "c011-redsaber",
+   "gx": 22,
+   "gz": 40,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2650
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-88",
+   "ev": 88,
+   "name": "明教烈火旗",
+   "model": "c011-redsaber",
+   "gx": 37,
+   "gz": 37,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 0.5238,
+   "lift": null,
+   "hide_pics": [
+    2653
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-89",
+   "ev": 89,
+   "name": "明教烈火旗",
+   "model": "c011-redsaber",
+   "gx": 37,
+   "gz": 40,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 0.5238,
+   "lift": null,
+   "hide_pics": [
+    2653
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-90",
+   "ev": 90,
+   "name": "范遙",
+   "model": "c011-greysmall",
+   "gx": 27,
+   "gz": 14,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.065,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2667
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-91",
+   "ev": 91,
+   "name": "殷天正",
+   "model": "c011-oldmonk",
+   "gx": 17,
+   "gz": 21,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.1884,
+   "lift": null,
+   "hide_pics": [
+    2659
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-92",
+   "ev": 92,
+   "name": "韋一笑",
+   "model": "c011-whitegreen",
+   "gx": 16,
+   "gz": 22,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 4.1884,
+   "lift": null,
+   "hide_pics": [
+    2662
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-93",
+   "ev": 93,
+   "name": "楊逍",
+   "model": "f011-stand",
+   "gx": 43,
+   "gz": 11,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.065,
+   "yaw": 4.1884,
+   "lift": null,
+   "hide_pics": [
+    2671
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-94",
+   "ev": 94,
+   "name": "謝遜",
+   "model": "c011-blond",
+   "gx": 31,
+   "gz": 14,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.135,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2647
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-95",
+   "ev": 95,
+   "name": "明教烈火旗",
+   "model": "c011-redsaber",
+   "gx": 31,
+   "gz": 28,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2651
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-101",
+   "ev": 101,
+   "name": "金花婆婆",
+   "model": "c011-elderstaff",
+   "gx": 26,
+   "gz": 15,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.75,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    2644
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-102",
+   "ev": 102,
+   "name": "殷天正",
+   "model": "c011-oldmonk",
+   "gx": 32,
+   "gz": 14,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.1884,
+   "lift": null,
+   "hide_pics": [
+    2659
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-103",
+   "ev": 103,
+   "name": "韋一笑",
+   "model": "c011-whitegreen",
+   "gx": 28,
+   "gz": 17,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 4.1884,
+   "lift": null,
+   "hide_pics": [
+    2662
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "011-104",
+   "ev": 104,
+   "name": "楊逍",
+   "model": "f011-stand",
+   "gx": 33,
+   "gz": 14,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.065,
+   "yaw": 4.1884,
+   "lift": null,
+   "hide_pics": [
+    2671
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "c011-oldmonk": "res://world/actors/npc_c011-oldmonk.glb",
+  "c011-whitegreen": "res://world/actors/npc_c011-whitegreen.glb",
+  "c011-sitcross": "res://world/actors/npc_c011-sitcross.glb",
+  "c011-oldmonk-sit": "res://world/actors/npc_c011-oldmonk-sit.glb",
+  "c011-whitegreen-sit": "res://world/actors/npc_c011-whitegreen-sit.glb",
+  "c011-greysmall": "res://world/actors/npc_c011-greysmall.glb",
+  "c011-yellowribbon": "res://world/actors/npc_c011-yellowribbon.glb",
+  "f008-pose": "res://world/actors/npc_f008-pose.glb",
+  "f070-pose": "res://world/actors/npc_f070-pose.glb",
+  "f006-pose": "res://world/actors/npc_f006-pose.glb",
+  "c011-yellowsword": "res://world/actors/npc_c011-yellowsword.glb",
+  "c011-yellowfall": "res://world/actors/npc_c011-yellowfall.glb",
+  "g-kongtong": "res://world/actors/npc_g-kongtong.glb",
+  "c011-brownfall": "res://world/actors/npc_c011-brownfall.glb",
+  "g-huashan": "res://world/actors/npc_g-huashan.glb",
+  "g-shaolin": "res://world/actors/npc_g-shaolin.glb",
+  "c011-yellowlie": "res://world/actors/npc_c011-yellowlie.glb",
+  "g-emei": "res://world/actors/npc_g-emei.glb",
+  "c011-brownkneel": "res://world/actors/npc_c011-brownkneel.glb",
+  "g-wudang": "res://world/actors/npc_g-wudang.glb",
+  "c011-greylie": "res://world/actors/npc_c011-greylie.glb",
+  "c011-redsaber": "res://world/actors/npc_c011-redsaber.glb",
+  "c011-redcrouch": "res://world/actors/npc_c011-redcrouch.glb",
+  "c011-redfall": "res://world/actors/npc_c011-redfall.glb",
+  "f011-stand": "res://world/actors/npc_f011-stand.glb",
+  "c011-blond": "res://world/actors/npc_c011-blond.glb",
+  "c011-elderstaff": "res://world/actors/npc_c011-elderstaff.glb"
+ }
+}

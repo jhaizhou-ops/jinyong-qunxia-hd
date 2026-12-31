@@ -1,0 +1,70 @@
+{
+ "models": {
+  "h039-pose": "res://world/actors/npc_h039-pose.glb",
+  "h040-pose": "res://world/actors/npc_h040-pose.glb",
+  "h041-zhangsan": "res://world/actors/npc_h041-zhangsan.glb",
+  "h042-lisi": "res://world/actors/npc_h042-lisi.glb"
+ },
+ "placements": [
+  {
+   "key": "074-12-p2567",
+   "ev": 12,
+   "name": "龍島主",
+   "model": "h039-pose",
+   "gx": 12,
+   "gz": 42,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.03,
+   "yaw": 0.95,
+   "hide_pics": [
+    2567
+   ]
+  },
+  {
+   "key": "074-13-p2569",
+   "ev": 13,
+   "name": "木島主",
+   "model": "h040-pose",
+   "gx": 13,
+   "gz": 41,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.065,
+   "yaw": 4.15,
+   "hide_pics": [
+    2569
+   ]
+  },
+  {
+   "key": "074-14-p2574",
+   "ev": 14,
+   "name": "張三",
+   "model": "h041-zhangsan",
+   "gx": 30,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 4.71,
+   "hide_pics": [
+    2574
+   ]
+  },
+  {
+   "key": "074-15-p2571",
+   "ev": 15,
+   "name": "李四",
+   "model": "h042-lisi",
+   "gx": 32,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 2.135,
+   "yaw": 5.5,
+   "hide_pics": [
+    2571
+   ]
+  }
+ ]
+}

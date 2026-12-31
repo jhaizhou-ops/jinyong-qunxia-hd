@@ -1,0 +1,84 @@
+{
+ "models": {
+  "c011-yellowlie": "res://world/actors/npc_c011-yellowlie.glb",
+  "c011-brownkneel": "res://world/actors/npc_c011-brownkneel.glb",
+  "c011-greylie": "res://world/actors/npc_c011-greylie.glb"
+ },
+ "placements": [
+  {
+   "key": "011-39-p2723",
+   "ev": 39,
+   "name": "少林弟子",
+   "model": "c011-yellowlie",
+   "gx": 33,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.623,
+   "yaw": 2.9,
+   "hide_pics": [
+    2723
+   ]
+  },
+  {
+   "key": "011-46-p2723",
+   "ev": 46,
+   "name": "少林弟子",
+   "model": "c011-yellowlie",
+   "gx": 35,
+   "gz": 34,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.623,
+   "yaw": 2.9,
+   "hide_pics": [
+    2723
+   ]
+  },
+  {
+   "key": "011-53-p2719",
+   "ev": 53,
+   "name": "峨嵋弟子",
+   "model": "c011-brownkneel",
+   "gx": 33,
+   "gz": 38,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.085,
+   "yaw": 2.09,
+   "hide_pics": [
+    2719
+   ]
+  },
+  {
+   "key": "011-58-p2721",
+   "ev": 58,
+   "name": "武當弟子",
+   "model": "c011-greylie",
+   "gx": 31,
+   "gz": 39,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.91,
+   "yaw": 2.36,
+   "hide_pics": [
+    2721
+   ]
+  },
+  {
+   "key": "011-62-p2721",
+   "ev": 62,
+   "name": "武當弟子",
+   "model": "c011-greylie",
+   "gx": 32,
+   "gz": 42,
+   "dx": 0,
+   "dz": 0,
+   "height": 0.91,
+   "yaw": 2.36,
+   "hide_pics": [
+    2721
+   ]
+  }
+ ]
+}

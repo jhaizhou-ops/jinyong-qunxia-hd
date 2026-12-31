@@ -1,0 +1,28 @@
+{
+ "defaultWidth": 73,
+ "base": [
+  31,
+  31
+ ],
+ "followSpan": 50,
+ "eyeLift": 1.396,
+ "sun": {
+  "target": [
+   30,
+   0,
+   31
+  ],
+  "half": 39,
+  "near": 1,
+  "far": 145
+ },
+ "insideNote": "室内抬俯角规则未转（含场景自定义变量），按默认俯角",
+ "water": {
+  "line": -0.27544368465060576
+ },
+ "inside": {
+  "expr": "true",
+  "width": 29,
+  "elev": 0.866
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "placements": [
+  {
+   "key": "068-3",
+   "ev": 3,
+   "name": "崑崙弟子",
+   "model": "c011-yellowsword",
+   "gx": 40,
+   "gz": 25,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2706
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "068-4",
+   "ev": 4,
+   "name": "崑崙弟子",
+   "model": "c011-yellowsword",
+   "gx": 27,
+   "gz": 16,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2707
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "068-5",
+   "ev": 5,
+   "name": "崑崙弟子",
+   "model": "c011-yellowsword",
+   "gx": 27,
+   "gz": 36,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 3.9266,
+   "lift": null,
+   "hide_pics": [
+    2708
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "068-6",
+   "ev": 6,
+   "name": "崑崙弟子",
+   "model": "c011-yellowsword",
+   "gx": 25,
+   "gz": 26,
+   "dx": 0,
+   "dz": 0.12,
+   "height": 1.995,
+   "yaw": 5.4978,
+   "lift": null,
+   "hide_pics": [
+    2706
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "068-7",
+   "ev": 7,
+   "name": "何太沖",
+   "model": "c011-yellowribbon",
+   "gx": 15,
+   "gz": 35,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.995,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2674
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "068-8",
+   "ev": 8,
+   "name": "大夫",
+   "model": "g-chained",
+   "gx": 14,
+   "gz": 20,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.4,
+   "yaw": 5.236,
+   "lift": null,
+   "hide_pics": [
+    2729
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "c011-yellowsword": "res://world/actors/npc_c011-yellowsword.glb",
+  "c011-yellowribbon": "res://world/actors/npc_c011-yellowribbon.glb",
+  "g-chained": "res://world/actors/npc_g-chained.glb"
+ }
+}

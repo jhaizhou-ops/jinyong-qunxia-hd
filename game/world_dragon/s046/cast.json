@@ -1,0 +1,1 @@
+{"models":{"c011-elderstaff":"res://world/actors/npc_c011-elderstaff.glb"},"placements":[{"key":"046-7","ev":7,"name":"何紅藥","model":"c011-elderstaff","gx":28,"gz":42,"dx":0.03,"dz":0,"height":1.75,"yaw":5.6942,"yaw_rel":0,"hide_pics":[2644],"remove_props":[],"present_when":"event_pic_in_hide_pics","follow_xy":true}]}

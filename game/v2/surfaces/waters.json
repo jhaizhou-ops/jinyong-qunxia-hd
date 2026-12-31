@@ -1,0 +1,323 @@
+{
+  "alias_textures": {
+    "res://world_dragon/s067": {
+      "t6": "chasm_end"
+    },
+    "res://world_dragon/s090": {
+      "t6": "chasm_end"
+    },
+    "res://world_dragon/s091": {
+      "t6": "chasm_end"
+    }
+  },
+  "meshes": {
+    "res://world/dragon_mobile/s032/mesh/land.res": "harbor_1032_land_lite",
+    "res://world/s032/mesh/g2.res": "harbor_32_g2",
+    "res://world/s032/mesh_mobile/g2.res": "harbor_32_g2_lite",
+    "res://world/s040/mesh/g1.res": "harbor_40_g1",
+    "res://world/s040/mesh_mobile/g1.res": "harbor_40_g1_lite",
+    "res://world/s077/mesh/g4.res": "slope_d77_g4",
+    "res://world/s077/mesh_mobile/g4.res": "slope_d77_g4_lite",
+    "res://world/s080/mesh/g4.res": "harbor_80_g4",
+    "res://world/s080/mesh_mobile/g4.res": "harbor_80_g4_lite",
+    "res://world_dragon/s032/mesh/land.res": "harbor_1032_land"
+  },
+  "textures": {
+    "res://world/s001": {
+      "cavernPaint": "harbor_road",
+      "t5": "harbor_1_meadow"
+    },
+    "res://world/s004": {
+      "cavernPaint": "alpine",
+      "t4": "chasm_field"
+    },
+    "res://world/s008": {
+      "cavernPaint": "harbor_road",
+      "t5": "harbor_8_meadow"
+    },
+    "res://world/s015": {
+      "t4": "dunes_015"
+    },
+    "res://world/s022": {
+      "t10": "river_valley"
+    },
+    "res://world/s032": {
+      "cavernPaint": "harbor_cove",
+      "t12": "harbor_32_board",
+      "t14": "harbor_32_meadow",
+      "t6": "terrace"
+    },
+    "res://world/s036": {
+      "t14": "original_36_atlas1"
+    },
+    "res://world/s040": {
+      "t12": "harbor_40_board",
+      "t14": "harbor_40_meadow",
+      "t7": "harbor_inn"
+    },
+    "res://world/s044": {
+      "t10": "river_valley",
+      "t8": "nursery"
+    },
+    "res://world/s052": {
+      "t13": "original_52_atlas1"
+    },
+    "res://world/s056": {
+      "t7": "river_inn"
+    },
+    "res://world/s061": {
+      "t7": "river_inn"
+    },
+    "res://world/s062": {
+      "t7": "river_shrine"
+    },
+    "res://world/s063": {
+      "t7": "river_shrine"
+    },
+    "res://world/s067": {
+      "t4": "chasm_field"
+    },
+    "res://world/s070": {
+      "t4": "original_70_meadowMap",
+      "t5": "original_70_atlas0"
+    },
+    "res://world/s075": {
+      "t10": "southern_isle",
+      "t8": "orchard"
+    },
+    "res://world/s077": {
+      "t11": "slope_d77_inlay",
+      "t7": "southern_isle"
+    },
+    "res://world/s080": {
+      "t11": "harbor_80_hedge",
+      "t14": "harbor_80_meadow",
+      "t7": "harbor_cove"
+    },
+    "res://world_dragon/s001": {
+      "cavernPaint": "harbor_road",
+      "heritage_t5": "harbor_1_meadow"
+    },
+    "res://world_dragon/s032": {
+      "cavernPaint": "harbor_cove",
+      "heritage_t12": "harbor_32_board",
+      "heritage_t14": "harbor_32_meadow",
+      "heritage_t6": "terrace"
+    },
+    "res://world_dragon/s061": {
+      "heritage_t7": "river_inn"
+    },
+    "res://world_dragon/s070": {
+      "t5": "original_1070_atlas1",
+      "t6": "original_1070_bandsPaint"
+    }
+  },
+  "uniform_vectors": {
+    "res://world/s032": {
+      "fogEdge": [
+        32,
+        30,
+        22,
+        35
+      ],
+      "foothill": [
+        -8,
+        -8,
+        0.53,
+        0.14
+      ],
+      "hallBox": [
+        16.5,
+        17,
+        36.5,
+        28
+      ],
+      "yardX": [
+        17,
+        21,
+        32,
+        37
+      ]
+    },
+    "res://world/s040": {
+      "fogEdge": [
+        25,
+        25,
+        22,
+        35
+      ],
+      "foothill": [
+        -8,
+        -8,
+        0.53,
+        0.14
+      ],
+      "hallBox": [
+        12,
+        11,
+        37,
+        26
+      ],
+      "yardX": [
+        12,
+        18,
+        32,
+        37
+      ]
+    },
+    "res://world/s056": {
+      "hallBox": [
+        11,
+        11,
+        34,
+        46
+      ],
+      "yardX": [
+        14,
+        19,
+        37,
+        41
+      ]
+    },
+    "res://world/s061": {
+      "hallBox": [
+        17,
+        15,
+        45,
+        26
+      ],
+      "yardX": [
+        14,
+        19,
+        37,
+        41
+      ]
+    },
+    "res://world/s062": {
+      "hallBox": [
+        17,
+        15,
+        45,
+        26
+      ],
+      "yardX": [
+        14,
+        19,
+        37,
+        41
+      ]
+    },
+    "res://world/s063": {
+      "hallBox": [
+        17,
+        15,
+        45,
+        26
+      ],
+      "yardX": [
+        14,
+        19,
+        37,
+        41
+      ]
+    },
+    "res://world_dragon/s032": {
+      "fogEdge": [
+        32,
+        30,
+        22,
+        35
+      ],
+      "foothill": [
+        -8,
+        -8,
+        0.53,
+        0.14
+      ],
+      "hallBox": [
+        16.5,
+        17,
+        36.5,
+        28
+      ],
+      "yardX": [
+        17,
+        21,
+        32,
+        37
+      ]
+    },
+    "res://world_dragon/s061": {
+      "hallBox": [
+        17,
+        15,
+        45,
+        26
+      ],
+      "yardX": [
+        14,
+        19,
+        37,
+        41
+      ]
+    }
+  },
+  "uniforms": {
+    "res://world/s001": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world/s004": {
+      "atlas1": "t4",
+      "brocadePaint": "t4",
+      "meadowMap": "cavernPaint"
+    },
+    "res://world/s008": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world/s015": {
+      "brocadePaint": "t4"
+    },
+    "res://world/s022": {
+      "brocadePaint": "t10",
+      "joineryPaint": "t7"
+    },
+    "res://world/s032": {
+      "brocadePaint": "cavernPaint",
+      "slatePaint": "t7"
+    },
+    "res://world/s040": {
+      "brocadePaint": "t7"
+    },
+    "res://world/s044": {
+      "brocadePaint": "t10",
+      "joineryPaint": "t7"
+    },
+    "res://world/s056": {},
+    "res://world/s061": {},
+    "res://world/s062": {},
+    "res://world/s063": {},
+    "res://world/s067": {
+      "atlas1": "t4",
+      "brocadePaint": "t4"
+    },
+    "res://world/s075": {
+      "brocadePaint": "t10",
+      "inlay": "t7"
+    },
+    "res://world/s077": {
+      "brocadePaint": "t7"
+    },
+    "res://world/s080": {
+      "brocadePaint": "t7"
+    },
+    "res://world_dragon/s001": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world_dragon/s032": {
+      "brocadePaint": "cavernPaint",
+      "slatePaint": "heritage_t7"
+    },
+    "res://world_dragon/s061": {}
+  },
+  "unused": {}
+}

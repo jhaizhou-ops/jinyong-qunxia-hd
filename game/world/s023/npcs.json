@@ -1,0 +1,59 @@
+{
+ "placements": [
+  {
+   "key": "023-0",
+   "ev": 0,
+   "name": "洪七公",
+   "model": "f069-pose",
+   "gx": 25,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.89,
+   "yaw": 4.9742,
+   "lift": null,
+   "hide_pics": [
+    3063,
+    3064,
+    3065,
+    3066,
+    3067,
+    3068,
+    3069,
+    3070,
+    3071,
+    3072,
+    3073,
+    3074,
+    3127
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  },
+  {
+   "key": "023-0-p3061",
+   "ev": 0,
+   "name": "洪七公",
+   "model": "f069-pose",
+   "gx": 25,
+   "gz": 33,
+   "dx": 0,
+   "dz": 0,
+   "height": 1.925,
+   "yaw": 0.262,
+   "lift": null,
+   "hide_pics": [
+    3061
+   ],
+   "hide_only": null,
+   "present_when": "event_pic_in_hide_pics",
+   "present_expr": null,
+   "follow_xy": null
+  }
+ ],
+ "models": {
+  "f069-pose": "res://world/actors/npc_f069-pose.glb"
+ }
+}

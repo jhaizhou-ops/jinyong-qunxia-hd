@@ -1,0 +1,143 @@
+{
+  "alias_textures": {
+    "res://world_dragon/s046": {
+      "t8": "gateway_letters"
+    }
+  },
+  "meshes": {
+    "res://world/s014/mesh/g2.res": "gateway_g2",
+    "res://world/s014/mesh/g3.res": "gateway_g3",
+    "res://world/s014/mesh_mobile/g2.res": "gateway_g2",
+    "res://world/s014/mesh_mobile/g3.res": "gateway_g3",
+    "res://world/s050/mesh/g0.res": "marsh_50_g0",
+    "res://world/s050/mesh/g7.res": "marsh_50_g7",
+    "res://world/s050/mesh_mobile/g0.res": "marsh_50_g0_lite",
+    "res://world/s050/mesh_mobile/g7.res": "marsh_50_g7_lite"
+  },
+  "textures": {
+    "res://world/s014": {
+      "cavernPaint": "gateways"
+    },
+    "res://world/s021": {
+      "cavernPaint": "marsh_reeds",
+      "t12": "marsh_21_board",
+      "t14": "marsh_21_meadow"
+    },
+    "res://world/s046": {
+      "t5": "cave"
+    },
+    "res://world/s050": {
+      "t12": "marsh_50_board",
+      "t14": "marsh_50_meadow",
+      "t7": "marsh_home"
+    },
+    "res://world_dragon/s021": {
+      "cavernPaint": "marsh_reeds",
+      "heritage_t12": "marsh_21_board",
+      "heritage_t14": "marsh_21_meadow"
+    }
+  },
+  "uniform_vectors": {
+    "res://world/s021": {
+      "fogEdge": [
+        32,
+        30,
+        22,
+        35
+      ],
+      "foothill": [
+        -14,
+        -14,
+        0.535,
+        0.145
+      ],
+      "hallBox": [
+        18.83,
+        16.84,
+        30.17,
+        30.16
+      ],
+      "yardX": [
+        27,
+        30,
+        37,
+        39
+      ]
+    },
+    "res://world/s050": {
+      "fogEdge": [
+        34,
+        34,
+        19,
+        32
+      ],
+      "foothill": [
+        -8,
+        -8,
+        0.52,
+        0.14
+      ],
+      "hallBox": [
+        16,
+        17,
+        40,
+        24
+      ],
+      "yardX": [
+        14,
+        19,
+        37,
+        41
+      ]
+    },
+    "res://world_dragon/s021": {
+      "fogEdge": [
+        32,
+        30,
+        22,
+        35
+      ],
+      "foothill": [
+        -14,
+        -14,
+        0.535,
+        0.145
+      ],
+      "hallBox": [
+        18.83,
+        16.84,
+        30.17,
+        30.16
+      ],
+      "yardX": [
+        27,
+        30,
+        37,
+        39
+      ]
+    }
+  },
+  "uniforms": {
+    "res://world/s014": {
+      "brocadePaint": "cavernPaint"
+    },
+    "res://world/s021": {
+      "brocadePaint": "cavernPaint",
+      "slatePaint": "t7"
+    },
+    "res://world/s050": {
+      "brocadePaint": "t7"
+    },
+    "res://world_dragon/s021": {
+      "brocadePaint": "cavernPaint",
+      "slatePaint": "heritage_t7"
+    }
+  },
+  "unused": {
+    "res://world/s046": [
+      "t4",
+      "t6",
+      "t11"
+    ]
+  }
+}

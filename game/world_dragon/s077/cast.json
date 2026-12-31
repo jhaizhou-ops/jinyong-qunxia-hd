@@ -1,0 +1,1 @@
+{"models":{"f044-pose":"res://world/actors/npc_f044-pose.glb"},"placements":[{"key":"077-0","ev":0,"name":"岳老三","model":"f044-pose","gx":14,"gz":28,"dx":0,"dz":0,"height":2.205,"yaw":5.4978,"yaw_rel":0,"hide_pics":[3207],"remove_props":[],"present_when":"event_pic_in_hide_pics","follow_xy":true}]}
