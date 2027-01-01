@@ -13,8 +13,8 @@ extends Node
 ##   不发松开、不清按键表）、窗口失去焦点、玩家改用真键盘/鼠标/触屏。之后手柄再有动作会重新按下。
 signal changed
 
-const DEAD := 0.42            ## 摇杆死区（进）
-const LET_GO := 0.30          ## 摇杆死区（出）：回差，防止在边上抖
+const DEAD := 0.20            ## 摇杆死区（进）：适配 Xbox 原装手柄灵敏度
+const LET_GO := 0.14          ## 摇杆死区（出）：回差，防止在边上抖
 const FIRST := 0.36           ## 长按多久开始连发
 const REPEAT := 0.09          ## 连发间隔
 const REPEATS := [KEY_UP, KEY_DOWN, KEY_LEFT, KEY_RIGHT, KEY_MINUS, KEY_PLUS]
@@ -40,6 +40,7 @@ func _ready() -> void:
 
 
 func _connection(device: int, connected: bool) -> void:
+	print("kys_pad: device %d %s (%s)" % [device, "connected" if connected else "disconnected", Input.get_joy_name(device) if connected else "-"])
 	if not connected:
 		_axes.erase(device)
 		release_all("d%d:" % device)
@@ -236,6 +237,7 @@ func _set_active(on: bool) -> void:
 	if active == on: return
 	active = on
 	if on: _guess_family()
+	print("kys_pad: active=%s family=%s pads=%s" % [on, family, Input.get_connected_joypads()])
 	changed.emit()
 
 

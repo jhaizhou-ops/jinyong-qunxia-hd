@@ -119,7 +119,13 @@ func _ready() -> void:
 	player.pack = pack
 	player.bind(battle, Director.cell)
 	preferences.install(self)
-	if preferred_input>=0 and not OS.has_feature("mobile"):touch=preferred_input==1
+	var pad = get_node_or_null("/root/Pad")
+	if pad:
+		pad.changed.connect(_on_pad_changed)
+	if pad and pad.active and not (game and game.get("touch_forced")):
+		touch = false
+	elif preferred_input>=0 and not OS.has_feature("mobile"):
+		touch=preferred_input==1
 	get_viewport().size_changed.connect(resize_stage)
 	resize_stage()
 
@@ -155,8 +161,18 @@ func resize_stage():
 		director.anchor=extent*.5+Vector2(0.,18.)
 	overlay.queue_redraw()
 
+func _pad_active() -> bool:
+	var pad = get_node_or_null("/root/Pad")
+	return pad != null and pad.active
+
+func _on_pad_changed() -> void:
+	if game and game.get("touch_forced"):
+		return
+	if _pad_active() and touch:
+		set_touch(false)
+
 func set_touch(value):
-	if OS.has_feature("mobile"):value=true
+	if OS.has_feature("mobile") and not _pad_active():value=true
 	if touch==value:return
 	touch=value
 	preferred_input=1 if touch else 0
@@ -260,9 +276,11 @@ func playback_input(ev):
 	return false
 
 func _input(ev):
-	# 电脑上用回真鼠标按键或键盘：切回键鼠布局（触屏转出的模拟鼠标不算；原先只有隐藏的 F10 能切回）
-	if touch and not OS.has_feature("mobile") and not (game and game.get("touch_forced")):
-		if (ev is InputEventKey and ev.pressed and not ev.echo and ev.keycode!=KEY_F10) or (ev is InputEventMouseButton and ev.pressed and ev.device!=InputEvent.DEVICE_ID_EMULATION):
+	# 用回真鼠标按键、键盘或手柄：切回键鼠/手柄布局（触屏转出的模拟鼠标不算；手机上仅手柄可切出触屏布局）
+	if touch and not (game and game.get("touch_forced")):
+		var is_pad_key = ev is InputEventKey and ev.pressed and not ev.echo and ev.has_meta("pad") and _pad_active()
+		var is_desktop_input = not OS.has_feature("mobile") and ((ev is InputEventKey and ev.pressed and not ev.echo and ev.keycode!=KEY_F10) or (ev is InputEventMouseButton and ev.pressed and ev.device!=InputEvent.DEVICE_ID_EMULATION))
+		if is_pad_key or is_desktop_input:
 			set_touch(false)
 	if preferences.consume(ev):
 		get_viewport().set_input_as_handled()
