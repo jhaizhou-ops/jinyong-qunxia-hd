@@ -373,7 +373,9 @@ func road_controls():
 		var door_w=222. if touch and tall else 323.
 		btn("enter","進入 "+names.scene[near_door],(W-door_w)*.5 if touch else W-347,y-96 if touch else y-4,door_w,90,2,26)
 	elif hint_age<5. and not tall:
-		mid("左下滑動行走　右下輕觸確認" if touch else "點地行走　滾輪縮放　右鍵拖圖",W*.5-203,H-141 if touch else H-58,406,22,IVORY,true)
+		var pad=get_node_or_null("/root/Pad")
+		var tip="左下滑動行走　右下輕觸確認" if touch else ("左搖桿行走　%s 進入　%s 輿圖　%s 復位" % [pad.glyph("confirm"),pad.glyph("map"),pad.glyph("reset")] if pad and pad.active else "點地行走　滾輪縮放　右鍵拖圖")
+		mid(tip,W*.5-203,H-141 if touch else H-58,406,22,IVORY,true)
 	if transit>0:
 		var p=point(position_grid)+Vector2(0,-maxf(81.,px*1.8)-20*(1.1-transit))
 		mid(dock_hint,p.x-91,p.y,182,31,GOLD,true)
